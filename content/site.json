@@ -1,0 +1,264 @@
+{
+  "evenings": {
+    "feb21": {
+      "talk": "Thrive at 50 and Beyond",
+      "shortName": "Brenda Davis, RD",
+      "name": "Brenda Davis, RD",
+      "photo": "/assets/img/brenda-davis.jpg",
+      "bio": "Plant-based nutrition pioneer Brenda Davis will show you how to eat well, stay strong and thrive at 50 and beyond. Drawing on her new book, Plant-Powered Seniors, she’ll share simple, practical ways to support muscle, bone and healthy aging, with ideas you can bring straight to your kitchen.",
+      "guests": [],
+      "scheduleLine": "Brenda Davis, RD, with a cooking demo by Eydie Desser",
+      "scheduleTag": "Book signing",
+      "searchSummary": "Plant-based nutrition pioneer Brenda Davis, RD, shares simple ways to support muscle, bone and healthy aging, plus a live cooking demo with Eydie Desser.",
+      "chef": {
+        "name": "Eydie Desser",
+        "shortName": "Eydie Desser",
+        "dish": "Easy Recipes Seniors Love",
+        "photo": "/assets/img/eydie-desser.jpg",
+        "bio": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+      },
+      "book": {
+        "title": "Plant-Powered Seniors",
+        "author": "Brenda Davis, RD, and coauthors",
+        "cover": "/assets/img/book-plant-powered-seniors.jpg",
+        "link": "https://www.simonandschuster.com/books/Plant-Powered-Seniors/Brenda-Davis-R-D/9780757326165"
+      }
+    },
+    "feb28": {
+      "talk": "How Not to Hurt",
+      "shortName": "Dr. Michael Greger",
+      "name": "Michael Greger, MD, FACLM",
+      "photo": "/assets/img/michael-greger.jpg",
+      "bio": "Dr. Michael Greger is known for making nutrition research clear and practical. At this event, he’ll share insights from his newest book, How Not to Hurt, which explores food and lifestyle strategies for managing pain.",
+      "kicker": "Meet New York Times bestselling author",
+      "credentials": "Physician and founder of NutritionFacts.org",
+      "guests": [],
+      "scheduleLine": "Michael Greger, MD, FACLM, with a cooking demo by Chef AJ",
+      "scheduleTag": "Book signing",
+      "searchSummary": "New York Times bestselling author Dr. Michael Greger shares food and lifestyle strategies for managing pain from his new book, How Not to Hurt, plus a live cooking demo with Chef AJ.",
+      "chef": {
+        "name": "Chef AJ",
+        "shortName": "Chef AJ",
+        "dish": "Reducing Pain Through Food",
+        "photo": "/assets/img/chef-aj.jpg",
+        "bio": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+      },
+      "book": {
+        "title": "How Not to Hurt",
+        "author": "Michael Greger, MD, FACLM",
+        "cover": "/assets/img/book-how-not-to-hurt.jpg",
+        "link": "https://us.macmillan.com/books/9781250385802/hownottohurt/"
+      }
+    },
+    "mar07": {
+      "talk": "Your Gut Microbiome",
+      "shortName": "Dr. Angie Sadeghi",
+      "name": "Angie Sadeghi, MD",
+      "photo": "",
+      "bio": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+      "guests": [],
+      "scheduleLine": "Angie Sadeghi, MD, with a cooking demo by Ayesha Sherzai, MD",
+      "scheduleTag": "Book signing",
+      "searchSummary": "Gastroenterologist Dr. Angie Sadeghi on the gut microbiome, plus a live cooking demo of quick, brain-healthy recipes with Dr. Ayesha Sherzai.",
+      "chef": {
+        "name": "Ayesha Sherzai, MD",
+        "shortName": "Dr. Ayesha Sherzai",
+        "dish": "Yummy Quick Recipes to Improve Brain Function",
+        "photo": "/assets/img/ayesha-sherzai.jpg",
+        "bio": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+      },
+      "book": {
+        "title": "A Better Brain with Age",
+        "author": "Dean Sherzai, MD, PhD, and Ayesha Sherzai, MD",
+        "cover": "/assets/img/book-better-brain-with-age.jpg",
+        "link": "https://www.thebraindocs.com/a-better-brain-with-age"
+      }
+    },
+    "mar14": {
+      "talk": "Hyper-Nourish and Move With Intention",
+      "shortName": "Dr. Brooke Goldner",
+      "name": "Brooke Goldner, MD",
+      "photo": "/assets/img/brooke-goldner.jpg",
+      "bio": "Join Dr. Goldner, celebrity trainer Thomas “Tad” Tadlock, MS, and their son Solomon for an evening on food, movement and autoimmune health. Dr. Goldner, author of Goodbye Lupus, will share her lupus experience and hyper-nourishment approach. Tad, author of Miracle Metabolism, will show how intentional movement builds strength.",
+      "guests": [
+        "Thomas \"Tad\" Tadlock, MS",
+        "Solomon Tadlock"
+      ],
+      "scheduleLine": "Brooke Goldner, MD, with Thomas “Tad” Tadlock, MS, and Solomon Tadlock, plus a smoothie demo by Dr. Goldner",
+      "scheduleTag": "Final door prize",
+      "searchSummary": "Dr. Brooke Goldner, trainer Thomas \"Tad\" Tadlock and Solomon Tadlock on food, movement and autoimmune health, plus a live demo of hyper-nourishing smoothies.",
+      "chef": {
+        "name": "Brooke Goldner, MD",
+        "shortName": "Dr. Brooke Goldner",
+        "dish": "Hyper-Nourishing Smoothies and Food",
+        "photo": "/assets/img/brooke-goldner-smoothie.jpg",
+        "bio": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+      },
+      "book": {
+        "title": "Goodbye Lupus, Hello Delicious",
+        "author": "Brooke Goldner, MD",
+        "cover": "/assets/img/book-goodbye-lupus-hello-delicious.jpg",
+        "link": "https://www.amazon.com/Goodbye-Lupus-Hello-Delicious-Hyper-Nourishing/dp/B0CX6LYS4P"
+      }
+    }
+  },
+  "sections": {
+    "speakers": {
+      "heading": "More expert speakers",
+      "intro": "Three more evenings with leaders in nutrition and lifestyle medicine."
+    },
+    "chefs": {
+      "heading": "Live cooking demos, with samples",
+      "intro": "After each talk, a featured chef cooks on stage, and you get to taste the results."
+    },
+    "schedule": {
+      "heading": "The four evenings",
+      "intro": "Doors open at 4:30 p.m. Talks and demos run 5 to 7 p.m. Come to one, or come to all four.",
+      "note": "Attend all four evenings for the best chance at the final door prize."
+    },
+    "books": {
+      "heading": "Bring a book to get signed",
+      "intro": "Each doctor will sign books before their talk, and some may stay after. Pick up a copy ahead of time and bring it along."
+    },
+    "alumni": {
+      "heading": "Alumni speakers",
+      "intro": "Experts and chefs who have spoken at past Live Well South Bay events."
+    }
+  },
+  "benefits": {
+    "heading": "Can food help you feel better?",
+    "tagline": "Find out from the experts. Then taste for yourself.",
+    "intro": "Leading experts in plant-based nutrition and lifestyle medicine share strategies, tools, recipes and techniques to help you:",
+    "list": [
+      "Lower blood sugar",
+      "Reduce “bad” LDL cholesterol",
+      "Tame chronic inflammation",
+      "Minimize joint pain"
+    ],
+    "closer": "And most importantly, enjoy life at any age.",
+    "extras": "Every evening includes an expert talk, a live cooking demo with samples, book signings, raffles and door prizes.",
+    "photo": "/assets/img/food-bowls-overhead.jpg"
+  },
+  "story": {
+    "heading": "Our story",
+    "paragraphs": [
+      "Live Well South Bay, formerly the South Bay Plant Based Health Conference and Cooking School, is a free speaker series dedicated to helping our community live longer, healthier, happier lives.",
+      "Since [[year]], we’ve brought leading voices in nutrition and lifestyle medicine to the South Bay, because we’ve seen a plant-based lifestyle change lives.",
+      "Across four evenings, expert lectures and live cooking demos offer evidence-based, practical guidance on food, movement, sleep and stress.",
+      "Hosted by South Bay Adventist Church as a service to our neighbors, the series focuses entirely on health, with no religious content. People of all backgrounds and beliefs are welcome."
+    ],
+    "photo": "/assets/img/food-rainbow-bowl.jpg"
+  },
+  "location": {
+    "parking": "Free in the church lot and on Opal Street",
+    "accessibility": "[Accessible entry. Details coming soon.]",
+    "photo": "/assets/img/food-mushrooms-tomatoes.jpg"
+  },
+  "faq": [
+    {
+      "question": "Is it really free?",
+      "answer": "Yes, all four evenings are free. Donations are welcome but never required."
+    },
+    {
+      "question": "When and where is it?",
+      "answer": "Sundays, February 21 and 28 and March 7 and 14, 2027, from 5 to 7 p.m. at South Bay Adventist Church, 401 S. Prospect Ave., Redondo Beach. Doors open at 4:30 p.m."
+    },
+    {
+      "question": "Do I need to register?",
+      "answer": "Yes, please. [Register here](#register) so we can plan seating and food samples."
+    },
+    {
+      "question": "Do I have to attend all four evenings?",
+      "answer": "No, but attending all four increases your chances of winning the final door prize."
+    },
+    {
+      "question": "Do I need to be vegan or plant-based?",
+      "answer": "Not at all. Everyone is welcome, whether you’re curious or already plant-based."
+    },
+    {
+      "question": "What happens each evening?",
+      "answer": "An expert health lecture followed by a live cooking demo."
+    },
+    {
+      "question": "Will there be food?",
+      "answer": "Yes, small samples of the demo recipes are served at each event."
+    },
+    {
+      "question": "What about food allergies?",
+      "answer": "[Ingredients and common allergens will be labeled at each tasting table. If you have a serious allergy, please check with a volunteer at the welcome table before tasting.]"
+    },
+    {
+      "question": "Is this a religious program?",
+      "answer": "No. The series is hosted by South Bay Adventist Church as a service to our neighbors and has no religious content."
+    },
+    {
+      "question": "Can I bring friends or children?",
+      "answer": "Yes. Please register each friend and family member individually ahead of time so we have an accurate head count. Children are always welcome."
+    },
+    {
+      "question": "Will books be available for signing?",
+      "answer": "Every doctor speaker will sign books before the event they’re speaking at. Some may stay to sign afterward as well."
+    },
+    {
+      "question": "Is there parking and accessible entry?",
+      "answer": "Yes and yes. There is a parking lot at the church and free street parking on Opal Street."
+    },
+    {
+      "question": "Will sessions be recorded?",
+      "answer": "Yes. [We’ll share where to watch after the series.]"
+    },
+    {
+      "question": "Is this medical advice?",
+      "answer": "No. The series is educational, so always talk with your doctor before changing your diet, exercise or treatment."
+    }
+  ],
+  "alumni": [
+    {
+      "name": "Ayesha Sherzai, MD",
+      "photo": "/assets/img/ayesha-sherzai.jpg"
+    },
+    {
+      "name": "Hans Diehl, DrHSc, MPH, FACN",
+      "photo": "/assets/img/alumni-hans-diehl.jpg"
+    },
+    {
+      "name": "Alan Goldhamer, DC",
+      "photo": "/assets/img/alumni-alan-goldhamer.jpg"
+    },
+    {
+      "name": "Doug Lisle, PhD",
+      "photo": "/assets/img/alumni-doug-lisle.jpg"
+    },
+    {
+      "name": "Nathan Gershfeld, DC",
+      "photo": "/assets/img/alumni-nathan-gershfeld.jpg"
+    },
+    {
+      "name": "Columbus Batiste, MD",
+      "photo": "/assets/img/alumni-columbus-batiste.jpg"
+    },
+    {
+      "name": "James Loomis Jr., MD, MBA, FACLM",
+      "photo": "/assets/img/alumni-james-loomis.jpg"
+    },
+    {
+      "name": "Matt Lederman, MD",
+      "photo": "/assets/img/alumni-matt-lederman.jpg"
+    },
+    {
+      "name": "Chef Ramses Bravo",
+      "photo": "/assets/img/alumni-ramses-bravo.jpg"
+    }
+  ],
+  "email": {
+    "subject": "You’re registered for Live Well South Bay",
+    "intro": "Thank you for registering for Live Well South Bay, a free plant-based lifestyle speaker series. Your seat is saved for:",
+    "note": "We’ll send a reminder before each evening you chose.",
+    "signoff": "See you soon,"
+  },
+  "settings": {
+    "contactEmail": "info@livewellsouthbay.com",
+    "donationUrl": "",
+    "siteUrl": "https://livewellsouthbay.vercel.app"
+  }
+}

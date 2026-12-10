@@ -1,0 +1,6 @@
+{
+  "name": "livewell-south-bay",
+  "private": true,
+  "type": "module",
+  "description": "Live Well South Bay event site. Static index.html plus one Vercel function in /api."
+}

@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" style="background:#FFFFFF">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Live Well South Bay | Free Plant-Based Lifestyle Speaker Series, Redondo Beach</title>
+<meta name="description" content="Four free Sunday evenings of expert health talks and live cooking demos with Dr. Michael Greger, Brenda Davis, RD, Dr. Angie Sadeghi and Dr. Brooke Goldner. February 21 to March 14, 2027 in Redondo Beach.">
+<meta property="og:title" content="Live Well South Bay: Free Plant-Based Lifestyle Speaker Series">
+<meta property="og:description" content="Four free Sunday evenings of expert health talks and live cooking demos in Redondo Beach. Feb. 21 and 28, Mar. 7 and 14, 2027.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{{settings.siteUrl}}/">
+<meta property="og:image" content="{{settings.siteUrl}}/{{img:benefits.photo}}">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/img/favicon-512.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+<!-- Event schema for Google and event listing sites. Update the URL once the domain is final. -->
+<script type="application/ld+json">
+{{{schema}}}
+</script>
+
+<style>
+:root{
+  --bg:#FFFFFF;
+  --surface:#F3F7F4;      /* light mist panels */
+  --mist:#E3ECE6;
+  --cream:#FBF6EC;
+  --forest:#284A37;       /* logo green, headings */
+  --webster:#64806C;
+  --deep:#3E5648;         /* body text */
+  --leaf:#A8C28E;
+  --gray:#6B6B63;
+  --ink:#1E2B24;
+  --fire:#FB582F;
+  --fire-dark:#D2400F;
+  --line:#D5E0D8;
+  --card:#FFFFFF;
+  --placeholder:#FFF4C9;
+  color-scheme: light only;
+  --serif-fallback: "Montserrat", "Helvetica Neue", Arial, sans-serif;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(96px + env(safe-area-inset-top,0px))}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--deep);font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+h1,h2,h3,h4{font-family:"Montserrat","Helvetica Neue",Arial,sans-serif;color:var(--forest);line-height:1.15;margin:0 0 .5em;letter-spacing:-.01em}
+h1{font-weight:800;font-size:clamp(2.4rem,6vw,4.4rem);letter-spacing:-.025em}
+h2{font-weight:700;font-size:clamp(1.8rem,3.6vw,2.6rem)}
+h3{font-weight:700;font-size:1.3rem}
+p{margin:0 0 1em}
+a{color:var(--forest);text-underline-offset:3px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.narrow{max-width:680px}
+.ph{background:var(--placeholder);padding:0 .25em;border-radius:3px}
+:focus-visible{outline:3px solid var(--fire);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--forest);color:#fff;padding:8px 14px;z-index:100}
+.skip:focus{left:8px}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;font-family:"Montserrat",Arial,sans-serif;font-weight:700;font-size:1rem;padding:.9em 1.5em;border-radius:999px;border:2px solid transparent;text-decoration:none;cursor:pointer;line-height:1.1;min-height:48px}
+.btn-primary{background:var(--fire);color:#1E2B24}
+.btn-primary:hover,.btn-primary:active{background:var(--fire-dark);color:#fff}
+.btn-secondary{background:transparent;border-color:var(--forest);color:var(--forest)}
+.btn-secondary:hover{background:var(--forest);color:var(--bg)}
+.btn-quiet{background:var(--surface);color:var(--forest);border-color:var(--line)}
+.btn-quiet:hover{border-color:var(--forest)}
+
+/* Nav */
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--bg)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:92px;gap:16px}
+.nav .logo img{height:60px;width:auto}
+.logo-dark{display:none!important}
+.nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+.nav ul a{text-decoration:none;color:var(--deep);font-weight:500;font-size:.95rem}
+.nav ul a:hover{color:var(--forest);text-decoration:underline}
+.nav .btn{padding:.7em 1.2em;min-height:42px;font-size:.92rem}
+@media (max-width:860px){.nav ul{display:none}.nav .logo img{height:44px}.nav .wrap{height:72px}}
+
+/* Hero */
+.hero{padding:48px 0 16px}
+.hero .wrap{display:block}
+.hero h1{font-size:clamp(2.15rem,5.6vw,4.85rem);line-height:1.02;letter-spacing:-.03em;margin-bottom:30px}
+.nowrap{white-space:nowrap}
+.hero-info{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px;padding:20px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.facts{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:baseline}
+.facts p{margin:0;color:var(--gray);font-size:1.08rem}
+.facts p strong{font-size:1.2rem}
+.facts strong{font-family:"Montserrat",Arial,sans-serif;color:var(--forest);font-weight:700}
+@media (max-width:700px){.facts{flex-direction:column}.hero{padding-top:24px}.hero h1{margin-bottom:20px}}
+/* Learn */
+.learn{background:var(--surface);padding:72px 0}
+.learn .wrap{display:grid;grid-template-columns:1fr 1.2fr;gap:56px;align-items:center}
+.learn ul{list-style:none;padding:0;margin:0 0 20px;display:grid;gap:14px}
+.learn li{display:flex;gap:14px;align-items:flex-start;font-size:1.12rem;color:var(--deep)}
+.learn li svg{flex:none;margin-top:4px}
+.learn .closer{font-family:"Montserrat",Arial,sans-serif;font-weight:700;color:var(--forest);font-size:1.2rem}
+.learn .lede{font-size:1.25rem;font-family:"Montserrat",Arial,sans-serif;font-weight:600;color:var(--webster)}
+.learn .pic{border-radius:46% 4px 46% 4px;overflow:hidden;aspect-ratio:4/5;max-width:420px;justify-self:end;width:100%}
+.learn .pic img{width:100%;height:100%;object-fit:cover}
+.learn .extras{color:var(--gray);margin-top:8px}
+@media (max-width:860px){.learn .wrap{grid-template-columns:1fr}.learn .pic{order:-1;max-width:520px}}
+
+/* Section heads */
+.section{padding:88px 0}
+.section-head{max-width:640px;margin-bottom:44px}
+.section-head p{color:var(--gray);font-size:1.08rem}
+
+/* Leaf portrait: the signature shape */
+.leaf{border-radius:6% 50% 6% 50%;overflow:hidden;background:var(--mist);aspect-ratio:1}
+.leaf img{width:100%;height:100%;object-fit:cover}
+.leaf.placeholder{display:grid;place-items:center;color:var(--webster);font-family:"Montserrat",Arial,sans-serif;font-weight:600;text-align:center;padding:16px;font-size:.9rem;border:2px dashed var(--leaf)}
+
+/* Featured */
+.featured{padding:40px 0 88px}
+.featured .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center}
+.greger-art{position:relative;max-width:460px;width:100%;padding:0 0 40px 40px}
+.featured .leaf{width:100%;background:#DDE6DF;box-shadow:0 24px 50px -30px rgba(40,74,55,.35)}
+.book-inset{position:absolute;left:0;bottom:0;width:32%;background:#fff;padding:5px;border-radius:4px;box-shadow:0 16px 30px -12px rgba(30,43,36,.45)}
+.book-inset img{width:100%;height:auto;border-radius:2px}
+.featured .kicker{font-family:"Montserrat",Arial,sans-serif;font-weight:600;color:var(--webster);margin-bottom:6px}
+.featured .when{font-family:"Montserrat",Arial,sans-serif;font-weight:700;color:var(--fire-dark);font-size:1.05rem;margin-bottom:14px}
+.featured h2{font-size:clamp(2rem,4.4vw,3.1rem);margin-bottom:.2em}
+.featured .creds{color:var(--gray);margin-bottom:22px;font-weight:500}
+.featured .talk{font-family:"Montserrat",Arial,sans-serif;font-size:1.45rem;font-weight:700;color:var(--webster);margin-bottom:16px}
+.demo-line{display:flex;align-items:center;gap:12px;margin:22px 0 26px;padding:12px 16px 12px 12px;background:var(--surface);border-radius:999px;width:fit-content;max-width:100%}
+.demo-line img{width:44px;height:44px;border-radius:50%;object-fit:cover}
+.demo-line span{font-size:.95rem}
+@media (max-width:860px){.featured .wrap{grid-template-columns:1fr;gap:32px}.greger-art{max-width:380px}.featured{padding-top:40px}}
+
+/* Doctors */
+.doctors{padding-top:24px}
+.doc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.doc .leaf{width:72%;margin-bottom:22px}
+.doc .when{font-family:"Montserrat",Arial,sans-serif;font-weight:600;color:var(--webster);font-size:.95rem;margin-bottom:6px}
+.doc h3{margin-bottom:.15em}
+.doc .talk{font-weight:600;color:var(--forest);margin-bottom:12px}
+.doc p{font-size:.98rem}
+.doc .with{color:var(--gray);font-size:.95rem}
+@media (max-width:900px){.doc-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.doc-grid{grid-template-columns:1fr}.doc .leaf{width:60%}}
+
+/* Chefs */
+.chefs{background:var(--surface)}
+.chef-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:32px}
+.chef{text-align:center}
+.chef .ring{width:148px;height:148px;margin:0 auto 16px;border-radius:50%;overflow:hidden;border:5px solid var(--bg);box-shadow:0 0 0 2px var(--leaf)}
+.chef .ring img{width:100%;height:100%;object-fit:cover}
+.chef h3{font-size:1.08rem;margin-bottom:.2em}
+.chef .dish{font-weight:600;color:var(--forest);font-size:.95rem;margin-bottom:4px}
+.chef .when{color:var(--gray);font-size:.9rem;margin-bottom:10px}
+.chef p{font-size:.92rem;color:var(--gray)}
+@media (max-width:900px){.chef-grid{grid-template-columns:1fr 1fr}}
+
+/* Schedule */
+.sched{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.sched li{display:grid;grid-template-columns:150px 1fr auto;gap:28px;align-items:center;padding:26px 0;border-bottom:1px solid var(--line)}
+.sched .date{font-family:"Montserrat",Arial,sans-serif}
+.sched .date b{display:block;font-size:2.2rem;font-weight:800;color:var(--forest);line-height:1}
+.sched .date span{color:var(--gray);font-size:.92rem;font-weight:600}
+.sched h3{font-size:1.2rem;margin-bottom:.2em}
+.sched p{margin:0;color:var(--gray);font-size:.98rem}
+.sched .tag{font-size:.85rem;font-weight:600;color:var(--forest);background:var(--mist);padding:6px 12px;border-radius:999px;white-space:nowrap}
+.sched-note{margin-top:20px;color:var(--gray)}
+@media (max-width:700px){.sched li{grid-template-columns:1fr;gap:8px}.sched .date b{display:inline;font-size:1.6rem;margin-right:8px}}
+
+/* Books */
+.books{background:var(--cream)}
+.shelf{display:grid;grid-template-columns:repeat(4,1fr);gap:36px;align-items:end}
+.book{text-align:center}
+.book .cover{height:250px;display:flex;align-items:flex-end;justify-content:center;margin-bottom:18px}
+.book .cover img{max-height:250px;width:auto;box-shadow:0 18px 30px -16px rgba(30,43,36,.55);border-radius:2px}
+.book h3{font-size:1rem;margin-bottom:.15em}
+.book p{font-size:.9rem;color:var(--gray);margin-bottom:10px}
+.book a{font-weight:600;font-size:.92rem}
+@media (max-width:860px){.shelf{grid-template-columns:1fr 1fr}.book .cover{height:200px}.book .cover img{max-height:200px}}
+
+/* Register */
+.register{background:var(--surface)}
+.register .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
+.reg-intro .free-big{font-family:"Montserrat",Arial,sans-serif;font-weight:800;color:var(--forest);font-size:1.5rem;margin-bottom:12px}
+.reg-intro ul{padding-left:1.1em;color:var(--deep)}
+.reg-intro li{margin-bottom:6px}
+.form-card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:32px}
+.person{border:1px solid var(--line);border-radius:14px;padding:20px;margin-bottom:18px;position:relative}
+.person legend{font-family:"Montserrat",Arial,sans-serif;font-weight:700;color:var(--forest);padding:0 6px;font-size:1rem}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media (max-width:860px){.register .wrap{grid-template-columns:1fr;gap:28px}}
+@media (max-width:560px){.row2{grid-template-columns:1fr}.form-card{padding:20px}.person{padding:16px}}
+label.f{display:block;font-size:.9rem;font-weight:600;color:var(--deep);margin-bottom:12px}
+label.f input{display:block;width:100%;margin-top:6px;font:inherit;font-weight:400;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--deep)}
+label.f input:focus{border-color:var(--forest);outline:none;box-shadow:0 0 0 3px color-mix(in srgb,var(--leaf) 50%,transparent)}
+.evenings{border:0;padding:0;margin:6px 0 0}
+.evenings legend{font-size:.9rem;font-weight:600;color:var(--deep);font-family:"Inter",sans-serif;padding:0;margin-bottom:8px}
+.ev-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+@media (max-width:560px){.ev-grid{grid-template-columns:1fr}}
+.ev{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;cursor:pointer;font-size:.9rem;line-height:1.35}
+.ev:has(input:checked){border-color:var(--forest);background:color-mix(in srgb,var(--leaf) 18%,var(--bg))}
+.ev input{width:20px;height:20px;accent-color:var(--forest);margin:1px 0 0;flex:none}
+.ev b{display:block;color:var(--forest)}
+.remove{display:block;margin:12px 0 0 auto;background:none;border:0;color:var(--gray);font:inherit;font-size:.88rem;text-decoration:underline;cursor:pointer;padding:6px}
+.err{color:#B3261E;font-size:.86rem;margin-top:-6px;margin-bottom:10px;min-height:0}
+.invalid{border-color:#B3261E!important}
+.add-guest{margin:2px 0 22px}
+.optin{display:flex;gap:10px;align-items:flex-start;font-size:.92rem;margin-bottom:20px}
+.optin input{width:20px;height:20px;accent-color:var(--forest);flex:none;margin-top:2px}
+.hp{position:absolute;left:-5000px;width:1px;height:1px;overflow:hidden}
+.form-summary{background:#FDECEA;color:#7A1C14;border-radius:10px;padding:12px 14px;margin-bottom:16px;font-size:.92rem}
+.submit-row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.submit-row small{color:var(--gray)}
+.done h3{font-size:1.6rem}
+.done ul{padding-left:1.1em}
+.donate{margin-top:26px;padding-top:24px;border-top:1px solid var(--line)}
+.donate h4{font-size:1.15rem;margin-bottom:.3em}
+.donate p{color:var(--gray);font-size:.95rem}
+.amounts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0}
+@media (max-width:560px){.amounts{grid-template-columns:1fr 1fr}}
+.amounts .btn{padding:.75em .5em;font-size:1rem}
+.no-thanks{width:100%}
+.preview-note{font-size:.85rem;color:var(--gray);background:var(--placeholder);padding:8px 12px;border-radius:8px;margin-top:14px}
+
+/* Story */
+.story .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.story .pic{border-radius:4px 46% 4px 46%;overflow:hidden;aspect-ratio:4/3.4}
+.story .pic img{width:100%;height:100%;object-fit:cover}
+@media (max-width:860px){.story .wrap{grid-template-columns:1fr;gap:32px}}
+
+/* Location */
+.location{background:var(--surface)}
+.location .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.addr{font-family:"Montserrat",Arial,sans-serif;font-size:1.3rem;font-weight:600;color:var(--forest);line-height:1.4;margin-bottom:22px;font-style:normal}
+.loc-list{list-style:none;padding:0;margin:0 0 26px;display:grid;gap:10px}
+.loc-list li{display:flex;gap:12px}
+.loc-list b{min-width:118px;color:var(--forest);font-weight:600}
+.location .pic{border-radius:46% 4px 46% 4px;overflow:hidden;aspect-ratio:1}
+.location .pic img{width:100%;height:100%;object-fit:cover}
+@media (max-width:860px){.location .wrap{grid-template-columns:1fr}.location .pic{max-width:420px}}
+
+/* FAQ */
+.faq details{border-bottom:1px solid var(--line);padding:4px 0}
+.faq summary{cursor:pointer;list-style:none;font-family:"Montserrat",Arial,sans-serif;font-weight:600;color:var(--forest);font-size:1.08rem;padding:18px 40px 18px 0;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";position:absolute;right:8px;top:50%;width:12px;height:12px;border-right:2px solid var(--webster);border-bottom:2px solid var(--webster);transform:translateY(-70%) rotate(45deg);transition:transform .2s}
+.faq details[open] summary::after{transform:translateY(-30%) rotate(225deg)}
+.faq details p{padding-bottom:12px;color:var(--deep);max-width:66ch}
+
+/* Alumni */
+.alumni{background:var(--cream)}
+.alumni-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:32px 24px}
+.alumni-grid li{text-align:center;font-family:"Montserrat",Arial,sans-serif;font-weight:600;color:var(--forest);font-size:.95rem;line-height:1.35}
+.alumni-grid .ring{width:120px;height:120px;margin:0 auto 12px;border-radius:50%;overflow:hidden;border:4px solid var(--bg);box-shadow:0 0 0 2px var(--leaf)}
+.alumni-grid .ring img{width:100%;height:100%;object-fit:cover}
+
+/* Footer */
+footer{background:#F3F7F4;color:var(--deep);padding:64px 0 40px;border-top:1px solid var(--line)}
+footer .wrap{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:40px}
+footer img{height:auto;width:240px}
+footer h4{color:var(--forest);font-size:1rem;margin-bottom:10px}
+footer a{color:var(--forest)}
+footer p,footer li{font-size:.92rem;color:var(--deep)}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+.fine{display:block!important;border-top:1px solid var(--line);margin-top:40px;padding-top:22px;font-size:.84rem;color:var(--gray)}
+@media (max-width:800px){footer .wrap{grid-template-columns:1fr}}
+
+/* Mobile register bar */
+.mbar{display:none}
+@media (max-width:860px){
+  .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-top:1px solid var(--line);gap:12px;align-items:center;justify-content:space-between}
+  .mbar span{font-size:.88rem;color:var(--deep)}
+  .mbar .btn{min-height:44px;padding:.6em 1.2em}
+  body{padding-bottom:70px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Live Well South Bay home">
+      <img class="logo-light" src="assets/img/horizontal-logo.png" alt="Live Well South Bay" width="1248" height="373">
+      <img class="logo-dark" src="assets/img/horizontal-logo-white.png" alt="Live Well South Bay" width="1248" height="373">
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#speakers">Speakers</a></li>
+        <li><a href="#chefs">Chefs</a></li>
+        <li><a href="#schedule">Schedule</a></li>
+        <li><a href="#location">Location</a></li>
+        <li><a href="#alumni">Alumni</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-primary" href="#register">Register free</a>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" id="top" aria-labelledby="hero-h">
+    <div class="wrap">
+      <div class="hero-text">
+      <h1 id="hero-h">A Plant&#8209;Based Lifestyle <span class="nowrap">Speaker Series</span></h1>
+      <div class="hero-info">
+        <div class="facts">
+          <p><strong>Four Sundays, 5 to 7 p.m.</strong></p>
+          <p>February 21 and 28, March 7 and 14, 2027</p>
+          <p>South Bay Adventist Church, Redondo Beach</p>
+        </div>
+        <a class="btn btn-primary" href="#register">Save your free seat</a>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED: GREGER -->
+  <section class="featured" id="speakers" aria-labelledby="greger-h">
+    <div class="wrap">
+      <div class="greger-art">
+        {{{featuredPhoto}}}
+        <div class="book-inset"><img src="{{img:evenings.feb28.book.cover}}" alt="{{evenings.feb28.book.title}} book cover"></div>
+      </div>
+      <div>
+        <p class="kicker">{{evenings.feb28.kicker}}</p>
+        <h2 id="greger-h">{{evenings.feb28.name}}</h2>
+        <p class="creds">{{evenings.feb28.credentials}}</p>
+        <p class="talk">{{evenings.feb28.talk}}</p>
+        <p class="when">Sunday, February 28</p>
+        <p>{{evenings.feb28.bio}}</p>
+        <div class="demo-line"><img src="{{img:evenings.feb28.chef.photo}}" alt=""><span>Followed by a live cooking demo with {{evenings.feb28.chef.shortName}}</span></div>
+        <a class="btn btn-primary" href="#register">Reserve your seat for Feb. 28</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- OTHER DOCTORS -->
+  <section class="section doctors" aria-labelledby="doctors-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="doctors-h">{{sections.speakers.heading}}</h2>
+        <p>{{sections.speakers.intro}}</p>
+      </div>
+      <div class="doc-grid">
+{{{doctorCards}}}
+      </div>
+    </div>
+  </section>
+
+  <!-- CHEFS -->
+  <section class="section chefs" id="chefs" aria-labelledby="chefs-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="chefs-h">{{sections.chefs.heading}}</h2>
+        <p>{{sections.chefs.intro}}</p>
+      </div>
+      <div class="chef-grid">
+{{{chefCards}}}
+      </div>
+    </div>
+  </section>
+
+  <!-- SCHEDULE -->
+  <section class="section" id="schedule" aria-labelledby="sched-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="sched-h">{{sections.schedule.heading}}</h2>
+        <p>{{sections.schedule.intro}}</p>
+      </div>
+      <ol class="sched">
+{{{schedule}}}
+      </ol>
+      <p class="sched-note">{{sections.schedule.note}}</p>
+    </div>
+  </section>
+
+  <!-- BOOKS -->
+  <section class="section books" aria-labelledby="books-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="books-h">{{sections.books.heading}}</h2>
+        <p>{{sections.books.intro}}</p>
+      </div>
+      <div class="shelf">
+{{{books}}}
+      </div>
+    </div>
+  </section>
+
+  <!-- REGISTER -->
+  <section class="section register" id="register" aria-labelledby="reg-h">
+    <div class="wrap">
+      <div class="reg-intro">
+        <h2 id="reg-h">Register for your free seat</h2>
+        <p class="free-big">Registration is free.</p>
+        <p>Please register everyone in your group, each with their own email, so we can plan seating and samples.</p>
+        <ul>
+          <li>Choose any or all of the four evenings.</li>
+          <li>You’ll get a confirmation email with dates, the address and parking.</li>
+          <li>Children are always welcome.</li>
+        </ul>
+      </div>
+
+      <div class="form-card" aria-live="polite">
+        <form id="reg-form" novalidate>
+          <div id="form-summary" class="form-summary" role="alert" hidden></div>
+          <div id="people"></div>
+          <button type="button" class="btn btn-quiet add-guest" id="add-guest">Add a guest</button>
+          <label class="optin"><input type="checkbox" id="optin" checked> <span>Email me about future Live Well South Bay events. You can unsubscribe at any time.</span></label>
+          <div class="hp" aria-hidden="true"><label>Company <input type="text" id="company" tabindex="-1" autocomplete="off"></label></div>
+          <div class="submit-row">
+            <button type="submit" class="btn btn-primary" id="submit-btn">Register</button>
+            <small>Free. No payment needed.</small>
+          </div>
+        </form>
+
+        <div id="done" class="done" hidden tabindex="-1">
+          <h3>You’re registered</h3>
+          <p id="done-msg"></p>
+          <ul id="done-list"></ul>
+          <p id="email-note">A confirmation email is on its way to each person. If it’s not in your inbox in a few minutes, check your spam folder.</p>
+
+          <div class="donate" id="donate"{{{donateHidden}}}>
+            <h4>Would you like to support the series?</h4>
+            <p>Your seat is free and stays free. If you’d like to help cover speakers, food and venue costs, a donation of $10 per evening is suggested. Any amount helps.</p>
+            <div class="amounts">
+              <a class="btn btn-quiet donate-amt" data-amt="10" href="#">$10</a>
+              <a class="btn btn-quiet donate-amt" data-amt="25" href="#">$25</a>
+              <a class="btn btn-quiet donate-amt" data-amt="50" href="#">$50</a>
+              <a class="btn btn-quiet donate-amt" data-amt="" href="#">Other</a>
+            </div>
+            <button type="button" class="btn btn-quiet no-thanks" id="no-thanks">No thank you, I’m all set</button>
+            <p id="donate-note" class="preview-note" hidden></p>
+          </div>
+          <p id="thanks-line"{{{thanksHidden}}}>Thank you. We look forward to seeing you there.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LEARN -->
+  <section class="learn" aria-labelledby="learn-h">
+    <div class="wrap">
+      <div>
+        <h2 id="learn-h">{{benefits.heading}}</h2>
+        <p class="lede">{{benefits.tagline}}</p>
+        <p>{{benefits.intro}}</p>
+        <ul>
+{{{benefitList}}}
+        </ul>
+        <p class="closer">{{benefits.closer}}</p>
+        <p class="extras">{{benefits.extras}}</p>
+      </div>
+      <div class="pic"><img src="{{img:benefits.photo}}" alt="Overhead view of many colorful plant-based salad bowls"></div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section class="section story" id="story" aria-labelledby="story-h">
+    <div class="wrap">
+      <div class="pic"><img src="{{img:story.photo}}" alt="A bowl of avocado, chickpeas, sweet potato, tomatoes, greens and radish"></div>
+      <div class="narrow">
+        <h2 id="story-h">{{story.heading}}</h2>
+{{{story}}}
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCATION -->
+  <section class="section location" id="location" aria-labelledby="loc-h">
+    <div class="wrap">
+      <div>
+        <h2 id="loc-h">Location and parking</h2>
+        <address class="addr">South Bay Adventist Church<br>401 S. Prospect Ave.<br>Redondo Beach, CA 90277</address>
+        <ul class="loc-list">
+          <li><b>Doors open</b><span>4:30 p.m.</span></li>
+          <li><b>Program</b><span>5 to 7 p.m.</span></li>
+          <li><b>Parking</b><span>{{location.parking}}</span></li>
+          <li><b>Accessibility</b><span>{{location.accessibility}}</span></li>
+        </ul>
+        <a class="btn btn-secondary" href="https://www.google.com/maps/search/?api=1&query=401+S+Prospect+Ave+Redondo+Beach+CA+90277" target="_blank" rel="noopener">Get directions</a>
+      </div>
+      <div class="pic"><img src="{{img:location.photo}}" alt="Fresh mushrooms, cherry tomatoes and green peppers in a pan"></div>
+    </div>
+  </section>
+
+  <!-- ALUMNI -->
+  <section class="section alumni" id="alumni" aria-labelledby="alumni-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="alumni-h">{{sections.alumni.heading}}</h2>
+        <p>{{sections.alumni.intro}}</p>
+      </div>
+      <ul class="alumni-grid">
+{{{alumni}}}
+      </ul>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section faq" id="faq" aria-labelledby="faq-h">
+    <div class="wrap narrow">
+      <h2 id="faq-h">Questions</h2>
+{{{faq}}}
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <img src="assets/img/horizontal-with-tagline.png" alt="Live Well South Bay, Plant-Based Lifestyle Speaker Series" width="1248" height="472">
+    </div>
+    <div>
+      <h4>The series</h4>
+      <ul>
+        <li><a href="#speakers">Speakers</a></li>
+        <li><a href="#schedule">Schedule</a></li>
+        <li><a href="#register">Register</a></li>
+        <li><a href="#faq">Questions</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p><a href="mailto:{{settings.contactEmail}}" id="contact-email">{{settings.contactEmail}}</a></p>
+      <p>Hosted by South Bay Adventist Church<br>401 S. Prospect Ave., Redondo Beach, CA 90277</p>
+    </div>
+  </div>
+  <div class="wrap fine">Live Well South Bay is an educational series and does not provide medical advice. Talk with your doctor before changing your diet, exercise or treatment.</div>
+</footer>
+
+<div class="mbar"><span>Free, Sundays 5 to 7 p.m.</span><a class="btn btn-primary" href="#register">Register free</a></div>
+
+<script>
+/* ======== SETTINGS (filled in by tools/build.mjs) ======== */
+const CONFIG = {
+  apiEndpoint: "/api/register",            // Vercel function that saves to Brevo and sends the confirmation email
+  donationUrl: {{{donationUrlJson}}},      // Set in the editor under Settings. Amount is added as ?amount=25
+  previewHosts: ["claude.ai", "claudeusercontent.com", "localhost", "127.0.0.1", ""]
+};
+const EVENINGS = {{{eveningsJson}}};
+/* ============================================================== */
+
+const isPreview = CONFIG.previewHosts.some(h => h === "" ? location.protocol === "file:" : location.hostname.endsWith(h));
+const peopleEl = document.getElementById("people");
+let counter = 0;
+
+function personCard(isGuest, presetEvenings) {
+  const n = ++counter;
+  const fs = document.createElement("fieldset");
+  fs.className = "person";
+  fs.dataset.n = n;
+  const evs = EVENINGS.map(e => `
+    <label class="ev"><input type="checkbox" name="ev-${n}" value="${e.id}" ${presetEvenings.includes(e.id) ? "checked" : ""}>
+      <span><b>${e.date}</b>${e.title}</span></label>`).join("");
+  fs.innerHTML = `
+    <legend>${isGuest ? "Guest" : "Your details"}</legend>
+    <div class="row2">
+      <label class="f">First name<input type="text" name="first" autocomplete="${isGuest ? "off" : "given-name"}" required></label>
+      <label class="f">Last name<input type="text" name="last" autocomplete="${isGuest ? "off" : "family-name"}" required></label>
+    </div>
+    <label class="f">Email<input type="email" name="email" autocomplete="${isGuest ? "off" : "email"}" inputmode="email" required></label>
+    <div class="err" data-for="email"></div>
+    <fieldset class="evenings"><legend>Which evenings will ${isGuest ? "they" : "you"} attend?</legend><div class="ev-grid">${evs}</div></fieldset>
+    <div class="err" data-for="evenings"></div>
+    ${isGuest ? `<button type="button" class="remove">Remove this guest</button>` : ""}`;
+  if (isGuest) fs.querySelector(".remove").addEventListener("click", () => { fs.remove(); renumber(); });
+  return fs;
+}
+function renumber() {
+  [...peopleEl.querySelectorAll(".person")].forEach((p, i) => {
+    if (i > 0) p.querySelector("legend").textContent = `Guest ${i}`;
+  });
+}
+function checkedFor(fs) { return [...fs.querySelectorAll('input[type=checkbox]:checked')].map(i => i.value); }
+
+peopleEl.appendChild(personCard(false, []));
+document.getElementById("add-guest").addEventListener("click", () => {
+  const first = peopleEl.querySelector(".person");
+  const card = personCard(true, checkedFor(first));
+  peopleEl.appendChild(card);
+  renumber();
+  card.querySelector('input[name=first]').focus();
+});
+
+function validate() {
+  const errors = [];
+  const seen = new Map();
+  const people = [];
+  peopleEl.querySelectorAll(".person").forEach((fs, i) => {
+    const label = i === 0 ? "You" : `Guest ${i}`;
+    const get = n => fs.querySelector(`input[name=${n}]`);
+    const first = get("first"), last = get("last"), email = get("email");
+    const errEmail = fs.querySelector('.err[data-for=email]'), errEv = fs.querySelector('.err[data-for=evenings]');
+    [first, last, email].forEach(x => x.classList.remove("invalid"));
+    errEmail.textContent = ""; errEv.textContent = "";
+    if (!first.value.trim()) { first.classList.add("invalid"); errors.push(`${label}: add a first name.`); }
+    if (!last.value.trim()) { last.classList.add("invalid"); errors.push(`${label}: add a last name.`); }
+    const em = email.value.trim().toLowerCase();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em)) {
+      email.classList.add("invalid"); errEmail.textContent = "Enter a valid email, like name@example.com."; errors.push(`${label}: enter a valid email.`);
+    } else if (seen.has(em)) {
+      email.classList.add("invalid"); errEmail.textContent = `This email is already used for ${seen.get(em)}. Each person needs their own email.`; errors.push(`${label}: use a different email from ${seen.get(em)}.`);
+    } else seen.set(em, label === "You" ? "you" : label);
+    const evs = checkedFor(fs);
+    if (!evs.length) { errEv.textContent = "Choose at least one evening."; errors.push(`${label}: choose at least one evening.`); }
+    people.push({ firstName: first.value.trim(), lastName: last.value.trim(), email: em, evenings: evs });
+  });
+  return { errors, people };
+}
+
+const form = document.getElementById("reg-form");
+form.addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const summary = document.getElementById("form-summary");
+  const { errors, people } = validate();
+  if (errors.length) {
+    summary.hidden = false;
+    summary.innerHTML = "<b>Please fix the following:</b><br>" + errors.join("<br>");
+    summary.scrollIntoView({ behavior: "smooth", block: "center" });
+    return;
+  }
+  summary.hidden = true;
+  if (document.getElementById("company").value) return; // spam trap
+  const btn = document.getElementById("submit-btn");
+  btn.disabled = true; btn.textContent = "Registering...";
+  const payload = { people, optIn: document.getElementById("optin").checked };
+  try {
+    if (!isPreview) {
+      const res = await fetch(CONFIG.apiEndpoint, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload) });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) throw new Error(data.error || "We couldn’t complete your registration. Check your connection and try again.");
+      if (data.emailed === false) document.getElementById("email-note").textContent = "Your seat is saved. We couldn’t send the confirmation email just now, so please note your dates below.";
+    }
+    showDone(people);
+  } catch (err) {
+    summary.hidden = false;
+    summary.textContent = err.message;
+    btn.disabled = false; btn.textContent = "Register";
+  }
+});
+
+function showDone(people) {
+  form.hidden = true;
+  const done = document.getElementById("done");
+  const label = id => EVENINGS.find(e => e.id === id).date.replace("Sun, ", "");
+  document.getElementById("done-msg").textContent = people.length === 2 ? "We’ve saved seats for both of you:" : people.length > 2 ? `We’ve saved seats for all ${people.length} people:` : "We’ve saved your seat for:";
+  document.getElementById("done-list").innerHTML = people.map(p => `<li><b>${escapeHtml(p.firstName)} ${escapeHtml(p.lastName)}</b>: ${p.evenings.map(label).join(", ")}</li>`).join("");
+  done.hidden = false;
+  done.focus();
+  done.scrollIntoView({ behavior: "smooth", block: "start" });
+}
+function escapeHtml(s) { return s.replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c])); }
+
+document.querySelectorAll(".donate-amt").forEach(a => {
+  a.addEventListener("click", (e) => {
+    const amt = a.dataset.amt;
+    if (!CONFIG.donationUrl) {
+      e.preventDefault();
+      const note = document.getElementById("donate-note");
+      note.hidden = false;
+      note.textContent = `Preview: the donation link isn’t connected yet${amt ? ` (this would open the donation page with $${amt} selected)` : ""}.`;
+      return;
+    }
+    a.href = amt ? `${CONFIG.donationUrl}${CONFIG.donationUrl.includes("?") ? "&" : "?"}amount=${amt}` : CONFIG.donationUrl;
+    a.target = "_blank"; a.rel = "noopener";
+  });
+});
+document.getElementById("no-thanks").addEventListener("click", () => {
+  document.getElementById("donate").hidden = true;
+  document.getElementById("thanks-line").hidden = false;
+});
+</script>
+</body>
+</html>

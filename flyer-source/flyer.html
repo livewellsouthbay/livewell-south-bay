@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@page{margin:0}
+:root{--forest:#284A37;--webster:#64806C;--deep:#3E5648;--leaf:#A8C28E;--mist:#E3ECE6;--surface:#EEF4EF;--fire:#FB582F;--ink:#1E2B24;--gray:#6B6B63}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Inter",Arial,sans-serif;color:var(--deep);-webkit-print-color-adjust:exact;print-color-adjust:exact;background:#fff}
+h1,h2,h3,.m{font-family:"Montserrat",Arial,sans-serif}
+img{display:block}
+.leaf{border-radius:6% 50% 6% 50%;overflow:hidden;background:var(--mist)}
+.leaf img,.ring img{width:100%;height:100%;object-fit:cover}
+.ring{border-radius:50%;overflow:hidden;border:3px solid #fff;box-shadow:0 0 0 1.5px var(--leaf)}
+.ph{display:grid;place-items:center;color:var(--webster);font:600 9px/1.2 "Montserrat",sans-serif;text-align:center;border:1.5px dashed var(--leaf)}
+
+/* ===== FULL LETTER 8.5 x 11 ===== */
+.page{width:8.5in;height:11in;padding:.42in .45in .38in;display:flex;flex-direction:column;overflow:hidden;position:relative}
+.top{display:flex;justify-content:space-between;align-items:center}
+.top .logo{height:78px;width:auto}
+.badge{width:92px;height:92px;border-radius:50%;background:var(--leaf);color:var(--ink);display:grid;place-items:center;text-align:center;font:800 26px/1 "Montserrat",sans-serif;transform:rotate(-8deg)}
+.badge small{display:block;font-size:9.5px;font-weight:600;margin-top:3px;line-height:1.15}
+h1{font-size:54px;line-height:1.02;font-weight:800;color:var(--forest);letter-spacing:-.025em;margin-top:16px}
+.sub{font-size:17px;margin-top:10px;color:var(--deep)}
+.sub b{font-family:"Montserrat",sans-serif;font-weight:700;color:var(--webster)}
+.pills{display:flex;gap:8px;margin-top:14px}
+.pills span{font:600 12.5px/1 "Montserrat",sans-serif;color:var(--forest);background:var(--surface);border:1px solid #D5E0D8;padding:8px 13px;border-radius:999px}
+.feature{display:grid;grid-template-columns:205px 1fr 210px;gap:20px;align-items:center;margin-top:20px}
+.feature .leaf{width:205px;height:205px}
+.feature .meet{font:600 13px/1.3 "Montserrat",sans-serif;color:var(--webster)}
+.feature h2{font-size:30px;line-height:1.05;color:var(--forest);font-weight:800;margin:4px 0 8px;letter-spacing:-.015em}
+.feature .talk{font:700 16px/1.25 "Montserrat",sans-serif;color:var(--deep)}
+.feature .date{font:700 13px/1.3 "Montserrat",sans-serif;color:#D2400F;margin-top:6px}
+.feature .food{width:210px;height:205px;border-radius:50% 6% 50% 6%;overflow:hidden}
+.feature .food img{width:100%;height:100%;object-fit:cover;object-position:50% 50%}
+.label{font:700 14px/1 "Montserrat",sans-serif;color:var(--forest);margin:20px 0 10px}
+.docs{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.doc{display:flex;gap:10px;align-items:center}
+.doc .leaf{width:72px;height:72px;flex:none}
+.doc b{display:block;font:700 13px/1.2 "Montserrat",sans-serif;color:var(--forest)}
+.doc span{display:block;font-size:11px;line-height:1.3;color:var(--gray)}
+.mid{display:grid;grid-template-columns:1fr 1.25fr;gap:22px;margin-top:2px}
+.learn ul{list-style:none;display:grid;gap:5px}
+.learn li{font-size:12.5px;display:flex;gap:7px;align-items:center}
+.learn li::before{content:"";width:10px;height:10px;border-radius:0 60% 0 60%;background:#7FA36A;flex:none}
+.learn .closer{font:700 12.5px/1.3 "Montserrat",sans-serif;color:var(--forest);margin-top:6px}
+.chefs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;text-align:center}
+.chef .ring{width:62px;height:62px;margin:0 auto 6px}
+.chef b{display:block;font:700 11px/1.2 "Montserrat",sans-serif;color:var(--forest)}
+.chef b{min-height:2.45em}.chef span{display:block;font-size:10px;color:var(--gray)}
+.bar{margin-top:auto;background:var(--surface);border-radius:18px;padding:18px 20px;display:grid;grid-template-columns:1fr auto;gap:18px;align-items:center}
+.bar .when{font:800 24px/1.1 "Montserrat",sans-serif;color:var(--forest)}
+.bar .dates{font:700 16px/1.3 "Montserrat",sans-serif;color:var(--deep);margin-top:4px}
+.bar .where{font-size:12.5px;margin-top:6px;color:var(--deep)}
+.bar .extra{font-size:11px;margin-top:8px;color:var(--gray)}
+.save{display:flex;gap:12px;align-items:center}
+.save .qr{width:104px;height:104px;background:#fff;padding:5px;border-radius:8px}
+.save .qr img{width:100%;height:100%}
+.save .cta{font:800 18px/1.1 "Montserrat",sans-serif;color:var(--forest);max-width:118px}
+.save .url{font:600 10.5px/1.3 "Inter",sans-serif;color:var(--deep);margin-top:6px;word-break:break-all}
+.save .pill{display:inline-block;margin-top:8px;background:var(--fire);color:var(--ink);font:700 11px/1 "Montserrat",sans-serif;padding:7px 10px;border-radius:999px}
+
+
+.freeline{display:flex;align-items:center;gap:10px;margin-top:18px;font:600 15px/1 "Montserrat",sans-serif;color:var(--webster)}
+.free-pill{background:var(--leaf);color:var(--ink);font:800 15px/1 "Montserrat",sans-serif;padding:7px 15px;border-radius:999px}
+.freeline + h1{margin-top:10px}
+/* ===== HALF LETTER 5.5 x 8.5 (for 2-up) ===== */
+.half{width:5.5in;height:8.5in;padding:.32in .32in .3in;display:flex;flex-direction:column;overflow:hidden}
+.half .top .logo{height:52px}
+.half .badge{width:64px;height:64px;font-size:18px}
+.half .badge small{font-size:7px}
+.half h1{font-size:35px;margin-top:10px}
+.half .sub{font-size:11.5px;margin-top:6px}
+.half .pills{gap:5px;margin-top:9px}
+.half .pills span{font-size:9px;padding:6px 9px}
+.half .feature{grid-template-columns:140px 1fr 130px;gap:12px;margin-top:16px}
+.half .feature .leaf{width:140px;height:140px}
+.half .feature .food{width:130px;height:140px}
+.half .feature .meet{font-size:9.5px}
+.half .feature h2{font-size:21px;margin:3px 0 5px}
+.half .feature .talk{font-size:12px}
+.half .feature .date{font-size:10px}
+.half .label{font-size:10.5px;margin:18px 0 8px}
+.half .docs{gap:7px}
+.half .doc{gap:6px}
+.half .doc .leaf{width:54px;height:54px}
+.half .doc b{font-size:9px}
+.half .doc span{font-size:7.8px}
+.half .chefs .ring{width:50px;height:50px;border-width:2px}
+.half .chef b{font-size:8.3px}
+.half .chef span{font-size:7.5px}
+.half .bar{padding:11px 12px;border-radius:12px;gap:10px}
+.half .bar .when{font-size:16px}
+.half .bar .dates{font-size:11px}
+.half .bar .where{font-size:8.6px;margin-top:4px}
+.half .bar .extra{font-size:7.8px;margin-top:5px}
+.half .save{gap:8px}
+.half .save .qr{width:70px;height:70px;padding:3px}
+.half .save .cta{font-size:12px;max-width:80px}
+.half .save .url{font-size:7.5px}
+.half .save .pill{font-size:8px;padding:5px 7px;margin-top:5px}
+
+
+.half .mid{gap:12px;grid-template-columns:.9fr 1.25fr}
+.half .learn ul{gap:3px}
+.half .learn li{font-size:9px;gap:5px}
+.half .learn li::before{width:7px;height:7px}
+.half .learn .closer{font-size:9px;margin-top:4px}
+.half .chefs{gap:4px}
+.half .freeline{margin-top:12px;font-size:10.5px;gap:7px}
+.half .free-pill{font-size:10.5px;padding:5px 10px}
+.half .freeline + h1{margin-top:7px}
+/* 2-up sheet: landscape letter */
+.sheet{width:11in;height:8.5in;display:flex;position:relative}
+.sheet::after{content:"";position:absolute;left:50%;top:.15in;bottom:.15in;border-left:1px dashed #B9C6BD}
+</style></head>
+<body>
+<!--CONTENT-->
+</body></html>
