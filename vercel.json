@@ -1,4 +1,7 @@
 {
   "buildCommand": "node tools/build.mjs",
-  "outputDirectory": "dist"
+  "outputDirectory": "dist",
+  "functions": {
+    "api/register.js": { "includeFiles": "content/site.json" }
+  }
 }
