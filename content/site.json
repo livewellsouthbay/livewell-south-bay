@@ -1,4 +1,21 @@
 {
+  "top": {
+    "headline": "A Plant-Based Lifestyle Speaker Series",
+    "when": "Four Sundays, 5 to 7 p.m.",
+    "dates": "February 21 and 28, March 7 and 14, 2027",
+    "place": "South Bay Adventist Church, Redondo Beach",
+    "button": "Save your free seat"
+  },
+  "register": {
+    "heading": "Register for your free seat",
+    "free": "Registration is free.",
+    "intro": "Please register everyone in your group, each with their own email, so we can plan seating and samples.",
+    "list": [
+      "Choose any or all of the four evenings.",
+      "You’ll get a confirmation email with dates, the address and parking.",
+      "Children are always welcome."
+    ]
+  },
   "evenings": {
     "feb21": {
       "talk": "Thrive at 50 and Beyond",

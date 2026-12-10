@@ -63,6 +63,11 @@ const story = data.story.paragraphs.map(p => `        <p>${rich(p)}</p>`).join("
 const alumni = data.alumni.map((a, i) => `        <li><div class="ring">${a.photo ? photo(a.photo, a.name, "", i > 0) : ""}</div><span>${esc(a.name)}</span></li>`).join("\n");
 const faq = data.faq.map(f => `      <details><summary>${esc(f.question)}</summary><p>${rich(f.answer)}</p></details>`).join("\n");
 
+// Top headline: keeps "Plant-Based" and the last two words from breaking apart
+const words = rich(data.top.headline).replace(/Plant-Based/g, "Plant&#8209;Based").split(" ");
+const headline = words.length > 2 && !data.top.headline.includes("[") ? `${words.slice(0, -2).join(" ")} <span class="nowrap">${words.slice(-2).join(" ")}</span>` : words.join(" ");
+const registerList = data.register.list.map(x => `          <li>${rich(x)}</li>`).join("\n");
+
 // ---- Google event data ----
 const site = String(data.settings.siteUrl).replace(/\/+$/, "");
 const abs = p => `${site}/${img(p || data.benefits.photo)}`;
@@ -94,7 +99,7 @@ const json = v => JSON.stringify(v, null, 2).replace(/</g, "\\u003c");
 
 const donationUrl = /^https?:\/\//i.test(String(data.settings.donationUrl).trim()) ? data.settings.donationUrl.trim() : "";
 const blocks = {
-  schema: json(schema), featuredPhoto, doctorCards, chefCards, schedule, books, benefitList, story, alumni, faq,
+  schema: json(schema), headline, registerList, featuredPhoto, doctorCards, chefCards, schedule, books, benefitList, story, alumni, faq,
   donateHidden: donationUrl ? "" : " hidden",
   thanksHidden: donationUrl ? " hidden" : "",
   donationUrlJson: json(donationUrl),

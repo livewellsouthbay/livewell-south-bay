@@ -306,14 +306,14 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:6px}
   <section class="hero" id="top" aria-labelledby="hero-h">
     <div class="wrap">
       <div class="hero-text">
-      <h1 id="hero-h">A Plant&#8209;Based Lifestyle <span class="nowrap">Speaker Series</span></h1>
+      <h1 id="hero-h">{{{headline}}}</h1>
       <div class="hero-info">
         <div class="facts">
-          <p><strong>Four Sundays, 5 to 7 p.m.</strong></p>
-          <p>February 21 and 28, March 7 and 14, 2027</p>
-          <p>South Bay Adventist Church, Redondo Beach</p>
+          <p><strong>{{top.when}}</strong></p>
+          <p>{{top.dates}}</p>
+          <p>{{top.place}}</p>
         </div>
-        <a class="btn btn-primary" href="#register">Save your free seat</a>
+        <a class="btn btn-primary" href="#register">{{top.button}}</a>
       </div>
       </div>
     </div>
@@ -396,13 +396,11 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:6px}
   <section class="section register" id="register" aria-labelledby="reg-h">
     <div class="wrap">
       <div class="reg-intro">
-        <h2 id="reg-h">Register for your free seat</h2>
-        <p class="free-big">Registration is free.</p>
-        <p>Please register everyone in your group, each with their own email, so we can plan seating and samples.</p>
+        <h2 id="reg-h">{{register.heading}}</h2>
+        <p class="free-big">{{register.free}}</p>
+        <p>{{register.intro}}</p>
         <ul>
-          <li>Choose any or all of the four evenings.</li>
-          <li>You’ll get a confirmation email with dates, the address and parking.</li>
-          <li>Children are always welcome.</li>
+{{{registerList}}}
         </ul>
       </div>
 

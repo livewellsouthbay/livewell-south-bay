@@ -15,6 +15,50 @@ content:
   path: content/site.json
   format: json
   fields:
+  - name: top
+    label: Top of page
+    type: object
+    fields:
+    - name: headline
+      label: Main headline
+      type: string
+      required: true
+    - name: when
+      label: Bold line (days and time)
+      type: string
+      required: true
+      description: Changing this does not change dates elsewhere on the site
+    - name: dates
+      label: Dates
+      type: string
+      required: true
+    - name: place
+      label: Place
+      type: string
+      required: true
+    - name: button
+      label: Button text
+      type: string
+      required: true
+  - name: register
+    label: Sign-up section
+    type: object
+    fields:
+    - name: heading
+      label: Heading
+      type: string
+      required: true
+    - name: free
+      label: Large line
+      type: string
+      required: true
+    - name: intro
+      label: Intro
+      type: text
+    - name: list
+      label: Bullet points
+      type: string
+      list: true
   - name: evenings
     label: Speakers, chefs and books
     type: object
