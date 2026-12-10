@@ -1,0 +1,502 @@
+# Form editor for teammates (app.pagescms.org). Each field maps to content/site.json.
+media:
+  input: assets/img
+  output: /assets/img
+  rename: true
+  extensions:
+  - jpg
+  - jpeg
+  - png
+  - webp
+content:
+- name: site
+  label: Website content
+  type: file
+  path: content/site.json
+  format: json
+  fields:
+  - name: evenings
+    label: Speakers, chefs and books
+    type: object
+    fields:
+    - name: feb21
+      label: February 21
+      type: object
+      fields:
+      - name: talk
+        label: Talk title
+        type: string
+        required: true
+      - name: name
+        label: Speaker name with credentials
+        type: string
+        required: true
+      - name: shortName
+        label: Speaker short name
+        type: string
+        description: Used on the sign-up checkboxes and confirmation email
+        required: true
+      - name: photo
+        label: Speaker photo
+        type: image
+        description: Square-ish, face centered
+      - name: bio
+        label: Speaker bio
+        type: text
+      - name: guests
+        label: Other people on stage
+        type: string
+        list: true
+      - name: scheduleLine
+        label: Schedule description
+        type: string
+      - name: scheduleTag
+        label: Schedule label
+        type: string
+        description: 'Example: Book signing'
+      - name: searchSummary
+        label: Summary shown on Google
+        type: text
+      - name: chef
+        label: Cooking demo
+        type: object
+        fields:
+        - name: name
+          label: Chef name
+          type: string
+          required: true
+        - name: shortName
+          label: Chef short name
+          type: string
+          required: true
+        - name: dish
+          label: Demo title
+          type: string
+        - name: photo
+          label: Chef photo
+          type: image
+        - name: bio
+          label: Chef bio
+          type: text
+      - name: book
+        label: Book
+        type: object
+        fields:
+        - name: title
+          label: Book title
+          type: string
+        - name: author
+          label: Author
+          type: string
+        - name: cover
+          label: Cover image
+          type: image
+        - name: link
+          label: Where to buy (full web address)
+          type: string
+    - name: feb28
+      label: February 28 (headliner)
+      type: object
+      fields:
+      - name: talk
+        label: Talk title
+        type: string
+        required: true
+      - name: name
+        label: Speaker name with credentials
+        type: string
+        required: true
+      - name: shortName
+        label: Speaker short name
+        type: string
+        description: Used on the sign-up checkboxes and confirmation email
+        required: true
+      - name: photo
+        label: Speaker photo
+        type: image
+        description: Square-ish, face centered
+      - name: bio
+        label: Speaker bio
+        type: text
+      - name: kicker
+        label: Small line above the name
+        type: string
+      - name: credentials
+        label: Line under the name
+        type: string
+      - name: guests
+        label: Other people on stage
+        type: string
+        list: true
+      - name: scheduleLine
+        label: Schedule description
+        type: string
+      - name: scheduleTag
+        label: Schedule label
+        type: string
+        description: 'Example: Book signing'
+      - name: searchSummary
+        label: Summary shown on Google
+        type: text
+      - name: chef
+        label: Cooking demo
+        type: object
+        fields:
+        - name: name
+          label: Chef name
+          type: string
+          required: true
+        - name: shortName
+          label: Chef short name
+          type: string
+          required: true
+        - name: dish
+          label: Demo title
+          type: string
+        - name: photo
+          label: Chef photo
+          type: image
+        - name: bio
+          label: Chef bio
+          type: text
+      - name: book
+        label: Book
+        type: object
+        fields:
+        - name: title
+          label: Book title
+          type: string
+        - name: author
+          label: Author
+          type: string
+        - name: cover
+          label: Cover image
+          type: image
+        - name: link
+          label: Where to buy (full web address)
+          type: string
+    - name: mar07
+      label: March 7
+      type: object
+      fields:
+      - name: talk
+        label: Talk title
+        type: string
+        required: true
+      - name: name
+        label: Speaker name with credentials
+        type: string
+        required: true
+      - name: shortName
+        label: Speaker short name
+        type: string
+        description: Used on the sign-up checkboxes and confirmation email
+        required: true
+      - name: photo
+        label: Speaker photo
+        type: image
+        description: Square-ish, face centered
+      - name: bio
+        label: Speaker bio
+        type: text
+      - name: guests
+        label: Other people on stage
+        type: string
+        list: true
+      - name: scheduleLine
+        label: Schedule description
+        type: string
+      - name: scheduleTag
+        label: Schedule label
+        type: string
+        description: 'Example: Book signing'
+      - name: searchSummary
+        label: Summary shown on Google
+        type: text
+      - name: chef
+        label: Cooking demo
+        type: object
+        fields:
+        - name: name
+          label: Chef name
+          type: string
+          required: true
+        - name: shortName
+          label: Chef short name
+          type: string
+          required: true
+        - name: dish
+          label: Demo title
+          type: string
+        - name: photo
+          label: Chef photo
+          type: image
+        - name: bio
+          label: Chef bio
+          type: text
+      - name: book
+        label: Book
+        type: object
+        fields:
+        - name: title
+          label: Book title
+          type: string
+        - name: author
+          label: Author
+          type: string
+        - name: cover
+          label: Cover image
+          type: image
+        - name: link
+          label: Where to buy (full web address)
+          type: string
+    - name: mar14
+      label: March 14
+      type: object
+      fields:
+      - name: talk
+        label: Talk title
+        type: string
+        required: true
+      - name: name
+        label: Speaker name with credentials
+        type: string
+        required: true
+      - name: shortName
+        label: Speaker short name
+        type: string
+        description: Used on the sign-up checkboxes and confirmation email
+        required: true
+      - name: photo
+        label: Speaker photo
+        type: image
+        description: Square-ish, face centered
+      - name: bio
+        label: Speaker bio
+        type: text
+      - name: guests
+        label: Other people on stage
+        type: string
+        list: true
+      - name: scheduleLine
+        label: Schedule description
+        type: string
+      - name: scheduleTag
+        label: Schedule label
+        type: string
+        description: 'Example: Book signing'
+      - name: searchSummary
+        label: Summary shown on Google
+        type: text
+      - name: chef
+        label: Cooking demo
+        type: object
+        fields:
+        - name: name
+          label: Chef name
+          type: string
+          required: true
+        - name: shortName
+          label: Chef short name
+          type: string
+          required: true
+        - name: dish
+          label: Demo title
+          type: string
+        - name: photo
+          label: Chef photo
+          type: image
+        - name: bio
+          label: Chef bio
+          type: text
+      - name: book
+        label: Book
+        type: object
+        fields:
+        - name: title
+          label: Book title
+          type: string
+        - name: author
+          label: Author
+          type: string
+        - name: cover
+          label: Cover image
+          type: image
+        - name: link
+          label: Where to buy (full web address)
+          type: string
+  - name: sections
+    label: Section headings
+    type: object
+    fields:
+    - name: speakers
+      label: More expert speakers
+      type: object
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: intro
+        label: Intro line
+        type: text
+    - name: chefs
+      label: Cooking demos
+      type: object
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: intro
+        label: Intro line
+        type: text
+    - name: schedule
+      label: Schedule
+      type: object
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: intro
+        label: Intro line
+        type: text
+      - name: note
+        label: Note under the schedule
+        type: string
+    - name: books
+      label: Book signing
+      type: object
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: intro
+        label: Intro line
+        type: text
+    - name: alumni
+      label: Alumni
+      type: object
+      fields:
+      - name: heading
+        label: Heading
+        type: string
+      - name: intro
+        label: Intro line
+        type: text
+  - name: benefits
+    label: Can food help you feel better?
+    type: object
+    fields:
+    - name: heading
+      label: Heading
+      type: string
+    - name: tagline
+      label: Tagline
+      type: string
+    - name: intro
+      label: Intro
+      type: text
+    - name: list
+      label: Benefits
+      type: string
+      list: true
+    - name: closer
+      label: Closing line
+      type: string
+    - name: extras
+      label: What every evening includes
+      type: string
+    - name: photo
+      label: Photo
+      type: image
+  - name: story
+    label: Our story
+    type: object
+    fields:
+    - name: heading
+      label: Heading
+      type: string
+    - name: paragraphs
+      label: Paragraphs
+      type: text
+      list: true
+    - name: photo
+      label: Photo
+      type: image
+  - name: location
+    label: Location
+    type: object
+    fields:
+    - name: parking
+      label: Parking
+      type: string
+    - name: accessibility
+      label: Accessibility
+      type: string
+    - name: photo
+      label: Photo
+      type: image
+  - name: faq
+    label: Questions and answers
+    type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{question}'
+    fields:
+    - name: question
+      label: Question
+      type: string
+      required: true
+    - name: answer
+      label: Answer
+      type: text
+      required: true
+  - name: alumni
+    label: Alumni speakers
+    type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{name}'
+    fields:
+    - name: name
+      label: Name
+      type: string
+      required: true
+    - name: photo
+      label: Photo
+      type: image
+  - name: email
+    label: Confirmation email
+    type: object
+    fields:
+    - name: subject
+      label: Subject line
+      type: string
+      required: true
+    - name: intro
+      label: Opening
+      type: text
+    - name: note
+      label: Extra note
+      type: text
+    - name: signoff
+      label: Sign-off
+      type: string
+  - name: settings
+    label: Settings
+    type: object
+    fields:
+    - name: contactEmail
+      label: Contact email
+      type: string
+      required: true
+    - name: donationUrl
+      label: Donation link
+      type: string
+      description: Leave empty to hide the donation step
+    - name: siteUrl
+      label: Website address
+      type: string
+      description: Change only when the domain goes live
+      required: true
