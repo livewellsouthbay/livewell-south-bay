@@ -45,8 +45,10 @@ I found these online. Confirm which store or link each speaker prefers.
 
 ## Registration and email
 - [x] Official email: info@livewellsouthbay.com (needs the domain, then forwarding or a mailbox)
-- [ ] Resend account and domain verification (steps in README)
-- [ ] Google Sheet and Apps Script, so registration can save
+- [x] Resend account and domain verification
+- [x] Google Sheet and Apps Script, so registration can save
+- [ ] Delete test rows from the signup sheet before launch
+- [ ] Confirm that mail sent to info@livewellsouthbay.com reaches someone
 - [ ] Donation link (enter in the editor under Settings; the donation step stays hidden until then)
 - [ ] Brevo account setup: attributes, lists, sender and reminder automations (steps in the repo README)
 - [ ] Check the Brevo plan's daily sending limit before emailing the full 3,000-person list
@@ -54,8 +56,9 @@ I found these online. Confirm which store or link each speaker prefers.
 - [ ] Decide reminder timing, for example 2 days before and the morning of each evening
 
 ## Domain and launch
-- [ ] Buy livewellsouthbay.com, connect it in Vercel, then change "Website address" in the editor
-- [ ] Regenerate the flyer QR code and web address once the domain is final. The current QR points to the placeholder Vercel address, so don't print the flyer until this is updated.
+- [x] livewellsouthbay.com connected in Vercel, website address updated
+- [x] Flyer QR code and address point to livewellsouthbay.com
+- [ ] Scan the flyer QR code to confirm it opens the site before printing
 - [ ] Test the schema with Google's Rich Results Test after the site is live
 - [ ] Start the list of event sites to post on (Eventbrite, Patch, Nextdoor, local calendars) and the agent prompt for posting
 

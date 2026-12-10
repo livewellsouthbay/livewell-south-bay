@@ -7,57 +7,37 @@ This file is the single source of truth for the Live Well South Bay website and 
 
 ---
 
-## Moving this project to a new chat (start here)
+## Start here
 
-A new chat remembers nothing from earlier chats. Everything it needs is in the project zip and this file.
+**Website:** https://www.livewellsouthbay.com
+**Code:** https://github.com/livewellsouthbay/livewell-south-bay (the GitHub copy is always the current one)
 
-### Step 1. Gather the files
+### Small changes: words and photos (no Claude, no GitHub needed)
 
-You need **`livewell-south-bay-site.zip`**, which is the whole project. It contains:
+1. Open your Pages CMS email invite, or go to https://app.pagescms.org and sign in with the invited email.
+2. Click **Website content**.
+3. Change the words. To swap a photo, click the trash icon on it, then add the new one (JPG, PNG or WEBP, not HEIC).
+4. Click **Save**. Wait about 2 minutes, then refresh the website.
 
-- the website
-- the photos
-- the registration code
-- the flyer source
-- this file
-- the to-do list (in `docs/`)
+### Bigger changes: ask Claude
 
-If the site is already on GitHub, the GitHub version is the most current. Download it from GitHub with Code, then Download ZIP, and use that instead of an older zip.
+You need a paid Claude plan (Pro or higher) and a GitHub account that has accepted the project invite.
 
-### Step 2. Start the new chat
-
-1. Open a new chat (inside a Claude Project if you use one).
-2. Upload `livewell-south-bay-site.zip`.
-3. Paste the message below as your first message, then add your request at the end.
+1. Go to https://claude.ai/code and sign in.
+2. Connect your GitHub account when asked.
+3. Choose the repository **livewellsouthbay/livewell-south-bay**.
+4. Attach this file and send:
 
 ```
-I'm continuing work on the Live Well South Bay website and flyer.
-The attached zip is the full project. Before doing anything:
-1. Unzip it and read PROJECT-INSTRUCTIONS.md and docs/Questions-and-Todos.md.
-2. Follow every rule in PROJECT-INSTRUCTIONS.md, especially the
-   design rules and the "How Claude should work on this project" section.
-3. When you're done, give me back an updated zip plus a preview I can open.
-
-My request: [describe the change here]
+I'm on the Live Well South Bay team and I'm not technical.
+Read PROJECT-INSTRUCTIONS.md in the repo and walk me through this
+one step at a time. My change: [describe it here]
 ```
 
-### Step 3. Get the result back
+5. Claude shows you what will change. When you're happy, say "publish it."
+6. Wait about 2 minutes, then refresh the website.
 
-Ask Claude for three things:
-
-- the updated zip
-- a preview link (Claude can publish `livewell-site-preview.html` as a private artifact)
-- new flyer PDFs and PNGs, if the change affects the flyer
-
-Then upload the changed files to GitHub, and Vercel updates the live site automatically.
-
-### Optional: use a Claude Project so you don't have to re-upload
-
-1. Create a Project called "Live Well South Bay."
-2. Paste this whole file into the Project's instructions.
-3. Add the zip to the Project's files.
-
-Every chat in that Project then starts with the context already loaded. When the zip changes, replace the old copy in the Project files.
+If the repository doesn't show up, or a change never appears, contact Thy-An.
 
 ---
 
@@ -80,7 +60,7 @@ Live Well South Bay is a free plant-based lifestyle speaker series (formerly the
 
 **Alumni speakers:** Ayesha Sherzai, MD; Hans Diehl, DrHSc, MPH, FACN; Alan Goldhamer, DC; Doug Lisle, PhD; Nathan Gershfeld, DC; Columbus Batiste, MD; James Loomis Jr., MD, MBA, FACLM; Matt Lederman, MD; Chef Ramses Bravo.
 
-**Domain (planned, not bought or connected yet):** livewellsouthbay.com. **Official email:** info@livewellsouthbay.com. **Account sign-ups:** southbaylivewell@gmail.com.
+**Domain:** livewellsouthbay.com, registered and managed at Tierra.net (DNS), connected to Vercel. The site runs at www. **Official email:** info@livewellsouthbay.com. **Account sign-ups:** southbaylivewell@gmail.com.
 
 **Not decided yet:** donation link. Open questions live in `docs/Questions-and-Todos.md`.
 
@@ -149,7 +129,7 @@ Live Well South Bay is a free plant-based lifestyle speaker series (formerly the
 
 ---
 
-## Files in the zip
+## Files in the repository
 
 ```
 livewell-south-bay/
@@ -190,23 +170,30 @@ Missing photos are tracked in the to-do doc: Dr. Sadeghi and the Tadlocks.
 
 ---
 
-## How teammates make changes (no coding)
+## What the form editor covers
 
-1. Go to app.pagescms.org and sign in with the email you were invited with. No GitHub account needed.
-2. Open "Website content," change the text or upload a photo, and click Save.
-3. Wait a minute or two, then refresh the live site.
-
-You can edit speaker and chef names, talk titles, bios and photos, books, section headings, benefits, our story, parking, accessibility, questions, alumni, the confirmation email wording, the contact email and the donation link.
+Top of page, sign-up section text, speaker and chef names, talk titles, bios and photos, books, section headings, benefits, our story, parking, accessibility, questions, alumni, the confirmation email wording, the contact email, the donation link and the website address.
 
 - To highlight text as a placeholder, wrap it in [square brackets]. For a link, type [words](https://address).
 - If a save breaks the build, the live site keeps the last good version.
-- Photos: JPG, 1,200 to 2,000 pixels on the long side, under 500 KB, face centered.
+- Photos: 1,200 to 2,000 pixels on the long side, under 500 KB, face centered.
 
-**Needs Claude (or a developer):** dates, times, address, the headline, page layout, new sections, and the flyer. The flyer does not update from the editor.
+**Needs Claude:** event dates and times, venue address, menu and footer, page layout, new sections and the flyer. The flyer does not update from the editor.
 
-**Dates** live in `tools/build.mjs`, `api/register.js`, `src/template.html` and `flyer-source/build.py`. Change them together.
+**Dates** live in `tools/build.mjs`, `api/register.js`, `src/template.html`, `content/site.json` and `flyer-source/build.py`. Change them together.
 
-**When livewellsouthbay.com is live:** change "Website address" in the editor under Settings, verify the domain in Resend, then update the flyer address and QR code before printing.
+## Services
+
+| What | Where |
+|---|---|
+| Hosting (publishes every save on `main`) | Vercel |
+| Domain and DNS | Tierra.net |
+| Confirmation emails, from info@livewellsouthbay.com | Resend |
+| Signups | Google Sheet, through an Apps Script web app |
+| Form editor | Pages CMS |
+| Email marketing, later | Brevo |
+
+Passwords and keys stay in each service. Never put them in this repository or in a chat.
 
 ---
 
@@ -217,7 +204,7 @@ These notes are for a new Claude chat.
 1. **Read first.** Read this file and `docs/Questions-and-Todos.md` before editing.
 2. **Edit the source.** Text and photo changes go in `content/site.json`. Layout goes in `src/template.html` and `tools/build.mjs`. Never edit `dist/`. A new editable field needs both `content/site.json` and `.pages.yml`. Never hand-edit `livewell-site-preview.html`, since it's generated.
 3. **Keep these in sync** when dates change: `tools/build.mjs`, `api/register.js`, `src/template.html`, `flyer-source/build.py`.
-4. **Preview.** Run `python3 tools/build-preview.py` and publish `livewell-site-preview.html` as an artifact so the user can review it.
+4. **Explain simply.** Teammates may not be technical. Give one step at a time, in plain words.
 5. **Check before delivering:**
    - Desktop around 1280 x 800 and mobile around 390 x 844 both look right.
    - Dr. Greger is at least partly visible on the first screen at both sizes.
@@ -229,11 +216,7 @@ These notes are for a new Claude chat.
    - Run `python3 build.py && python3 render.py` inside `flyer-source/`. This needs Playwright with Chromium, plus the Montserrat and Inter fonts.
    - Check that the page doesn't overflow and the bottom bar stays at the bottom.
    - The flyer prints at home, so keep white margins and no bleed.
-7. **Deliver.**
-   - an updated zip
-   - the preview link
-   - updated flyer files if they changed
-   - a short list of what changed
+7. **Publish.** Pull the latest `main` first, since teammates save through the editor. Describe the change (with a screenshot if it affects layout) and wait for the user to approve. Then get it onto `main`, which publishes it. If you can only push a branch, open a pull request and walk the user through clicking Merge. Afterward, confirm the Vercel deployment succeeded.
 8. **Update the to-do doc.** Add new open questions or guesses to `docs/Questions-and-Todos.md` instead of asking the user mid-task, unless the question blocks the work.
 
 ---
@@ -250,3 +233,4 @@ These notes are for a new Claude chat.
 - Alumni section and menu item added (left of FAQ), with all nine photos.
 - Shadow by Dr. Greger's neck removed from his photo.
 - Form editor (Pages CMS) added. Confirmation emails moved to Resend, with Brevo kept for marketing. Donation step hidden until a link is set.
+- Domain livewellsouthbay.com connected and Resend sending from info@. Top of page and sign-up text added to the editor.
