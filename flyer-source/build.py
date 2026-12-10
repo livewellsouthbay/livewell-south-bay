@@ -30,7 +30,7 @@ def card(cls):
   </div>
   <div class="bar">
     <div><p class="when">Sundays, 5 to 7 p.m.</p><p class="dates">Feb. 21 and 28, Mar. 7 and 14, 2027</p><p class="where">South Bay Adventist Church, 401 S. Prospect Ave., Redondo Beach. Free parking.</p><p class="extra">Free, fun and engaging health lectures, live cooking demos, book signings, raffles, door prizes and more.</p></div>
-    <div class="save"><div class="qr"><img src="qr.svg" alt=""></div><div><p class="cta">Save your free seat</p><p class="url">livewellsouthbay.vercel.app</p></div></div>
+    <div class="save"><div class="qr"><img src="qr.svg" alt=""></div><div><p class="cta">Save your free seat</p><p class="url">livewellsouthbay.com</p></div></div>
   </div>
 </div>'''
 t=open('flyer.html').read()
