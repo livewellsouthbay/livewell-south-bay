@@ -71,15 +71,14 @@
       "shortName": "Dr. Angie Sadeghi",
       "photo": "/assets/img/dr-angie-sadeghi.jpg",
       "bio": "Dual board-certified in Internal Medicine and Gastroenterology. Twenty-plus years of clinical practice with focus on plant-forward gut health, IBD/IBS management, advanced endoscopy, and metabolic weight management.",
-      "scheduleLine": "Angie Sadeghi, MD, with a cooking demo by Susan Jenson",
-      "scheduleTag": "Book signing",
-      "searchSummary": "Gastroenterologist Dr. Angie Sadeghi on the gut microbiome, plus a live cooking demo of quick, brain-healthy recipes with Dr. Ayesha Sherzai.",
+      "scheduleLine": "Angie Sadeghi, MD, with a cooking demo by Alexis Corrigan",
+      "searchSummary": "Gastroenterologist Dr. Angie Sadeghi on the gut microbiome, plus a live cooking demo of recipes to feed the gut microbiome.",
       "chef": {
-        "name": "Ayesha Sherzai, MD",
-        "shortName": "Dr. Ayesha Sherzai",
-        "dish": "Yummy Quick Recipes to Improve Brain Function",
-        "photo": "/assets/img/ayesha-sherzai.jpg",
-        "bio": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+        "name": "Alexis Corrigan",
+        "shortName": "Alexis Corrigan",
+        "dish": "Delicious and Quick Recipes to Improve the Gut Microbiome",
+        "photo": "/assets/img/alexis-corrigan.png",
+        "bio": "Alexis is a plant-based nutrition expert and master's candidate in nutrition science who loves turning evidence-based eating into simple, delicious food you can make at home."
       },
       "book": {
         "title": "A Better Brain with Age",
