@@ -27,11 +27,11 @@
       "scheduleTag": "Book signing",
       "searchSummary": "Plant-based nutrition pioneer Brenda Davis, RD, shares simple ways to support muscle, bone and healthy aging, plus a live cooking demo with Eydie Desser.",
       "chef": {
-        "name": "Eydie Desser",
-        "shortName": "Eydie Desser",
-        "dish": "Easy Recipes Seniors Love",
-        "photo": "/assets/img/eydie-desser.jpg",
-        "bio": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+        "name": "To Be Determined",
+        "shortName": "To Be Determined",
+        "dish": "To Be Determined",
+        "photo": "/assets/img/chef-tbd.png",
+        "bio": "Chef bio to be determined"
       },
       "book": {
         "title": "Plant-Powered Seniors",
@@ -100,7 +100,7 @@
         "name": "Susan Jenson",
         "shortName": "Susan Jenson",
         "dish": "Hyper-Nourishing Smoothies and Food",
-        "photo": "/assets/img/brooke-goldner-smoothie.jpg",
+        "photo": "/assets/img/chef-tbd.png",
         "bio": "Susan Jenson, RDN, is a plant-based certified Registered Dietitian and culinary educator."
       }
     }
