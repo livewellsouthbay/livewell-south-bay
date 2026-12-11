@@ -103,6 +103,12 @@
         "dish": "Hyper-Nourishing Smoothies and Food",
         "photo": "/assets/img/chef-tbd.png",
         "bio": "Susan Jenson, RDN, is a plant-based certified Registered Dietitian and culinary educator."
+      },
+      "book": {
+        "title": "How Not To Die",
+        "author": "Michael Greger, MD, FACLM",
+        "cover": "/assets/img/how-not-to-die.jpeg",
+        "link": "https://www.amazon.com/dp/1250066115?lv=shuf&channelId=500&plpRedirect=mhFallback"
       }
     }
   },
