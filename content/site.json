@@ -83,35 +83,25 @@
       "book": {
         "title": "The Trifecta of Health",
         "author": "Angie Sadeghi and Dan Holtz",
-        "cover": "/assets/img/book-better-brain-with-age.jpg",
+        "cover": "/assets/img/trifecta-of-health.jpeg",
         "link": "https://www.amazon.com/dp/0578570610?lv=shuf&channelId=500&plpRedirect=mhFallback"
       }
     },
     "mar14": {
-      "talk": "Hyper-Nourish and Move With Intention",
-      "name": "Brooke Goldner, MD",
-      "shortName": "Dr. Brooke Goldner",
-      "photo": "/assets/img/brooke-goldner.jpg",
-      "bio": "Join Dr. Goldner, celebrity trainer Thomas “Tad” Tadlock, MS, and their son Solomon for an evening on food, movement and autoimmune health. Dr. Goldner, author of Goodbye Lupus, will share her lupus experience and hyper-nourishment approach. Tad, author of Miracle Metabolism, will show how intentional movement builds strength.",
-      "guests": [
-        "Thomas \"Tad\" Tadlock, MS",
-        "Solomon Tadlock"
-      ],
-      "scheduleLine": "Brooke Goldner, MD, with Thomas “Tad” Tadlock, MS, and Solomon Tadlock, plus a smoothie demo by Dr. Goldner",
+      "talk": "A Great Plant-Based Lecture TBD",
+      "name": "To Be Determined",
+      "shortName": "To Be Determined",
+      "photo": "/assets/img/doctor-tbd.png",
+      "bio": "To be determined",
+      "scheduleLine": "To Be Determined",
       "scheduleTag": "Final door prize",
-      "searchSummary": "Dr. Brooke Goldner, trainer Thomas \"Tad\" Tadlock and Solomon Tadlock on food, movement and autoimmune health, plus a live demo of hyper-nourishing smoothies.",
+      "searchSummary": "To Be Determined ",
       "chef": {
-        "name": "Brooke Goldner, MD",
-        "shortName": "Dr. Brooke Goldner",
+        "name": "Susan Jenson",
+        "shortName": "Susan Jenson",
         "dish": "Hyper-Nourishing Smoothies and Food",
         "photo": "/assets/img/brooke-goldner-smoothie.jpg",
-        "bio": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
-      },
-      "book": {
-        "title": "Goodbye Lupus, Hello Delicious",
-        "author": "Brooke Goldner, MD",
-        "cover": "/assets/img/book-goodbye-lupus-hello-delicious.jpg",
-        "link": "https://www.amazon.com/Goodbye-Lupus-Hello-Delicious-Hyper-Nourishing/dp/B0CX6LYS4P"
+        "bio": "Susan Jenson, RDN, is a plant-based certified Registered Dietitian and culinary educator."
       }
     }
   },
