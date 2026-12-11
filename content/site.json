@@ -19,11 +19,10 @@
   "evenings": {
     "feb21": {
       "talk": "Thrive at 50 and Beyond",
-      "shortName": "Brenda Davis, RD",
       "name": "Brenda Davis, RD",
+      "shortName": "Brenda Davis, RD",
       "photo": "/assets/img/brenda-davis.jpg",
       "bio": "Plant-based nutrition pioneer Brenda Davis will show you how to eat well, stay strong and thrive at 50 and beyond. Drawing on her new book, Plant-Powered Seniors, she’ll share simple, practical ways to support muscle, bone and healthy aging, with ideas you can bring straight to your kitchen.",
-      "guests": [],
       "scheduleLine": "Brenda Davis, RD, with a cooking demo by Eydie Desser",
       "scheduleTag": "Book signing",
       "searchSummary": "Plant-based nutrition pioneer Brenda Davis, RD, shares simple ways to support muscle, bone and healthy aging, plus a live cooking demo with Eydie Desser.",
@@ -43,13 +42,12 @@
     },
     "feb28": {
       "talk": "How Not to Hurt",
-      "shortName": "Dr. Michael Greger",
       "name": "Michael Greger, MD, FACLM",
+      "shortName": "Dr. Michael Greger",
       "photo": "/assets/img/michael-greger.jpg",
       "bio": "Dr. Michael Greger is known for making nutrition research clear and practical. At this event, he’ll share insights from his newest book, How Not to Hurt, which explores food and lifestyle strategies for managing pain.",
       "kicker": "Meet New York Times bestselling author",
       "credentials": "Physician and founder of NutritionFacts.org",
-      "guests": [],
       "scheduleLine": "Michael Greger, MD, FACLM, with a cooking demo by Chef AJ",
       "scheduleTag": "Book signing",
       "searchSummary": "New York Times bestselling author Dr. Michael Greger shares food and lifestyle strategies for managing pain from his new book, How Not to Hurt, plus a live cooking demo with Chef AJ.",
@@ -69,11 +67,10 @@
     },
     "mar07": {
       "talk": "Your Gut Microbiome",
-      "shortName": "Dr. Angie Sadeghi",
       "name": "Angie Sadeghi, MD",
-      "photo": "",
+      "shortName": "Dr. Angie Sadeghi",
+      "photo": "/assets/img/dr-angie-sadeghi.jpg",
       "bio": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
-      "guests": [],
       "scheduleLine": "Angie Sadeghi, MD, with a cooking demo by Ayesha Sherzai, MD",
       "scheduleTag": "Book signing",
       "searchSummary": "Gastroenterologist Dr. Angie Sadeghi on the gut microbiome, plus a live cooking demo of quick, brain-healthy recipes with Dr. Ayesha Sherzai.",
@@ -93,8 +90,8 @@
     },
     "mar14": {
       "talk": "Hyper-Nourish and Move With Intention",
-      "shortName": "Dr. Brooke Goldner",
       "name": "Brooke Goldner, MD",
+      "shortName": "Dr. Brooke Goldner",
       "photo": "/assets/img/brooke-goldner.jpg",
       "bio": "Join Dr. Goldner, celebrity trainer Thomas “Tad” Tadlock, MS, and their son Solomon for an evening on food, movement and autoimmune health. Dr. Goldner, author of Goodbye Lupus, will share her lupus experience and hyper-nourishment approach. Tad, author of Miracle Metabolism, will show how intentional movement builds strength.",
       "guests": [
@@ -275,7 +272,6 @@
   },
   "settings": {
     "contactEmail": "info@livewellsouthbay.com",
-    "donationUrl": "",
     "siteUrl": "https://www.livewellsouthbay.com"
   }
 }
