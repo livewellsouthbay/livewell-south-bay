@@ -218,12 +218,12 @@
       "answer": "Yes. All sessions will be live-streamed and a link will be available after the event."
     },
     {
-      "question": "Is this medical advice?",
-      "answer": "No. The series is educational, so always talk with your doctor before changing your diet, exercise or treatment."
-    },
-    {
       "question": "Are previous years' lectures and cooking demos available to view?",
       "answer": "Yes! Right here: "
+    },
+    {
+      "question": "Is this medical advice?",
+      "answer": "No. The series is educational, so always talk with your doctor before changing your diet, exercise or treatment."
     }
   ],
   "alumni": [
