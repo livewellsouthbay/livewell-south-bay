@@ -25,7 +25,7 @@
       "bio": "Plant-based nutrition pioneer Brenda Davis will show you how to eat well, stay strong and thrive at 50 and beyond. Drawing on her new book, Plant-Powered Seniors, she’ll share simple, practical ways to support muscle, bone and healthy aging, with ideas you can bring straight to your kitchen.",
       "scheduleLine": "Brenda Davis, RD, with a cooking demo by Eydie Desser",
       "scheduleTag": "Book signing",
-      "searchSummary": "Plant-based nutrition pioneer Brenda Davis, RD, shares simple ways to support muscle, bone and healthy aging, plus a live cooking demo with Eydie Desser.",
+      "searchSummary": "Plant-based nutrition pioneer Brenda Davis, RD, shares simple ways to support muscle, bone and healthy aging, plus a live cooking demo with chef TBD.",
       "chef": {
         "name": "To Be Determined",
         "shortName": "To Be Determined",
@@ -48,7 +48,7 @@
       "bio": "Dr. Michael Greger is known for making nutrition research clear and practical. At this event, he’ll share insights from his newest book, How Not to Hurt, which explores food and lifestyle strategies for managing pain.",
       "kicker": "Meet New York Times bestselling author",
       "credentials": "Physician and founder of NutritionFacts.org",
-      "scheduleLine": "Michael Greger, MD, FACLM, with a cooking demo by Chef AJ",
+      "scheduleLine": "Dr. Michael Greger, with a cooking demo by Chef AJ",
       "scheduleTag": "Book signing",
       "searchSummary": "New York Times bestselling author Dr. Michael Greger shares food and lifestyle strategies for managing pain from his new book, How Not to Hurt, plus a live cooking demo with Chef AJ.",
       "chef": {
@@ -56,11 +56,11 @@
         "shortName": "Chef AJ",
         "dish": "Reducing Pain Through Food",
         "photo": "/assets/img/chef-aj.jpg",
-        "bio": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+        "bio": "Chef AJ, the Queen of Quick and Easy plant-based cooking, is a chef, author, instructor, and host of Healthy Living with CHEF AJ on Foody TV. She creates oil-free, refined sugar-free, and salt-free recipes. Her books include Unprocessed, The Secrets to Ultimate Weight Loss, and A Date With Dessert. Former Executive Pastry Chef at Santé, she was inducted into the Vegetarian Hall of Fame in 2018."
       },
       "book": {
         "title": "How Not to Hurt",
-        "author": "Michael Greger, MD, FACLM",
+        "author": "Dr. Michael Greger",
         "cover": "/assets/img/book-how-not-to-hurt.jpg",
         "link": "https://us.macmillan.com/books/9781250385802/hownottohurt/"
       }
@@ -71,7 +71,7 @@
       "shortName": "Dr. Angie Sadeghi",
       "photo": "/assets/img/dr-angie-sadeghi.jpg",
       "bio": "Dual board-certified in Internal Medicine and Gastroenterology. Twenty-plus years of clinical practice with focus on plant-forward gut health, IBD/IBS management, advanced endoscopy, and metabolic weight management.",
-      "scheduleLine": "Angie Sadeghi, MD, with a cooking demo by Alexis Corrigan",
+      "scheduleLine": "Dr. Angie Sadeghi, with a cooking demo by Alexis Corrigan",
       "scheduleTag": "Door Prizes and Book Sales",
       "searchSummary": "Gastroenterologist Dr. Angie Sadeghi on the gut microbiome, plus a live cooking demo of recipes to feed the gut microbiome.",
       "chef": {
@@ -83,7 +83,7 @@
       },
       "book": {
         "title": "The Trifecta of Health",
-        "author": "Angie Sadeghi and Dan Holtz",
+        "author": "Dr. Angie Sadeghi and Dan Holtz",
         "cover": "/assets/img/trifecta-of-health.jpeg",
         "link": "https://www.amazon.com/dp/0578570610?lv=shuf&channelId=500&plpRedirect=mhFallback"
       }
