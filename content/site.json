@@ -123,12 +123,12 @@
     },
     "schedule": {
       "heading": "The four evenings",
-      "intro": "Doors open at 4:30 p.m. Talks and demos run 5 to 7 p.m. Come to one, or come to all four.",
+      "intro": "Doors open at 4:15 p.m. Talks and demos run 5 to 7 p.m. Come to one, or come to all four.",
       "note": "Attend all four evenings for the best chance at the final door prize."
     },
     "books": {
-      "heading": "Bring a book to get signed",
-      "intro": "Each doctor will sign books before their talk, and some may stay after. Purchase a book there or pick up a copy ahead of time and bring it along."
+      "heading": "Bring or buy a book to get signed",
+      "intro": "Each speaker will sign books before their talk, and some may stay after. Purchase a book there or pick up a copy ahead of time and bring it along."
     },
     "alumni": {
       "heading": "Alumni speakers",
@@ -258,6 +258,10 @@
     {
       "name": "Chef Ramses Bravo",
       "photo": "/assets/img/alumni-ramses-bravo.jpg"
+    },
+    {
+      "name": "Caryn Dugan",
+      "photo": "/assets/img/caryn-dugan.jpg"
     }
   ],
   "email": {
