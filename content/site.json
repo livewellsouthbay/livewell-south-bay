@@ -123,8 +123,8 @@
     },
     "schedule": {
       "heading": "The four evenings",
-      "intro": "Doors open at 4:15 p.m. Talks and demos run 5 to 7 p.m. Come to one, or come to all four.",
-      "note": "Attend all four evenings for the best chance at the final door prize."
+      "intro": "Doors open at 4:15 p.m. Talks and demos run 5 to 7 p.m. Come to one, or come to all four and increase your chance of winning the grand showstopper door prize.",
+      "note": "Attend all four evenings for the best chance at the final grand showstopper door prize. Note: Speaker lineup subject to change."
     },
     "books": {
       "heading": "Bring or buy a book to get signed",
@@ -160,8 +160,8 @@
     "photo": "/assets/img/food-rainbow-bowl.jpg"
   },
   "location": {
-    "parking": "Free in the church lot and on Opal Street",
-    "accessibility": "[Accessible entry. Details coming soon.]",
+    "parking": "Free in the church lot, on Opal Street and at the Lighthouse Funeral Home on the corner of Prospect Ave and Torrance Blvd.",
+    "accessibility": "Accessible entry available",
     "photo": "/assets/img/food-mushrooms-tomatoes.jpg"
   },
   "faq": [
@@ -171,7 +171,7 @@
     },
     {
       "question": "When and where is it?",
-      "answer": "Sundays, February 21 and 28 and March 7 and 14, 2027, from 5 to 7 p.m. at South Bay Adventist Church, 401 S. Prospect Ave., Redondo Beach. Doors open at 4:30 p.m."
+      "answer": "Sundays, February 21 and 28 and March 7 and 14, 2027, from 5 to 7 p.m. at South Bay Adventist Church, 401 S. Prospect Ave., Redondo Beach. Doors open at 4:14 p.m."
     },
     {
       "question": "Do I need to register?",
@@ -179,7 +179,7 @@
     },
     {
       "question": "Do I have to attend all four evenings?",
-      "answer": "No, but attending all four increases your chances of winning the final door prize."
+      "answer": "No, but attending all four increases your chances of winning the grand showstopper final door prize."
     },
     {
       "question": "Do I need to be vegan or plant-based?",
@@ -195,7 +195,7 @@
     },
     {
       "question": "What about food allergies?",
-      "answer": "[Ingredients and common allergens will be labeled at each tasting table. If you have a serious allergy, please check with a volunteer at the welcome table before tasting.]"
+      "answer": "Every dish demoed comes with a printed recipe and full ingredient list, plus samples to taste! Please review the ingredients before sampling, especially if you have any allergies."
     },
     {
       "question": "Is this a religious program?",
@@ -203,23 +203,27 @@
     },
     {
       "question": "Can I bring friends or children?",
-      "answer": "Yes. Please register each friend and family member individually ahead of time so we have an accurate head count. Children are always welcome."
+      "answer": "Yes. Please register each friend and family member individually ahead of time so we have an accurate head count. Children are always welcome but need to be registered if they need their own seat."
     },
     {
       "question": "Will books be available for signing?",
-      "answer": "Every doctor speaker will sign books before the event they’re speaking at. Some may stay to sign afterward as well."
+      "answer": "Bring a book from home or buy one at the event in the lobby. "
     },
     {
       "question": "Is there parking and accessible entry?",
-      "answer": "Yes and yes. There is a parking lot at the church and free street parking on Opal Street."
+      "answer": "Yes and yes. There is a parking lot at the church and free street parking on Opal Street and at the Lighthouse Funeral Home at the corner of Prospect Ave and Torrance Blvd."
     },
     {
       "question": "Will sessions be recorded?",
-      "answer": "Yes. [We’ll share where to watch after the series.]"
+      "answer": "Yes. All sessions will be live-streamed and a link will be available after the event."
     },
     {
       "question": "Is this medical advice?",
       "answer": "No. The series is educational, so always talk with your doctor before changing your diet, exercise or treatment."
+    },
+    {
+      "question": "Are previous years' lectures and cooking demos available to view?",
+      "answer": "Yes! Right here: "
     }
   ],
   "alumni": [
