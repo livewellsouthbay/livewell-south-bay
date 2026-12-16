@@ -27,11 +27,11 @@
       "scheduleTag": "Book signing",
       "searchSummary": "Plant-based nutrition pioneer Brenda Davis, RD, shares simple ways to support muscle, bone and healthy aging, plus a live cooking demo with Susan Jenson.",
       "chef": {
-        "name": "Susan Jenson",
-        "shortName": "Susan Jenson",
+        "name": "Coming soon",
+        "shortName": "Coming soon",
         "dish": "Simple Meals the Whole Family Will Love",
-        "photo": "/assets/img/susan-jenson-headshot.png",
-        "bio": "Susan Jenson is a certified plant-based nutritionist, culinary educator, and former registered dietitian who has helped the South Bay community live happier, healthier lives for over 30 years."
+        "photo": "/assets/img/coming-soon.png",
+        "bio": "Plant-based nutritionist or chef to be announced soon. "
       },
       "book": {
         "title": "Plant-Powered Seniors",
@@ -90,7 +90,7 @@
     },
     "mar14": {
       "talk": "Another Great Lecture TBD",
-      "name": "Coming Soon",
+      "name": "Coming soon",
       "shortName": "Coming Soon",
       "photo": "/assets/img/coming-soon.png",
       "bio": "Another great expert in lifestyle medicine and plant-based nutrition will be featured here. Check back again soon!",
@@ -98,11 +98,11 @@
       "scheduleTag": "Final door prize",
       "searchSummary": "Free expert health lectures and live cooking demos in Redondo Beach. Four Sunday evenings, Feb 21 to Mar 14. Plant-based living made practical. Save your spot.",
       "chef": {
-        "name": "Susan Jenson",
-        "shortName": "Susan Jenson",
+        "name": "Coming soon",
+        "shortName": "Coming soon",
         "dish": "Healthy Sweets and Snacks",
-        "photo": "/assets/img/susan-jenson-headshot.png",
-        "bio": "Susan Jenson is a certified plant-based nutritionist, culinary educator, and former registered dietitian who has helped the South Bay community live happier, healthier lives for over 30 years."
+        "photo": "/assets/img/coming-soon.png",
+        "bio": "Plant-based nutritionist or chef to be announced soon. "
       },
       "book": {
         "title": "How Not To Die",
@@ -187,7 +187,7 @@
     },
     {
       "question": "What happens each evening?",
-      "answer": "An fun and engaging expert health lecture will be followed by a live cooking demo and tasting."
+      "answer": "A fun and engaging expert health lecture will be followed by a live cooking demo and tasting."
     },
     {
       "question": "Will there be food?",
