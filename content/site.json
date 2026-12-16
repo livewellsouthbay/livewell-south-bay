@@ -66,7 +66,7 @@
       }
     },
     "mar07": {
-      "talk": "Your Gut Microbiome",
+      "talk": "Plants and Your Gut: Where to Start",
       "name": "Angie Sadeghi, MD",
       "shortName": "Dr. Angie Sadeghi",
       "photo": "/assets/img/angie-sadeghi.jpg",
@@ -79,7 +79,7 @@
         "shortName": "Alexis Corrigan",
         "dish": "Delicious and Quick Recipes to Improve Gut Health",
         "photo": "/assets/img/alexis-corrigan.png",
-        "bio": "Alexis is a plant-based nutrition expert and master's candidate in nutrition science who loves turning evidence-based eating into simple, delicious food you can make at home."
+        "bio": "Alexis is a plant-based nutrition expert and master's candidate in nutrition science who loves turning evidence-based eating into delicious, no fuss meals you can make at home."
       },
       "book": {
         "title": "The Trifecta of Health",
@@ -89,14 +89,14 @@
       }
     },
     "mar14": {
-      "talk": "A Great Plant-Based Lecture TBD",
-      "name": "To Be Determined",
-      "shortName": "To Be Determined",
-      "photo": "/assets/img/doctor-tbd.png",
-      "bio": "To be determined",
-      "scheduleLine": "To Be Determined",
+      "talk": "Another Great Lecture TBD",
+      "name": "Coming Soon",
+      "shortName": "Coming Soon",
+      "photo": "/assets/img/coming-soon.png",
+      "bio": "Another great expert in lifestyle medicine and plant-based nutrition will be featured here. Check back again soon!",
+      "scheduleLine": "Coming soon",
       "scheduleTag": "Final door prize",
-      "searchSummary": "To Be Determined ",
+      "searchSummary": "Free expert health lectures and live cooking demos in Redondo Beach. Four Sunday evenings, Feb 21 to Mar 14. Plant-based living made practical. Save your spot.",
       "chef": {
         "name": "Susan Jenson",
         "shortName": "Susan Jenson",
