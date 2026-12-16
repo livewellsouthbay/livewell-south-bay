@@ -43,7 +43,7 @@
     "feb28": {
       "talk": "How Not to Hurt",
       "name": "Dr. Michael Greger",
-      "shortName": "Michael Greger, MD, FACLM",
+      "shortName": "Dr. Michael Greger",
       "photo": "/assets/img/michael-greger.jpg",
       "bio": "Dr. Michael Greger is known for making nutrition research clear and practical. At this event, he’ll share insights from his newest book, How Not to Hurt, which explores food and lifestyle strategies for managing pain.",
       "kicker": "Meet New York Times bestselling author",
@@ -187,7 +187,7 @@
     },
     {
       "question": "What happens each evening?",
-      "answer": "An expert health lecture followed by a live cooking demo."
+      "answer": "An fun and engaging expert health lecture will be followed by a live cooking demo and tasting."
     },
     {
       "question": "Will there be food?",
@@ -219,7 +219,7 @@
     },
     {
       "question": "Are previous years' lectures and cooking demos available to view?",
-      "answer": "Yes! Right here: "
+      "answer": "Coming soon. "
     },
     {
       "question": "Is this medical advice?",
