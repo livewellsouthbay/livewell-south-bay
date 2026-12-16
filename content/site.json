@@ -23,15 +23,15 @@
       "shortName": "Brenda Davis, RD",
       "photo": "/assets/img/brenda-davis.jpg",
       "bio": "Plant-based nutrition pioneer Brenda Davis will show you how to eat well, stay strong and thrive at 50 and beyond. Drawing on her new book, Plant-Powered Seniors, she’ll share simple, practical ways to support muscle, bone and healthy aging, with ideas you can bring straight to your kitchen.",
-      "scheduleLine": "Brenda Davis, RD, with a cooking demo by Eydie Desser",
+      "scheduleLine": "Brenda Davis, RD, with a cooking demo by Susan Jenson",
       "scheduleTag": "Book signing",
-      "searchSummary": "Plant-based nutrition pioneer Brenda Davis, RD, shares simple ways to support muscle, bone and healthy aging, plus a live cooking demo with chef TBD.",
+      "searchSummary": "Plant-based nutrition pioneer Brenda Davis, RD, shares simple ways to support muscle, bone and healthy aging, plus a live cooking demo with Susan Jenson.",
       "chef": {
-        "name": "To Be Determined",
-        "shortName": "To Be Determined",
-        "dish": "To Be Determined",
-        "photo": "/assets/img/chef-tbd.png",
-        "bio": "Chef bio to be determined"
+        "name": "Susan Jenson",
+        "shortName": "Susan Jenson",
+        "dish": "Simple Meals the Whole Family Will Love",
+        "photo": "/assets/img/susan-jenson-headshot.png",
+        "bio": "Susan Jenson is a certified plant-based nutritionist, culinary educator, and former registered dietitian who has helped the South Bay community live happier, healthier lives for over 30 years."
       },
       "book": {
         "title": "Plant-Powered Seniors",
@@ -77,7 +77,7 @@
       "chef": {
         "name": "Alexis Corrigan",
         "shortName": "Alexis Corrigan",
-        "dish": "Delicious and Quick Recipes to Improve the Gut Microbiome",
+        "dish": "Delicious and Quick Recipes to Improve Gut Health",
         "photo": "/assets/img/alexis-corrigan.png",
         "bio": "Alexis is a plant-based nutrition expert and master's candidate in nutrition science who loves turning evidence-based eating into simple, delicious food you can make at home."
       },
@@ -100,9 +100,9 @@
       "chef": {
         "name": "Susan Jenson",
         "shortName": "Susan Jenson",
-        "dish": "Hyper-Nourishing Smoothies and Food",
-        "photo": "/assets/img/chef-tbd.png",
-        "bio": "Susan Jenson, RDN, is a plant-based certified Registered Dietitian and culinary educator."
+        "dish": "Healthy Sweets and Snacks",
+        "photo": "/assets/img/susan-jenson-headshot.png",
+        "bio": "Susan Jenson is a certified plant-based nutritionist, culinary educator, and former registered dietitian who has helped the South Bay community live happier, healthier lives for over 30 years."
       },
       "book": {
         "title": "How Not To Die",
