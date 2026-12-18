@@ -27,11 +27,11 @@
       "scheduleTag": "Book signing",
       "searchSummary": "Plant-based nutrition pioneer Brenda Davis, RD, shares simple ways to support muscle, bone and healthy aging, plus a live cooking demo with Susan Jenson.",
       "chef": {
-        "name": "Coming soon",
-        "shortName": "Coming soon",
+        "name": "Susan Jenson",
+        "shortName": "Susan Jenson",
         "dish": "Simple Meals the Whole Family Will Love",
-        "photo": "/assets/img/coming-soon.png",
-        "bio": "Plant-based nutritionist or chef to be announced soon. "
+        "photo": "/assets/img/susan-jenson-headshot.png",
+        "bio": "Plant-based nutrition educator and retired registered dietitian. "
       },
       "book": {
         "title": "Plant-Powered Seniors",
@@ -79,7 +79,7 @@
         "shortName": "Alexis Corrigan",
         "dish": "Delicious and Quick Recipes to Improve Gut Health",
         "photo": "/assets/img/alexis-corrigan.png",
-        "bio": "Alexis is a plant-based nutrition expert and master's candidate in nutrition science who loves turning evidence-based eating into delicious, no fuss meals you can make at home."
+        "bio": "Plant-based nutrition educator and master's candidate in nutrition science who loves turning evidence-based eating into delicious, no fuss meals you can make at home."
       },
       "book": {
         "title": "The Trifecta of Health",
@@ -98,11 +98,11 @@
       "scheduleTag": "Final door prize",
       "searchSummary": "Free expert health lectures and live cooking demos in Redondo Beach. Four Sunday evenings, Feb 21 to Mar 14. Plant-based living made practical. Save your spot.",
       "chef": {
-        "name": "Coming soon",
-        "shortName": "Coming soon",
+        "name": "Susan Jenson",
+        "shortName": "Susan Jenson",
         "dish": "Healthy Sweets and Snacks",
-        "photo": "/assets/img/coming-soon.png",
-        "bio": "Plant-based nutritionist or chef to be announced soon. "
+        "photo": "/assets/img/susan-jenson-headshot.png",
+        "bio": "Plant-based nutrition educator and retired registered dietitian. "
       },
       "book": {
         "title": "How Not To Die",
