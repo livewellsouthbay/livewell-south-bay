@@ -228,28 +228,28 @@
   ],
   "alumni": [
     {
+      "name": "Alan Goldhamer, DC",
+      "photo": "/assets/img/alumni-alan-goldhamer.jpg"
+    },
+    {
       "name": "Ayesha Sherzai, MD",
       "photo": "/assets/img/ayesha-sherzai.jpg"
     },
     {
-      "name": "Hans Diehl, DrHSc, MPH, FACN",
-      "photo": "/assets/img/alumni-hans-diehl.jpg"
+      "name": "Caryn Dugan",
+      "photo": "/assets/img/caryn-dugan.jpg"
     },
     {
-      "name": "Alan Goldhamer, DC",
-      "photo": "/assets/img/alumni-alan-goldhamer.jpg"
+      "name": "Columbus Batiste, MD",
+      "photo": "/assets/img/alumni-columbus-batiste.jpg"
     },
     {
       "name": "Doug Lisle, PhD",
       "photo": "/assets/img/alumni-doug-lisle.jpg"
     },
     {
-      "name": "Nathan Gershfeld, DC",
-      "photo": "/assets/img/alumni-nathan-gershfeld.jpg"
-    },
-    {
-      "name": "Columbus Batiste, MD",
-      "photo": "/assets/img/alumni-columbus-batiste.jpg"
+      "name": "Hans Diehl, DrHSc, MPH, FACN",
+      "photo": "/assets/img/alumni-hans-diehl.jpg"
     },
     {
       "name": "James Loomis Jr., MD, MBA, FACLM",
@@ -260,12 +260,12 @@
       "photo": "/assets/img/alumni-matt-lederman.jpg"
     },
     {
-      "name": "Chef Ramses Bravo",
-      "photo": "/assets/img/alumni-ramses-bravo.jpg"
+      "name": "Nathan Gershfeld, DC",
+      "photo": "/assets/img/alumni-nathan-gershfeld.jpg"
     },
     {
-      "name": "Caryn Dugan",
-      "photo": "/assets/img/caryn-dugan.jpg"
+      "name": "Chef Ramses Bravo",
+      "photo": "/assets/img/alumni-ramses-bravo.jpg"
     }
   ],
   "email": {
