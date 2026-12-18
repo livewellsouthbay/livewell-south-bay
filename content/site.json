@@ -75,11 +75,11 @@
       "scheduleTag": "Door Prizes and Book Sales",
       "searchSummary": "Gastroenterologist Dr. Angie Sadeghi on the gut microbiome, plus a live cooking demo of recipes to feed the gut microbiome.",
       "chef": {
-        "name": "Alexis Corrigan",
-        "shortName": "Alexis Corrigan",
-        "dish": "Delicious and Quick Recipes to Improve Gut Health",
-        "photo": "/assets/img/alexis-corrigan.png",
-        "bio": "Plant-based nutrition educator and master's candidate in nutrition science who loves turning evidence-based eating into delicious, no fuss meals you can make at home."
+        "name": "Manette McDermott",
+        "shortName": "Manette McDermott",
+        "dish": "Delicious Fermented Recipes to Improve Gut Health",
+        "photo": "/assets/img/manette-mcdermott.png",
+        "bio": "Founder of of muun chi, a 100% organic, plant-based fermenting kitchen and shop in Redondo Beach focused on prebiotic, probiotic, and gut-health foods. Located at 1951 Artesia Blvd in North Redondo Beach."
       },
       "book": {
         "title": "The Trifecta of Health",
@@ -98,11 +98,11 @@
       "scheduleTag": "Final door prize",
       "searchSummary": "Free expert health lectures and live cooking demos in Redondo Beach. Four Sunday evenings, Feb 21 to Mar 14. Plant-based living made practical. Save your spot.",
       "chef": {
-        "name": "Susan Jenson",
-        "shortName": "Susan Jenson",
+        "name": "Alexis Corrigan",
+        "shortName": "Alexis Corrigan",
         "dish": "Healthy Sweets and Snacks",
-        "photo": "/assets/img/susan-jenson-headshot.png",
-        "bio": "Plant-based nutrition educator and retired registered dietitian. "
+        "photo": "/assets/img/alexis-corrigan.png",
+        "bio": "Plant-based nutrition educator and master's candidate in nutrition science who loves turning evidence-based eating into delicious, no fuss meals you can make at home."
       },
       "book": {
         "title": "How Not To Die",
