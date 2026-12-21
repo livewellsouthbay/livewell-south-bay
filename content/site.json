@@ -27,11 +27,11 @@
       "scheduleTag": "Book signing",
       "searchSummary": "Plant-based nutrition pioneer Brenda Davis, RD, shares simple ways to support muscle, bone and healthy aging, plus a live cooking demo with Susan Jenson.",
       "chef": {
-        "name": "Susan Jenson",
-        "shortName": "Susan Jenson",
+        "name": "Chef AJ",
+        "shortName": "Chef AJ",
         "dish": "Simple Meals the Whole Family Will Love",
-        "photo": "/assets/img/susan-jenson-headshot.png",
-        "bio": "Plant-based nutrition educator and retired registered dietitian. "
+        "photo": "/assets/img/chef-aj-headshot.png",
+        "bio": "Chef AJ, the Queen of Quick and Easy plant-based cooking, is a chef, author, instructor, and host of Healthy Living with CHEF AJ on Foody TV. She creates oil-free, refined sugar-free, and salt-free recipes. "
       },
       "book": {
         "title": "Plant-Powered Seniors",
@@ -48,15 +48,15 @@
       "bio": "Dr. Michael Greger is known for making nutrition research clear and practical. At this event, he’ll share insights from his newest book, How Not to Hurt, which explores food and lifestyle strategies for managing pain.",
       "kicker": "Meet New York Times bestselling author",
       "credentials": "Physician and founder of NutritionFacts.org",
-      "scheduleLine": "Dr. Michael Greger, with a cooking demo by Chef AJ",
+      "scheduleLine": "Dr. Michael Greger, with a cooking demo by Dr. Greger",
       "scheduleTag": "Book signing",
-      "searchSummary": "New York Times bestselling author Dr. Michael Greger shares food and lifestyle strategies for managing pain from his new book, How Not to Hurt, plus a live cooking demo with Chef AJ.",
+      "searchSummary": "New York Times bestselling author Dr. Michael Greger shares food and lifestyle strategies for managing pain from his new book, How Not to Hurt, plus a live cooking demo with Dr. Greger.",
       "chef": {
-        "name": "Chef AJ",
-        "shortName": "Chef AJ",
+        "name": "Michael Greger, MD, FACLM",
+        "shortName": "Dr. Michael Greger",
         "dish": "Reducing Pain Through Food",
-        "photo": "/assets/img/chef-aj-headshot.png",
-        "bio": "Chef AJ, the Queen of Quick and Easy plant-based cooking, is a chef, author, instructor, and host of Healthy Living with CHEF AJ on Foody TV. She creates oil-free, refined sugar-free, and salt-free recipes. "
+        "photo": "/assets/img/dr-michael-greger.png",
+        "bio": "Dr. Greger will lead the cooking demo, sharing a recipes from his books and showing how simple and delicious evidence-based eating can be."
       },
       "book": {
         "title": "How Not to Hurt",
