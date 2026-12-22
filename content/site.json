@@ -48,15 +48,15 @@
       "bio": "Dr. Michael Greger is known for making nutrition research clear and practical. At this event, he’ll share insights from his newest book, How Not to Hurt, which explores food and lifestyle strategies for managing pain.",
       "kicker": "Meet New York Times bestselling author",
       "credentials": "Physician and founder of NutritionFacts.org",
-      "scheduleLine": "Dr. Michael Greger, with a cooking demo by Dr. Greger",
+      "scheduleLine": "Dr. Michael Greger, with a cooking demo by Susan Jenson",
       "scheduleTag": "Book signing",
-      "searchSummary": "New York Times bestselling author Dr. Michael Greger shares food and lifestyle strategies for managing pain from his new book, How Not to Hurt, plus a live cooking demo with Dr. Greger.",
+      "searchSummary": "New York Times bestselling author Dr. Michael Greger shares food and lifestyle strategies for managing pain from his new book, How Not to Hurt, plus a live cooking demo with Susan Jenson.",
       "chef": {
-        "name": "Michael Greger, MD, FACLM",
-        "shortName": "Dr. Michael Greger",
+        "name": "Susan Jenson",
+        "shortName": "Susan Jenson",
         "dish": "Reducing Pain Through Food",
-        "photo": "/assets/img/dr-michael-greger.png",
-        "bio": "Plant-based "
+        "photo": "/assets/img/susan-jenson-headshot.png",
+        "bio": "Plant-based nutrition educator and retired registered dietitian that has been helping the South Bay community live happier healthier lives for over 30 years. "
       },
       "book": {
         "title": "How Not to Hurt",
@@ -73,7 +73,7 @@
       "bio": "Dual board-certified in Internal Medicine and Gastroenterology. Twenty-plus years of clinical practice with focus on plant-forward gut health, IBD/IBS management, advanced endoscopy, and metabolic weight management.",
       "scheduleLine": "Dr. Angie Sadeghi, with a cooking demo by Manette McDermott",
       "scheduleTag": "Door Prizes and Book Sales",
-      "searchSummary": "Gastroenterologist Dr. Angie Sadeghi on the gut microbiome, plus a live cooking demo by Manette McDermott of recipes to feed the gut microbiome.",
+      "searchSummary": "Gastroenterologist Dr. Angie Sadeghi on the gut microbiome, plus a live cooking demo by Manette McDermott sharing recipes to feed the gut microbiome.",
       "chef": {
         "name": "Manette McDermott",
         "shortName": "Manette McDermott",
