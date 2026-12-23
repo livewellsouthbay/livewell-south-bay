@@ -115,7 +115,7 @@ export function confirmationHtml(person) {
   <p>${escapeHtml(intro)}</p>
   <p style="background:#EEF4EF;padding:14px 16px;border-radius:10px">${evenings}</p>
   <p><b>Where:</b> South Bay Adventist Church, 401 S. Prospect Ave., Redondo Beach, CA 90277<br>
-  <b>When:</b> Doors open at 4:30 p.m. Program runs 5 to 7 p.m.<br>
+  <b>When:</b> Doors open at 4:15 p.m. Program runs 5 to 7 p.m.<br>
   <b>Parking:</b> ${escapeHtml(content.location.parking)}</p>
   ${note ? `<p>${escapeHtml(note)}</p>` : ""}
   ${/^https?:\/\//i.test(donate) ? `<p style="border-top:1px solid #D5E0D8;padding-top:14px">Registration is free and always will be. If you’d like to help cover speakers, food and venue costs, a $10 donation per evening is suggested. <a href="${escapeHtml(donate)}" style="color:#284A37">Donate here</a>.</p>` : ""}
