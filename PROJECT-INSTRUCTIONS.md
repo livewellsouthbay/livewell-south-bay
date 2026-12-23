@@ -46,7 +46,7 @@ If the repository doesn't show up, or a change never appears, contact Thy-An.
 Live Well South Bay is a free plant-based lifestyle speaker series (formerly the South Bay Plant Based Health Conference and Cooking School), hosted by South Bay Adventist Church.
 
 - **Dates:** Sundays, February 21 and 28, March 7 and 14, 2027
-- **Time:** Doors open 4:30 p.m. Program runs 5 to 7 p.m.
+- **Time:** Doors open 4:15 p.m. Program runs 5 to 7 p.m.
 - **Place:** South Bay Adventist Church, 401 S. Prospect Ave., Redondo Beach, CA 90277
 - **Registration:** Free. One registration covers all four evenings. Each person checks the evenings they'll attend.
 - **Source doc:** Google Doc titled "Live Well SB." It has tabs for Website, Brand Identity, Flyer, Speaker Info, Chefs, Alumni and Other Speakers.
