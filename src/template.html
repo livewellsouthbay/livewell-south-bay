@@ -425,9 +425,10 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:6px}
         </form>
 
         <div id="done" class="done" hidden tabindex="-1">
-          <h3>You’re registered</h3>
+          <h3 id="done-title">You’re registered</h3>
           <p id="done-msg"></p>
           <ul id="done-list"></ul>
+          <p id="already-note" hidden></p>
           <p id="email-note">A confirmation email is on its way to each person. If it’s not in your inbox in a few minutes, check your spam folder.</p>
 
           <div class="donate" id="donate"{{{donateHidden}}}>
@@ -636,14 +637,17 @@ form.addEventListener("submit", async (e) => {
   const btn = document.getElementById("submit-btn");
   btn.disabled = true; btn.textContent = "Registering...";
   const payload = { people, optIn: document.getElementById("optin").checked };
+  let already = [];
   try {
     if (!isPreview) {
       const res = await fetch(CONFIG.apiEndpoint, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload) });
       const data = await res.json().catch(() => ({}));
       if (!res.ok) throw new Error(data.error || "We couldn’t complete your registration. Check your connection and try again.");
-      if (data.emailed === false) document.getElementById("email-note").textContent = "Your seat is saved. We couldn’t send the confirmation email just now, so please note your dates below.";
+      if (data.emailed === false) document.getElementById("email-note").textContent = "Your seat is saved. We couldn’t send the confirmation email just now, so please note your dates.";
+      already = people.filter(p => (data.already || []).includes(p.email));
+      if (already.length && data.emailed === false) already.failed = true;
     }
-    showDone(people);
+    showDone(people.filter(p => !already.includes(p)), already);
   } catch (err) {
     summary.hidden = false;
     summary.textContent = err.message;
@@ -651,12 +655,24 @@ form.addEventListener("submit", async (e) => {
   }
 });
 
-function showDone(people) {
+function showDone(people, already = []) {
   form.hidden = true;
   const done = document.getElementById("done");
   const label = id => EVENINGS.find(e => e.id === id).date.replace("Sun, ", "");
   document.getElementById("done-msg").textContent = people.length === 2 ? "We’ve saved seats for both of you:" : people.length > 2 ? `We’ve saved seats for all ${people.length} people:` : "We’ve saved your seat for:";
   document.getElementById("done-list").innerHTML = people.map(p => `<li><b>${escapeHtml(p.firstName)} ${escapeHtml(p.lastName)}</b>: ${p.evenings.map(label).join(", ")}</li>`).join("");
+  // Already on the list: nothing has changed, and their private link is in their email
+  if (already.length) {
+    const names = already.map(p => p.firstName).join(" and "), one = already.length === 1;
+    const note = document.getElementById("already-note");
+    note.textContent = (people.length ? `${names} ${one ? "is" : "are"} already registered, so we haven’t changed those nights. ` : "We haven’t changed anything yet. ")
+      + (already.failed ? "We couldn’t send an email just now. Please use “Change my registration” on this page in a few minutes." : `We emailed ${people.length ? (one ? "them" : "each of them") : one ? "you" : "each person"} a private link to confirm or change the nights. If it’s not there in a few minutes, check the spam folder.`);
+    note.hidden = false;
+    if (!people.length) {
+      document.getElementById("done-title").textContent = one ? "You’re already registered" : "Everyone is already registered";
+      ["done-msg", "done-list", "email-note"].forEach(id => document.getElementById(id).hidden = true);
+    }
+  }
   done.hidden = false;
   done.focus();
   done.scrollIntoView({ behavior: "smooth", block: "start" });

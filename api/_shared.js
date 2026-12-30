@@ -16,11 +16,12 @@ export const cleanEvenings = list => Object.keys(EVENINGS).filter(id => Array.is
 
 // ---- private links: only someone who receives the email can open or change that registration ----
 const sign = (env, email) => createHmac("sha256", env.MANAGE_SECRET).update(`manage:${email}`).digest("base64url");
-export function manageLink(env, email) {
+// With a choice ({ firstName, evenings }), the page opens with those nights checked, ready to save
+export function manageLink(env, email, choice) {
   if (!env.MANAGE_SECRET) return "";
   const site = String(content.settings.siteUrl).replace(/\/+$/, "");
   // After the # so the browser never sends it to a server log or another site
-  return `${site}/manage.html#e=${Buffer.from(email).toString("base64url")}&t=${sign(env, email)}`;
+  return `${site}/manage.html#e=${Buffer.from(email).toString("base64url")}&t=${sign(env, email)}${choice ? `&p=${encodeURIComponent(choice.firstName)}&n=${choice.evenings.join(".")}` : ""}`;
 }
 // Returns the email address the link belongs to, or "" if the link is not genuine
 export function emailFromLink(env, e, t) {

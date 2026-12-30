@@ -38,7 +38,7 @@ Until step 4 is done, registration works as before and the change links stay hid
 
 Group emails: everyone can get the same link, `livewellsouthbay.com/manage.html`. The page asks for their email and sends them their own private link, so no mail merge is needed.
 
-How rows work: one row per person (same email and first name). Signing up again adds nights to that row. A change replaces the nights, a cancellation empties them, and the last column says when. Rows are never deleted.
+How rows work: one row per person (same email and first name). Signing up again with different nights changes nothing: the person is emailed their saved nights and a link to confirm or change them. A change replaces the nights, a cancellation empties them, and the last column says when. Rows are never deleted.
 
 ## Preview and flyer tools
 - `npm test` checks sign-ups, changes and cancellations against a pretend sheet and email service.

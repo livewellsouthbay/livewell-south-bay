@@ -151,7 +151,10 @@ $("ask").addEventListener("submit", async ev => {
   try {
     const data = await api({ action: "view", ...link });
     people = data.people; $("who").textContent = data.email;
+    const pick = people.find(p => p.firstName.trim().toLowerCase() === (hash.get("p") || "").trim().toLowerCase());
+    if (pick && hash.get("n")) pick.evenings = hash.get("n").split(".");
     drawEdit();
+    if (pick && hash.get("n")) { $("msg").textContent = "We’ve checked the nights you just chose. Nothing changes until you save."; $("msg").hidden = false; }
   } catch (err) { show("ask"); fail(err); }
 })();
 </script>
