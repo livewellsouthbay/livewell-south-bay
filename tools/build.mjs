@@ -100,6 +100,8 @@ const json = v => JSON.stringify(v, null, 2).replace(/</g, "\\u003c");
 const donationUrl = /^https?:\/\//i.test(String(data.settings.donationUrl).trim()) ? data.settings.donationUrl.trim() : "";
 const blocks = {
   schema: json(schema), headline, registerList, featuredPhoto, doctorCards, chefCards, schedule, books, benefitList, story, alumni, faq,
+  // "Change your nights" appears once MANAGE_SECRET is set in Vercel (see README)
+  manageHidden: process.env.MANAGE_SECRET ? "" : " hidden",
   donateHidden: donationUrl ? "" : " hidden",
   thanksHidden: donationUrl ? " hidden" : "",
   donationUrlJson: json(donationUrl),
@@ -110,7 +112,7 @@ const get = key => key.split(".").reduce((o, k) => {
   return o[k];
 }, data);
 
-const out = template.replace(/\{\{\{(\w+)\}\}\}|\{\{(img:)?([\w.]+)\}\}/g, (_, block, isImg, key) => {
+const fill = html => html.replace(/\{\{\{(\w+)\}\}\}|\{\{(img:)?([\w.]+)\}\}/g, (_, block, isImg, key) => {
   if (block) { if (!(block in blocks)) throw new Error(`Unknown block ${block}`); return blocks[block]; }
   if (isImg) return img(get(key));
   if (key === "settings.siteUrl") return esc(site);
@@ -120,6 +122,7 @@ const out = template.replace(/\{\{\{(\w+)\}\}\}|\{\{(img:)?([\w.]+)\}\}/g, (_, b
 const dist = path.join(root, "dist");
 fs.rmSync(dist, { recursive: true, force: true });
 fs.mkdirSync(dist);
-fs.writeFileSync(path.join(dist, "index.html"), out);
+fs.writeFileSync(path.join(dist, "index.html"), fill(template));
+fs.writeFileSync(path.join(dist, "manage.html"), fill(fs.readFileSync(path.join(root, "src/manage.html"), "utf8")));
 fs.cpSync(path.join(root, "assets"), path.join(dist, "assets"), { recursive: true });
-console.log("Built dist/index.html");
+console.log("Built dist/index.html and dist/manage.html");

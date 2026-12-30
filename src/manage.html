@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en" style="background:#FAF8F2">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Change your nights | Live Well South Bay</title>
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#284A37;--sage:#5F8468;--leaf:#A7C08E;--cream:#F4EADB;--off:#FAF8F2;color-scheme:light only}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--off);color:var(--forest);font:500 17px/1.6 "Montserrat","Helvetica Neue",Arial,sans-serif}
+main{max-width:620px;margin:0 auto;padding:32px 20px 64px}
+.logo img{display:block;width:230px;height:auto;margin-bottom:36px}
+h1{font-size:clamp(1.8rem,6vw,2.4rem);line-height:1.15;letter-spacing:-.02em;margin:0 0 .4em}
+h1:focus{outline:none}
+p{margin:0 0 1em}
+a{color:var(--forest);text-underline-offset:3px}
+fieldset{border:0;padding:0;margin:0 0 24px;min-width:0}
+legend{font-weight:700;padding:0;margin-bottom:10px}
+.night{display:flex;gap:14px;align-items:center;padding:14px 16px;margin-bottom:10px;border:1.5px solid var(--leaf);border-radius:12px;cursor:pointer;line-height:1.35}
+.night:has(input:checked){border-color:var(--forest);background:var(--cream)}
+.night input{width:22px;height:22px;accent-color:var(--forest);margin:0;flex:none}
+.night b{display:block}
+.btn{font:700 1rem/1.1 "Montserrat",Arial,sans-serif;min-height:50px;padding:.9em 1.6em;border-radius:999px;border:2px solid var(--forest);background:var(--forest);color:var(--off);cursor:pointer}
+.btn:disabled{opacity:.6;cursor:default}
+.quiet{background:none;color:var(--forest)}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+label.f{display:block;font-weight:600;margin-bottom:16px}
+label.f input{display:block;width:100%;margin-top:6px;font:inherit;font-weight:500;color:inherit;padding:12px 14px;border:1.5px solid var(--sage);border-radius:10px;background:var(--off)}
+:focus-visible{outline:3px solid var(--sage);outline-offset:3px}
+.msg{background:var(--cream);border-left:4px solid var(--forest);border-radius:6px;padding:12px 16px;margin-bottom:20px;font-weight:600}
+</style>
+</head>
+<body>
+<main>
+  <a class="logo" href="/" aria-label="Live Well South Bay home"><img src="assets/img/horizontal-logo.png" alt="Live Well South Bay" width="1248" height="373"></a>
+  <h1 id="title" tabindex="-1">Change your nights</h1>
+  <div id="msg" class="msg" role="alert" hidden></div>
+  <p id="loading" hidden>Finding your registration...</p>
+
+  <form id="ask" novalidate hidden>
+    <p>Enter the email you registered with and we’ll send you a private link to change your nights or cancel.</p>
+    <label class="f">Email<input type="email" id="email" autocomplete="email" inputmode="email"></label>
+    <button class="btn">Email me my link</button>
+  </form>
+
+  <form id="edit" hidden>
+    <p>Check the nights you plan to attend, then save. This is the registration for <b id="who"></b>.</p>
+    <div id="people"></div>
+    <div class="row">
+      <button class="btn" id="save">Save my nights</button>
+      <button type="button" class="btn quiet" id="cancel">I can’t attend any nights</button>
+    </div>
+  </form>
+
+  <div id="confirm" hidden>
+    <p>This cancels every night on this registration and frees up the seats. You can choose nights again later.</p>
+    <div class="row">
+      <button class="btn" id="yes">Yes, cancel my registration</button>
+      <button type="button" class="btn quiet" id="no">Go back</button>
+    </div>
+  </div>
+
+  <div id="done" hidden>
+    <div id="summary"></div>
+    <p id="note"></p>
+    <button class="btn quiet" id="again">Make another change</button>
+  </div>
+</main>
+<script>
+const EVENINGS = {{{eveningsJson}}};
+const isPreview = location.protocol === "file:" || ["claude.ai", "claudeusercontent.com", "localhost", "127.0.0.1"].some(h => location.hostname.endsWith(h));
+const $ = id => document.getElementById(id);
+const hash = new URLSearchParams(location.hash.slice(1));
+const link = { e: hash.get("e"), t: hash.get("t") };
+let people = [];
+
+async function api(body) {
+  if (isPreview) return { ok: true, email: "sample@example.com", people: body.people || [{ firstName: "Sample", evenings: EVENINGS.map(e => e.id) }] };
+  let res;
+  try { res = await fetch("/api/manage", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) }); }
+  catch { throw new Error("We couldn’t connect. Check your connection and try again."); }
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) throw Object.assign(new Error(data.error || "Something went wrong. Please try again."), { status: res.status });
+  return data;
+}
+function show(id, title) {
+  ["loading", "ask", "edit", "confirm", "done"].forEach(x => $(x).hidden = x !== id);
+  $("msg").hidden = true;
+  $("title").textContent = title || "Change your nights";
+  if (id !== "loading") $("title").focus();
+}
+function fail(err) { $("msg").textContent = err.message; $("msg").hidden = false; $("msg").scrollIntoView({ block: "center" }); }
+
+function drawEdit() {
+  $("people").replaceChildren(...people.map((p, i) => {
+    const set = document.createElement("fieldset");
+    set.innerHTML = `<legend></legend>` + EVENINGS.map(e => `<label class="night"><input type="checkbox" value="${e.id}"${p.evenings.includes(e.id) ? " checked" : ""}><span><b>${e.date}</b>${e.title}</span></label>`).join("");
+    set.querySelector("legend").textContent = p.firstName;
+    return set;
+  }));
+  show("edit");
+}
+const chosen = () => people.map((p, i) => ({ firstName: p.firstName, evenings: [...$("people").children[i].querySelectorAll("input:checked")].map(x => x.value) }));
+
+async function save(next, btn) {
+  btn.disabled = true;
+  try {
+    const data = await api({ action: "save", ...link, people: next });
+    people = data.people;
+    const none = people.every(p => !p.evenings.length);
+    show("done", none ? "Your registration is cancelled" : "Your nights are updated");
+    $("summary").replaceChildren(...(none ? [] : people).map(p => {
+      const line = document.createElement("p"), name = document.createElement("b");
+      name.textContent = `${p.firstName}: `;
+      line.append(name, p.evenings.length ? EVENINGS.filter(e => p.evenings.includes(e.id)).map(e => e.date.replace("Sun, ", "")).join(", ") : "not attending");
+      return line;
+    }));
+    $("note").textContent = "Thank you for letting us know." + (data.emailed === false ? " We couldn’t send a confirmation email just now, but your change is saved." : " A confirmation email is on its way.");
+  } catch (err) { fail(err); }
+  btn.disabled = false;
+}
+const askCancel = () => show("confirm", "Cancel your registration?");
+$("edit").addEventListener("submit", ev => { ev.preventDefault(); const next = chosen(); next.some(p => p.evenings.length) ? save(next, $("save")) : askCancel(); });
+$("cancel").addEventListener("click", askCancel);
+$("no").addEventListener("click", () => show("edit"));
+$("yes").addEventListener("click", () => save(people.map(p => ({ firstName: p.firstName, evenings: [] })), $("yes")));
+$("again").addEventListener("click", drawEdit);
+$("ask").addEventListener("submit", async ev => {
+  ev.preventDefault();
+  const btn = ev.target.querySelector("button");
+  btn.disabled = true;
+  try {
+    await api({ action: "link", email: $("email").value });
+    show("", "Check your email");
+    $("msg").textContent = "If that address is registered, a private link is on its way. If it’s not there in a few minutes, check your spam folder.";
+    $("msg").hidden = false;
+  } catch (err) { fail(err); }
+  btn.disabled = false;
+});
+
+(async () => {
+  if (!isPreview && !(link.e && link.t)) return show("ask");
+  show("loading");
+  try {
+    const data = await api({ action: "view", ...link });
+    people = data.people; $("who").textContent = data.email;
+    drawEdit();
+  } catch (err) { show("ask"); fail(err); }
+})();
+</script>
+</body>
+</html>

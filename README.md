@@ -1,6 +1,6 @@
 # Live Well South Bay website
 
-A one-page site built from `content/site.json` and `src/template.html`, plus one Vercel function (`api/register.js`).
+A one-page site built from `content/site.json` and `src/template.html`, plus two Vercel functions (`api/register.js` and `api/manage.js`).
 
 ## Deploy (GitHub + Vercel)
 1. Push this folder to a GitHub repo.
@@ -26,18 +26,21 @@ Registration works only after the Google Sheet or Brevo is connected (so no sign
 3. Send marketing only to the "Future events" list, which holds people who opted in.
 4. Reminders: one automation per evening list. The confirmation email promises them, so set these up or remove that note in the editor.
 
-## Google Sheet (head counts)
-In a Google Sheet: Extensions > Apps Script, paste the code below, Deploy > New deployment > Web app (access: Anyone), and set the URL as `SHEET_WEBHOOK_URL`.
+## Google Sheet (sign-ups, head counts and changes)
+The script is in `tools/google-sheet-script.gs`. It saves sign-ups to the first tab, lets people change their own nights, and adds a "Head count" tab.
 
-```js
-function doPost(e) {
-  const d = JSON.parse(e.postData.contents);
-  const sh = SpreadsheetApp.getActiveSpreadsheet().getSheets()[0];
-  d.people.forEach(p => sh.appendRow([d.at, p.firstName, p.lastName, p.email, p.evenings.join(", "), d.registeredBy, d.optIn]));
-  return ContentService.createTextOutput("ok");
-}
-```
+1. In the Google Sheet, open Extensions > Apps Script. Keep a copy of the old code, then replace it with the file above and save.
+2. Choose `setUp` in the function menu and click Run (approve access if asked). It adds the "Head count" tab and prints a private key in the log.
+3. First time: Deploy > New deployment > Web app (execute as: Me, access: Anyone), and set the URL as `SHEET_WEBHOOK_URL` in Vercel. Already deployed: Deploy > Manage deployments > pencil > Version: New version > Deploy, which keeps the same URL.
+4. In Vercel, add the key as `MANAGE_SECRET`, then redeploy. This turns on the change link in confirmation emails and the "Change my registration" button on the site.
+
+Until step 4 is done, registration works as before and the change links stay hidden. Do step 3 before step 4. Changing `MANAGE_SECRET` later stops links in emails already sent; people can request a new one at `/manage.html`.
+
+Group emails: everyone can get the same link, `livewellsouthbay.com/manage.html`. The page asks for their email and sends them their own private link, so no mail merge is needed.
+
+How rows work: one row per person (same email and first name). Signing up again adds nights to that row. A change replaces the nights, a cancellation empties them, and the last column says when. Rows are never deleted.
 
 ## Preview and flyer tools
+- `npm test` checks sign-ups, changes and cancellations against a pretend sheet and email service.
 - `python3 tools/build-preview.py` makes a single-file preview (`livewell-site-preview.html`).
 - `cd flyer-source && python3 build.py && python3 render.py` rebuilds the flyer PDFs and PNGs into `flyer-source/out/`.
