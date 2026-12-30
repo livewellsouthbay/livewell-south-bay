@@ -63,10 +63,38 @@ test("cancel, then come back", async () => {
   assert.equal(rows[1][4], "mar07");
 });
 
-test("signing up again adds nights without a second row, and the email shows all of them", async () => {
-  await signUp(["feb21"]); await signUp(["mar07"]);
-  assert.equal(rows.length, 2); assert.equal(rows[1][4], "feb21, mar07");
-  assert.ok(emails[1].html.includes("February 21") && emails[1].html.includes("March 7"));
+test("signing up again with different nights changes nothing until they save", async () => {
+  await signUp(ALL);
+  const r = await signUp(["feb21"], "ann ");
+  assert.deepEqual(r.body.already, ["ann@x.com"]);
+  assert.equal(rows.length, 2); assert.equal(rows[1][4], ALL.join(", "));
+  assert.match(emails[1].subject, /confirm/);
+  const href = emails[1].html.match(/manage\.html#([^"]+)"/)[1].replaceAll("&amp;", "&");
+  assert.equal(new URLSearchParams(href).get("n"), "feb21");
+  await call(manage, { action: "save", ...linkIn(emails[1].html), people: [{ firstName: "Ann", evenings: ["feb21"] }] });
+  assert.equal(rows[1][4], "feb21");
+});
+
+test("signing up again with the same nights just resends the confirmation", async () => {
+  await signUp(["feb21"]); const r = await signUp(["feb21"]);
+  assert.deepEqual(r.body.already, []); assert.equal(rows.length, 2);
+  assert.match(emails[1].html, /You’re registered/);
+});
+
+test("a cancelled person can sign up again", async () => {
+  await signUp(["feb21"]);
+  await call(manage, { action: "save", ...linkIn(emails[0].html), people: [{ firstName: "Ann", evenings: [] }] });
+  assert.deepEqual((await signUp(["mar07"])).body.already, []);
+  assert.equal(rows.length, 2); assert.equal(rows[1][4], "mar07");
+});
+
+test("a new guest is saved while the already registered person is held, and opt-in stays with the right person", async () => {
+  Object.assign(process.env, { BREVO_API_KEY: "k", BREVO_LIST_ID: "1", BREVO_NEWS_LIST_ID: "9" });
+  await signUp(ALL);
+  const r = await call(register, { optIn: true, people: [{ firstName: "Ann", lastName: "Lee", email: "ann@x.com", evenings: ["feb21"] }, { firstName: "Bob", lastName: "Lee", email: "bob@x.com", evenings: ["mar07"] }] });
+  assert.deepEqual(r.body.already, ["ann@x.com"]);
+  assert.deepEqual(rows.slice(1).map(x => x[4]), [ALL.join(", "), "mar07"]);
+  assert.ok(!brevo.at(-1).body.listIds.includes(9));
 });
 
 test("old duplicate rows collapse on the first change", async () => {
