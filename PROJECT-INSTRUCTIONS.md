@@ -139,6 +139,9 @@ livewell-south-bay/
   .pages.yml                 Defines the fields in the form editor (Pages CMS)
   assets/img/                Every image the site uses
   api/register.js            Vercel function: saves registrations, sends confirmation emails with Resend
+  api/manage.js              Vercel function: lets a registrant change their nights or cancel
+  src/manage.html            The "Change your nights" page
+  tools/google-sheet-script.gs   Code that runs inside the sign-up Google Sheet
   vercel.json, package.json  Tell Vercel how to build and run
   README.md                  Technical setup (Vercel, Resend, Google Sheet, Brevo, editor)
   PROJECT-INSTRUCTIONS.md    This file
