@@ -187,6 +187,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .reg-intro .free-big{font-family:"Montserrat",Arial,sans-serif;font-weight:800;color:var(--forest);font-size:1.5rem;margin-bottom:12px}
 .reg-intro ul{padding-left:1.1em;color:var(--deep)}
 .reg-intro li{margin-bottom:6px}
+.reg-change{margin-top:28px}
+.reg-change p{margin-bottom:10px}
 .form-card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:32px}
 .person{border:1px solid var(--line);border-radius:14px;padding:20px;margin-bottom:18px;position:relative}
 .person legend{font-family:"Montserrat",Arial,sans-serif;font-weight:700;color:var(--forest);padding:0 6px;font-size:1rem}
@@ -402,7 +404,10 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:6px}
         <ul>
 {{{registerList}}}
         </ul>
-        <p{{{manageHidden}}}><b>Already registered?</b> <a href="manage.html">Change your nights or cancel</a>.</p>
+        <div class="reg-change"{{{manageHidden}}}>
+          <p><b>Already registered?</b></p>
+          <a class="btn btn-secondary" href="manage.html">Change my registration</a>
+        </div>
       </div>
 
       <div class="form-card" aria-live="polite">
@@ -521,6 +526,7 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:6px}
         <li><a href="#speakers">Speakers</a></li>
         <li><a href="#schedule">Schedule</a></li>
         <li><a href="#register">Register</a></li>
+        <li{{{manageHidden}}}><a href="manage.html">Change my registration</a></li>
         <li><a href="#faq">Questions</a></li>
       </ul>
     </div>

@@ -32,9 +32,11 @@ The script is in `tools/google-sheet-script.gs`. It saves sign-ups to the first 
 1. In the Google Sheet, open Extensions > Apps Script. Keep a copy of the old code, then replace it with the file above and save.
 2. Choose `setUp` in the function menu and click Run (approve access if asked). It adds the "Head count" tab and prints a private key in the log.
 3. First time: Deploy > New deployment > Web app (execute as: Me, access: Anyone), and set the URL as `SHEET_WEBHOOK_URL` in Vercel. Already deployed: Deploy > Manage deployments > pencil > Version: New version > Deploy, which keeps the same URL.
-4. In Vercel, add the key as `MANAGE_SECRET`, then redeploy. This turns on the change link in confirmation emails and the "Already registered?" link on the site.
+4. In Vercel, add the key as `MANAGE_SECRET`, then redeploy. This turns on the change link in confirmation emails and the "Change my registration" button on the site.
 
 Until step 4 is done, registration works as before and the change links stay hidden. Do step 3 before step 4. Changing `MANAGE_SECRET` later stops links in emails already sent; people can request a new one at `/manage.html`.
+
+Group emails: everyone can get the same link, `livewellsouthbay.com/manage.html`. The page asks for their email and sends them their own private link, so no mail merge is needed.
 
 How rows work: one row per person (same email and first name). Signing up again adds nights to that row. A change replaces the nights, a cancellation empties them, and the last column says when. Rows are never deleted.
 
