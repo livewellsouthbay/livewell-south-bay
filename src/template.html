@@ -119,7 +119,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .leaf img{width:100%;height:100%;object-fit:cover}
 .leaf.placeholder{display:grid;place-items:center;color:var(--webster);font-family:"Montserrat",Arial,sans-serif;font-weight:600;text-align:center;padding:16px;font-size:.9rem;border:2px dashed var(--leaf)}
 
-/* Featured: Dr. Greger and Chef AJ side by side in one outlined card, like the flyer. A step up from the other speakers, not a different scale. */
+/* Featured: Dr. Greger and Chef AJ side by side in one outlined card, like the flyer. They stand out by position, outline and orange dates. Every speaker photo on the page is the same size. */
 .featured{padding:28px 0 48px}
 .headliners{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:40px;border:2px solid #A7C08E;border-radius:28px;padding:30px 34px 32px}
 .star{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:24px;align-content:start}
@@ -127,11 +127,10 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .star .kicker{font-family:"Montserrat",Arial,sans-serif;font-weight:600;font-size:.95rem;color:#5F8468;line-height:1.35;margin-bottom:6px}
 .star h2{font-size:1.75rem;line-height:1.08;margin-bottom:.3em}
 .star .talk{font-family:"Montserrat",Arial,sans-serif;font-weight:700;font-size:1.08rem;color:#5F8468;line-height:1.3;margin:0}
-.star .leaf{width:190px;border-radius:50% 6% 50% 50%}
+.star .leaf{width:200px;border-radius:50% 6% 50% 50%}
 .star-lead{align-self:center}
-.star-main h2{font-size:2.15rem}
+.star-main h2{font-size:2rem}
 .star-main .talk{font-size:1.2rem}
-.star-main .leaf{width:240px}
 .greger-art{position:relative;align-self:start}
 .book-inset{position:absolute;right:-6px;bottom:-6px;width:27%;background:#fff;padding:4px;border-radius:4px;box-shadow:0 12px 24px -12px rgba(30,43,36,.45)}
 .book-inset img{width:100%;height:auto;border-radius:2px}
@@ -140,20 +139,22 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .star-more .with{color:var(--gray);font-size:.95rem}
 .star-more .btn{margin-top:4px}
 @media (max-width:1080px){.headliners{grid-template-columns:1fr;gap:0}.star-second{border-top:2px solid #A7C08E;margin-top:30px;padding-top:28px}}
-@media (max-width:600px){.featured{padding:20px 0 32px}.headliners{border-radius:22px;padding:22px 20px 24px}.star{column-gap:16px}.star-main .leaf{width:138px}.star .leaf{width:118px}.star-main .leaf{width:138px}.star-main h2{font-size:1.6rem}.star h2{font-size:1.45rem}.star-main .talk{font-size:1.08rem}.star .kicker{font-size:.88rem}}
-@media (max-width:360px){.star-main .leaf,.star .leaf{width:100px}.star-main h2{font-size:1.4rem}}
+@media (max-width:600px){.featured{padding:20px 0 32px}.headliners{border-radius:22px;padding:22px 20px 24px}.star{column-gap:16px}.star .leaf{width:130px}.star h2{font-size:1.45rem}.star-main h2{font-size:1.6rem}.star-main .talk{font-size:1.08rem}.star .kicker{font-size:.88rem}}
+@media (max-width:360px){.star .leaf{width:100px}.star-main h2{font-size:1.4rem}}
 
 /* Doctors */
 .doctors{padding-top:24px}
-.doc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
-.doc .leaf{width:180px;margin-bottom:22px}
-.doc .when{font-family:"Montserrat",Arial,sans-serif;font-weight:600;color:var(--webster);font-size:.95rem;margin-bottom:6px}
-.doc h3{margin-bottom:.15em}
+.doc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.doc{display:flex;flex-direction:column;align-items:flex-start;background:var(--surface);border-radius:28px;padding:28px}
+.doc .leaf{width:200px;margin-bottom:20px}
+.doc .when{font-family:"Montserrat",Arial,sans-serif;font-weight:700;color:#5F8468;font-size:1.1rem;margin-bottom:6px}
+.doc h3{font-size:1.5rem;margin-bottom:.2em}
 .doc .talk{font-weight:600;color:var(--forest);margin-bottom:12px}
 .doc p{font-size:.98rem}
 .doc .with{color:var(--gray);font-size:.95rem}
-@media (max-width:900px){.doc-grid{grid-template-columns:1fr 1fr}}
-@media (max-width:600px){.doc-grid{grid-template-columns:1fr}.doc .leaf{width:104px;margin-bottom:16px}}
+.doc .btn{margin-top:auto}
+@media (max-width:960px){.doc-grid{grid-template-columns:1fr}}
+@media (max-width:600px){.doc{border-radius:22px;padding:22px 20px 24px}.doc .leaf{width:130px;margin-bottom:16px}}
 
 /* Chefs */
 .chefs{background:var(--surface)}

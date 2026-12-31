@@ -48,6 +48,7 @@ const doctorCards = ["feb21", "mar07", "mar14"].map(id => `        <article clas
           <p class="talk">${esc(ev[id].talk)}</p>
           <p>${rich(ev[id].bio)}</p>
           <p class="with">Cooking demo with ${esc(ev[id].chef.shortName)}</p>
+          <a class="btn btn-secondary" href="#register">Reserve for ${DATES[id].short.replace(" ", ". ")}</a>
         </article>`).join("\n");
 const chefCards = IDS.map(id => { const c = ev[id].chef; return `        <article class="chef">
           <div class="ring">${c.photo ? photo(c.photo, c.shortName, id === "feb28" ? "object-position:50% 20%" : "") : ""}</div>
