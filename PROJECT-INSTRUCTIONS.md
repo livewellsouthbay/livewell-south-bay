@@ -72,9 +72,10 @@ Live Well South Bay is a free plant-based lifestyle speaker series (formerly the
    - Logo (large)
    - Menu: Speakers, Chefs, Schedule, Location, Alumni, FAQ
    - Orange "Register free" button
-2. Title "A Plant-Based Lifestyle Speaker Series," with dates, location and a "Save your free seat" button. Under the title, a banner of separate portraits in date order: each evening's speaker, plus Chef AJ. Don't blend them into one group photo.
-3. Featured box, styled like the flyer: Dr. Greger (Feb. 28), with his book cover as a small inset, and Chef AJ (Feb. 21) beside him (below him on phones). They stand out by coming first, with an outline and orange dates. All speaker photos are the same size, so no one feels like an afterthought.
-4. Our expert speakers (each in a card with a reserve button): Brenda Davis, Angie Sadeghi, Brooke Goldner.
+2. Title "A Plant-Based Lifestyle Speaker Series," with dates, location and a "Save your free seat" button. There's no photo here, so Dr. Greger is at least partly visible on the first screen on desktop and mobile.
+   Under the title, one line of text names Dr. Greger and Chef AJ with their dates.
+3. Dr. Greger feature: leaf-shaped portrait on a soft green background, with his book cover as a small inset.
+4. More expert speakers: Brenda Davis, Angie Sadeghi, Mar. 14 speaker. Every speaker, including Dr. Greger, is shown with that evening's chef in the same style and photo size.
 5. Chefs: four round photos.
 6. The four evenings (schedule).
 7. Bring a book to get signed (book shelf with buy links).
@@ -92,7 +93,7 @@ Live Well South Bay is a free plant-based lifestyle speaker series (formerly the
 
 ### Content
 
-- Dr. Greger is the headliner: first after the title. All speaker photos are the same size. Then the other doctors, then chefs.
+- Dr. Greger is the headliner: first after the title and always the largest speaker. Then the other doctors, then chefs.
 - "A Plant-Based Lifestyle Speaker Series" is the main headline and the biggest text at the top of both the site and the flyer.
 - Registration is free. Donation asks stay gentle, with a suggested $10 per evening and an equal "No thank you" choice.
 - Every person registers individually, with their own name and email. The form blocks duplicate emails.
@@ -111,7 +112,6 @@ Live Well South Bay is a free plant-based lifestyle speaker series (formerly the
   - Cream `#FBF6EC`: books and alumni panels
   - Body text `#3E5648`
   - Dragon Fire orange `#FB582F`: Register and donate buttons only, with dark text on the button
-  - Brand orange `#E8643F`: the two large dates in the featured box only
 - **Fonts:** Montserrat for headings and buttons, Inter for body text.
 - **Shapes:**
   - Doctor photos use the leaf crop (two rounded corners).

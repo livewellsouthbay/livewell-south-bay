@@ -1,6 +1,7 @@
 {
   "top": {
     "headline": "A Plant-Based Health Series",
+    "featured": "Featuring Dr. Michael Greger on Feb. 28 and Chef AJ on Feb. 21",
     "when": "Four Sundays, 5 to 7 p.m.",
     "dates": "February 21 and 28, March 7 and 14, 2027",
     "place": "South Bay Adventist Church, Redondo Beach",
@@ -29,7 +30,6 @@
       "chef": {
         "name": "Chef AJ",
         "shortName": "Chef AJ",
-        "kicker": "Plant-based chef and speaker",
         "dish": "Simple Meals the Whole Family Will Love",
         "photo": "/assets/img/chef-aj-headshot.png",
         "bio": "Chef AJ, the Queen of Quick and Easy plant-based cooking, is a chef, author, instructor, and host of Healthy Living with CHEF AJ on Foody TV. She creates oil-free, refined sugar-free, and salt-free recipes. "
@@ -115,7 +115,7 @@
   },
   "sections": {
     "speakers": {
-      "heading": "Our expert speakers",
+      "heading": "More expert speakers",
       "intro": "Three more evenings with leaders in nutrition and lifestyle medicine."
     },
     "chefs": {
