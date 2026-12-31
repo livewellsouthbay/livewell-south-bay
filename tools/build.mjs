@@ -40,6 +40,7 @@ const leaf = (p, alt, style) => p ? `<div class="leaf">${photo(p, alt, style)}</
 const POSITION = { feb28: "object-position:50% 30%", mar14: "object-position:50% 20%" };
 
 const featuredPhoto = leaf(ev.feb28.photo, ev.feb28.shortName, POSITION.feb28);
+const featuredChefPhoto = leaf(ev.feb21.chef.photo, ev.feb21.chef.shortName);
 const doctorCards = ["feb21", "mar07", "mar14"].map(id => `        <article class="doc">
           ${leaf(ev[id].photo, ev[id].shortName, POSITION[id])}
           <p class="when">Sunday, ${DATES[id].long}</p>
@@ -99,7 +100,7 @@ const json = v => JSON.stringify(v, null, 2).replace(/</g, "\\u003c");
 
 const donationUrl = /^https?:\/\//i.test(String(data.settings.donationUrl).trim()) ? data.settings.donationUrl.trim() : "";
 const blocks = {
-  schema: json(schema), headline, registerList, featuredPhoto, doctorCards, chefCards, schedule, books, benefitList, story, alumni, faq,
+  schema: json(schema), headline, registerList, featuredPhoto, featuredChefPhoto, doctorCards, chefCards, schedule, books, benefitList, story, alumni, faq,
   // "Change your nights" appears once MANAGE_SECRET is set in Vercel (see README)
   manageHidden: process.env.MANAGE_SECRET ? "" : " hidden",
   donateHidden: donationUrl ? "" : " hidden",

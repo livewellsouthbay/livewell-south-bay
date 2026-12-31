@@ -113,6 +113,10 @@ content:
           label: Chef short name
           type: string
           required: true
+        - name: kicker
+          label: Small line above the chef's name (featured box)
+          type: string
+          required: true
         - name: dish
           label: Demo title
           type: string

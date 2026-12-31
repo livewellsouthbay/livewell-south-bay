@@ -35,6 +35,7 @@
   --ink:#1E2B24;
   --fire:#FB582F;
   --fire-dark:#D2400F;
+  --orange:#E8643F;      /* brand orange, large bold dates only */
   --line:#D5E0D8;
   --card:#FFFFFF;
   --placeholder:#FFF4C9;
@@ -94,6 +95,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .facts p strong{font-size:1.2rem}
 .facts strong{font-family:"Montserrat",Arial,sans-serif;color:var(--forest);font-weight:700}
 @media (max-width:700px){.facts{flex-direction:column}.hero{padding-top:24px}.hero h1{margin-bottom:20px}}
+@media (min-width:861px){.facts{flex:1}.facts p:first-child{flex-basis:100%}}
 /* Learn */
 .learn{background:var(--surface);padding:72px 0}
 .learn .wrap{display:grid;grid-template-columns:1fr 1.2fr;gap:56px;align-items:center}
@@ -117,22 +119,39 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .leaf img{width:100%;height:100%;object-fit:cover}
 .leaf.placeholder{display:grid;place-items:center;color:var(--webster);font-family:"Montserrat",Arial,sans-serif;font-weight:600;text-align:center;padding:16px;font-size:.9rem;border:2px dashed var(--leaf)}
 
-/* Featured */
-.featured{padding:40px 0 88px}
-.featured .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center}
-.greger-art{position:relative;max-width:460px;width:100%;padding:0 0 40px 40px}
-.featured .leaf{width:100%;background:#DDE6DF;box-shadow:0 24px 50px -30px rgba(40,74,55,.35)}
-.book-inset{position:absolute;left:0;bottom:0;width:32%;background:#fff;padding:5px;border-radius:4px;box-shadow:0 16px 30px -12px rgba(30,43,36,.45)}
+/* Featured: the two headliners share one outlined card, like the flyer. Dr. Greger stays clearly larger. */
+.featured{padding:28px 0 72px}
+.headliners{display:grid;grid-template-columns:minmax(0,2.6fr) minmax(0,1fr);border:2px solid #A7C08E;border-radius:28px;overflow:hidden}
+.star{padding:32px 36px 36px}
+.star .date{font-family:"Montserrat",Arial,sans-serif;font-weight:800;color:var(--orange);line-height:1.1;letter-spacing:-.01em;margin:0 0 20px}
+.star .kicker{font-family:"Montserrat",Arial,sans-serif;font-weight:600;color:#5F8468;line-height:1.35;margin-bottom:6px}
+.star .talk{font-family:"Montserrat",Arial,sans-serif;font-weight:700;color:#5F8468;line-height:1.25}
+.star .leaf{border-radius:50% 6% 50% 50%}
+.star-main{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);column-gap:32px;align-content:start}
+.star-lead{align-self:center}
+.star-more{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);column-gap:32px;align-items:center;margin-top:24px}
+.star-more p,.star-more .demo-line{margin:0}
+.star-main .date{grid-column:1/-1;font-size:clamp(1.9rem,3.6vw,2.7rem)}
+.star-main h2{font-size:clamp(2.3rem,4.3vw,3.3rem);line-height:1.04;margin-bottom:.25em}
+.star-main .creds{color:var(--gray);font-weight:500;margin-bottom:16px}
+.star-main .talk{font-size:1.6rem;margin-bottom:22px}
+.greger-art{position:relative;align-self:start;padding-bottom:28px}
+.book-inset{position:absolute;right:0;bottom:0;width:29%;background:#fff;padding:5px;border-radius:4px;box-shadow:0 16px 30px -12px rgba(30,43,36,.45)}
 .book-inset img{width:100%;height:auto;border-radius:2px}
-.featured .kicker{font-family:"Montserrat",Arial,sans-serif;font-weight:600;color:var(--webster);margin-bottom:6px}
-.featured .when{font-family:"Montserrat",Arial,sans-serif;font-weight:700;color:var(--fire-dark);font-size:1.05rem;margin-bottom:14px}
-.featured h2{font-size:clamp(2rem,4.4vw,3.1rem);margin-bottom:.2em}
-.featured .creds{color:var(--gray);margin-bottom:22px;font-weight:500}
-.featured .talk{font-family:"Montserrat",Arial,sans-serif;font-size:1.45rem;font-weight:700;color:var(--webster);margin-bottom:16px}
-.demo-line{display:flex;align-items:center;gap:12px;margin:22px 0 26px;padding:12px 16px 12px 12px;background:var(--surface);border-radius:999px;width:fit-content;max-width:100%}
-.demo-line img{width:44px;height:44px;border-radius:50%;object-fit:cover}
-.demo-line span{font-size:.95rem}
-@media (max-width:860px){.featured .wrap{grid-template-columns:1fr;gap:32px}.greger-art{max-width:380px}.featured{padding-top:40px}}
+.star-second{background:var(--surface);border-left:2px solid #A7C08E;padding:36px 26px}
+.star-second .btn{white-space:nowrap;padding-inline:1.2em}
+.star-second .date{font-size:1.5rem}
+.star-second .leaf{width:180px;margin-bottom:18px}
+.star-second .kicker{font-size:.95rem}
+.star-second h2{font-size:1.9rem;margin-bottom:.25em}
+.star-second .talk{font-size:1.08rem;margin-bottom:10px}
+.star-second p{font-size:.98rem}
+.demo-line{display:flex;align-items:center;gap:12px;margin:0}
+.demo-line img{width:44px;height:44px;border-radius:50%;object-fit:cover;flex:none}
+.demo-line span{font-size:.95rem;line-height:1.4}
+@media (max-width:960px){.headliners{grid-template-columns:1fr}.star-second{border-left:0;border-top:2px solid #A7C08E;display:grid;grid-template-columns:180px minmax(0,1fr);column-gap:28px}.star-second .date{grid-column:1/-1}}
+@media (max-width:600px){.featured{padding:20px 0 56px}.headliners{border-radius:22px}.star-main{display:block;padding:22px 20px 26px}.star-more{display:grid;grid-template-columns:1fr;gap:16px}.star .date{margin-bottom:14px}.greger-art{margin-bottom:18px}.star-second{padding:22px 20px 26px;grid-template-columns:112px minmax(0,1fr);column-gap:16px}.star-second .leaf{width:112px}.star-second .btn{font-size:.9rem;padding-inline:.9em}}
+@media (max-width:360px){.star-second .btn{white-space:normal}}
 
 /* Doctors */
 .doctors{padding-top:24px}
@@ -322,22 +341,39 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:6px}
     </div>
   </section>
 
-  <!-- FEATURED: GREGER -->
-  <section class="featured" id="speakers" aria-labelledby="greger-h">
+  <!-- FEATURED: GREGER (large) AND CHEF AJ (smaller) -->
+  <section class="featured" id="speakers" aria-label="Featured speaker and chef">
     <div class="wrap">
-      <div class="greger-art">
-        {{{featuredPhoto}}}
-        <div class="book-inset"><img src="{{img:evenings.feb28.book.cover}}" alt="{{evenings.feb28.book.title}} book cover"></div>
-      </div>
-      <div>
-        <p class="kicker">{{evenings.feb28.kicker}}</p>
-        <h2 id="greger-h">{{evenings.feb28.name}}</h2>
-        <p class="creds">{{evenings.feb28.credentials}}</p>
-        <p class="talk">{{evenings.feb28.talk}}</p>
-        <p class="when">Sunday, February 28</p>
-        <p>{{evenings.feb28.bio}}</p>
-        <div class="demo-line"><img src="{{img:evenings.feb28.chef.photo}}" alt=""><span>Followed by a live cooking demo with {{evenings.feb28.chef.shortName}}</span></div>
-        <a class="btn btn-primary" href="#register">Reserve your seat for Feb. 28</a>
+      <div class="headliners">
+        <article class="star star-main" aria-labelledby="greger-h">
+          <p class="date">Sunday, Feb. 28</p>
+          <div class="greger-art">
+            {{{featuredPhoto}}}
+            <div class="book-inset"><img src="{{img:evenings.feb28.book.cover}}" alt="{{evenings.feb28.book.title}} book cover"></div>
+          </div>
+          <div class="star-lead">
+            <p class="kicker">{{evenings.feb28.kicker}}</p>
+            <h2 id="greger-h">{{evenings.feb28.name}}</h2>
+            <p class="creds">{{evenings.feb28.credentials}}</p>
+            <p class="talk">{{evenings.feb28.talk}}</p>
+            <a class="btn btn-primary" href="#register">Reserve for Feb. 28</a>
+          </div>
+          <div class="star-more">
+            <p>{{evenings.feb28.bio}}</p>
+            <div class="demo-line"><img src="{{img:evenings.feb28.chef.photo}}" alt=""><span>Followed by a live cooking demo with {{evenings.feb28.chef.shortName}}</span></div>
+          </div>
+        </article>
+        <article class="star star-second" aria-labelledby="feb21-chef-h">
+          <p class="date">Sunday, Feb. 21</p>
+          {{{featuredChefPhoto}}}
+          <div>
+            <p class="kicker">{{evenings.feb21.chef.kicker}}</p>
+            <h2 id="feb21-chef-h">{{evenings.feb21.chef.name}}</h2>
+            <p class="talk">Live cooking demo</p>
+            <p>{{evenings.feb21.chef.dish}}, following the talk by {{evenings.feb21.shortName}}.</p>
+            <a class="btn btn-secondary" href="#register">Reserve for Feb. 21</a>
+          </div>
+        </article>
       </div>
     </div>
   </section>
