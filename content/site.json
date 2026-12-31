@@ -7,110 +7,100 @@
     "place": "South Bay Adventist Church, Redondo Beach",
     "button": "Save your free seat"
   },
-  "register": {
-    "heading": "Register for your free seat",
-    "free": "Registration is free.",
-    "intro": "Please register everyone in your group, each with their own email, so we can plan seating and samples.",
-    "list": [
-      "Choose any or all of the four evenings.",
-      "You’ll get a confirmation email with dates, the address and parking.",
-      "Children are always welcome."
-    ]
-  },
   "evenings": {
     "feb21": {
-      "talk": "Thrive at 50 and Beyond",
+      "photo": "/assets/img/brenda-davis.jpg",
       "name": "Brenda Davis, RD",
       "shortName": "Brenda Davis, RD",
-      "photo": "/assets/img/brenda-davis.jpg",
+      "talk": "Thrive at 50 and Beyond",
       "bio": "Plant-based nutrition pioneer Brenda Davis will show you how to eat well, stay strong and thrive at 50 and beyond. Drawing on her new book, Plant-Powered Seniors, she’ll share simple, practical ways to support muscle, bone and healthy aging, with ideas you can bring straight to your kitchen.",
-      "scheduleLine": "Brenda Davis, RD, with a cooking demo by Chef AJ",
-      "scheduleTag": "Book signing",
-      "searchSummary": "Plant-based nutrition pioneer Brenda Davis, RD, shares simple ways to support muscle, bone and healthy aging, plus a live cooking demo with Chef AJ.",
       "chef": {
+        "photo": "/assets/img/chef-aj-headshot.png",
         "name": "Chef AJ",
         "shortName": "Chef AJ",
         "dish": "Simple Meals the Whole Family Will Love",
-        "photo": "/assets/img/chef-aj-headshot.png",
         "bio": "Chef AJ, the Queen of Quick and Easy plant-based cooking, is a chef, author, instructor, and host of Healthy Living with CHEF AJ on Foody TV. She creates oil-free, refined sugar-free, and salt-free recipes. "
       },
+      "scheduleLine": "Brenda Davis, RD, with a cooking demo by Chef AJ",
+      "scheduleTag": "Book signing",
       "book": {
+        "cover": "/assets/img/book-plant-powered-seniors.jpg",
         "title": "Plant-Powered Seniors",
         "author": "Brenda Davis, RD, and coauthors",
-        "cover": "/assets/img/book-plant-powered-seniors.jpg",
         "link": "https://www.simonandschuster.com/books/Plant-Powered-Seniors/Brenda-Davis-R-D/9780757326165"
-      }
+      },
+      "searchSummary": "Plant-based nutrition pioneer Brenda Davis, RD, shares simple ways to support muscle, bone and healthy aging, plus a live cooking demo with Chef AJ."
     },
     "feb28": {
-      "talk": "How Not to Hurt",
+      "photo": "/assets/img/dr-michael-greger.jpg",
+      "kicker": "Meet New York Times bestselling author",
       "name": "Dr. Michael Greger",
       "shortName": "Dr. Michael Greger",
-      "photo": "/assets/img/dr-michael-greger.jpg",
-      "bio": "Dr. Michael Greger is known for making nutrition research clear and practical. At this event, he’ll share insights from his newest book, How Not to Hurt, which explores food and lifestyle strategies for managing pain.",
-      "kicker": "Meet New York Times bestselling author",
       "credentials": "Physician and founder of NutritionFacts.org",
-      "scheduleLine": "Dr. Michael Greger, with a cooking demo by Susan Jenson",
-      "scheduleTag": "Book signing",
-      "searchSummary": "New York Times bestselling author Dr. Michael Greger shares food and lifestyle strategies for managing pain from his new book, How Not to Hurt, plus a live cooking demo with Susan Jenson.",
+      "talk": "How Not to Hurt",
+      "bio": "Dr. Michael Greger is known for making nutrition research clear and practical. At this event, he’ll share insights from his newest book, How Not to Hurt, which explores food and lifestyle strategies for managing pain.",
       "chef": {
+        "photo": "/assets/img/susan-jenson-headshot.png",
         "name": "Susan Jenson",
         "shortName": "Susan Jenson",
         "dish": "Reducing Pain Through Food",
-        "photo": "/assets/img/susan-jenson-headshot.png",
         "bio": "Plant-based nutrition educator and retired registered dietitian that has been helping the South Bay community live happier healthier lives for over 30 years. "
       },
+      "scheduleLine": "Dr. Michael Greger, with a cooking demo by Susan Jenson",
+      "scheduleTag": "Book signing",
       "book": {
+        "cover": "/assets/img/book-how-not-to-hurt.jpg",
         "title": "How Not to Hurt",
         "author": "Dr. Michael Greger",
-        "cover": "/assets/img/book-how-not-to-hurt.jpg",
         "link": "https://us.macmillan.com/books/9781250385802/hownottohurt/"
-      }
+      },
+      "searchSummary": "New York Times bestselling author Dr. Michael Greger shares food and lifestyle strategies for managing pain from his new book, How Not to Hurt, plus a live cooking demo with Susan Jenson."
     },
     "mar07": {
-      "talk": "Plants and Your Gut: Where to Start",
+      "photo": "/assets/img/angie-sadeghi.jpg",
       "name": "Angie Sadeghi, MD",
       "shortName": "Dr. Angie Sadeghi",
-      "photo": "/assets/img/angie-sadeghi.jpg",
+      "talk": "Plants and Your Gut: Where to Start",
       "bio": "Dual board-certified in Internal Medicine and Gastroenterology. Twenty-plus years of clinical practice with focus on plant-forward gut health, IBD/IBS management, advanced endoscopy, and metabolic weight management.",
-      "scheduleLine": "Dr. Angie Sadeghi, with a cooking demo by Manette McDermott",
-      "scheduleTag": "Door Prizes and Book Sales",
-      "searchSummary": "Gastroenterologist Dr. Angie Sadeghi on the gut microbiome, plus a live cooking demo by Manette McDermott sharing recipes to feed the gut microbiome.",
       "chef": {
+        "photo": "/assets/img/manette-mcdermott-headshot.png",
         "name": "Manette McDermott",
         "shortName": "Manette McDermott",
         "dish": "Delicious Fermented Recipes to Improve Gut Health",
-        "photo": "/assets/img/manette-mcdermott-headshot.png",
         "bio": "Founder of of muun chi, a 100% organic, plant-based fermenting kitchen and shop in Redondo Beach focused on prebiotic, probiotic, and gut-health foods. Located at 1951 Artesia Blvd in North Redondo Beach."
       },
+      "scheduleLine": "Dr. Angie Sadeghi, with a cooking demo by Manette McDermott",
+      "scheduleTag": "Door Prizes and Book Sales",
       "book": {
+        "cover": "/assets/img/trifecta-of-health.jpeg",
         "title": "The Trifecta of Health",
         "author": "Dr. Angie Sadeghi and Dan Holtz",
-        "cover": "/assets/img/trifecta-of-health.jpeg",
         "link": "https://www.amazon.com/dp/0578570610?lv=shuf&channelId=500&plpRedirect=mhFallback"
-      }
+      },
+      "searchSummary": "Gastroenterologist Dr. Angie Sadeghi on the gut microbiome, plus a live cooking demo by Manette McDermott sharing recipes to feed the gut microbiome."
     },
     "mar14": {
-      "talk": "Another Great Lecture TBD",
+      "photo": "/assets/img/coming-soon.png",
       "name": "Coming soon",
       "shortName": "Coming Soon",
-      "photo": "/assets/img/coming-soon.png",
+      "talk": "Another Great Lecture TBD",
       "bio": "Another great expert in lifestyle medicine and plant-based nutrition will be featured here. Check back again soon!",
-      "scheduleLine": "Cooking demo by Alexis Corrigan",
-      "scheduleTag": "Final door prize",
-      "searchSummary": "Free expert health lectures and live cooking demos in Redondo Beach. Four Sunday evenings, Feb 21 to Mar 14. Plant-based living made practical. Save your spot.",
       "chef": {
+        "photo": "/assets/img/alexis-corrigan.png",
         "name": "Alexis Corrigan",
         "shortName": "Alexis Corrigan",
         "dish": "Healthy Sweets and Snacks",
-        "photo": "/assets/img/alexis-corrigan.png",
         "bio": "Plant-based nutrition educator and master's candidate in nutrition science who turns evidence-based nutrition into delicious, no-fuss meals you can make at home."
       },
+      "scheduleLine": "Cooking demo by Alexis Corrigan",
+      "scheduleTag": "Final door prize",
       "book": {
+        "cover": "/assets/img/how-not-to-die.jpeg",
         "title": "How Not To Die",
         "author": "Michael Greger, MD, FACLM",
-        "cover": "/assets/img/how-not-to-die.jpeg",
         "link": "https://www.amazon.com/dp/1250066115?lv=shuf&channelId=500&plpRedirect=mhFallback"
-      }
+      },
+      "searchSummary": "Free expert health lectures and live cooking demos in Redondo Beach. Four Sunday evenings, Feb 21 to Mar 14. Plant-based living made practical. Save your spot."
     }
   },
   "sections": {
@@ -136,6 +126,16 @@
       "intro": "Experts and chefs who have spoken at past Live Well South Bay events."
     }
   },
+  "register": {
+    "heading": "Register for your free seat",
+    "free": "Registration is free.",
+    "intro": "Please register everyone in your group, each with their own email, so we can plan seating and samples.",
+    "list": [
+      "Choose any or all of the four evenings.",
+      "You’ll get a confirmation email with dates, the address and parking.",
+      "Children are always welcome."
+    ]
+  },
   "benefits": {
     "heading": "Can food help you feel better?",
     "tagline": "Find out from the experts. Then taste for yourself.",
@@ -151,20 +151,62 @@
     "photo": "/assets/img/food-bowls-overhead.jpg"
   },
   "story": {
+    "photo": "/assets/img/john-and-susan-jenson.png",
     "heading": "Our story",
     "paragraphs": [
       "Live Well South Bay, formerly the South Bay Plant-Based Health Conference and Cooking School, is a free speaker series brought to you by Pastor John and Susan Jenson of South Bay Adventist Church.",
       "John a Pastor and Susan, a retired Registered Dietitian, have been teaching people to cook plant-based and vegetarian meals since 1982. After seeing that way of eating change lives, they began bringing leading voices in nutrition and lifestyle medicine to the South Bay in 2009.",
       "Today, that work continues across four evenings of expert lectures and live cooking demos, with practical, evidence-based guidance on food, movement, sleep, and stress to help our community live longer, healthier, happier lives.",
       "The plant-based lifestyle speaker series is sponsored by the South Bay Adventist Church and Pastor John and Susan Jenson as a service to our neighbors. It focuses entirely on nutrition and lifestyle medicine, with no religious content. People of all backgrounds and beliefs are welcome."
-    ],
-    "photo": "/assets/img/john-and-susan-jenson.png"
+    ]
   },
   "location": {
     "parking": "Free in the church lot, on Opal Street and at the Lighthouse Funeral Home on the corner of Prospect Ave. and Torrance Blvd.",
     "accessibility": "Accessible entry available",
     "photo": "/assets/img/food-mushrooms-tomatoes.jpg"
   },
+  "alumni": [
+    {
+      "name": "Alan Goldhamer, DC",
+      "photo": "/assets/img/alumni-alan-goldhamer.jpg"
+    },
+    {
+      "name": "Ayesha Sherzai, MD",
+      "photo": "/assets/img/ayesha-sherzai.jpg"
+    },
+    {
+      "name": "Caryn Dugan",
+      "photo": "/assets/img/caryn-dugan.jpg"
+    },
+    {
+      "name": "Columbus Batiste, MD",
+      "photo": "/assets/img/alumni-columbus-batiste.jpg"
+    },
+    {
+      "name": "Doug Lisle, PhD",
+      "photo": "/assets/img/alumni-doug-lisle.jpg"
+    },
+    {
+      "name": "Hans Diehl, DrHSc, MPH, FACN",
+      "photo": "/assets/img/alumni-hans-diehl.jpg"
+    },
+    {
+      "name": "James Loomis Jr., MD, MBA, FACLM",
+      "photo": "/assets/img/alumni-james-loomis.jpg"
+    },
+    {
+      "name": "Matt Lederman, MD",
+      "photo": "/assets/img/alumni-matt-lederman.jpg"
+    },
+    {
+      "name": "Nathan Gershfeld, DC",
+      "photo": "/assets/img/alumni-nathan-gershfeld.jpg"
+    },
+    {
+      "name": "Chef Ramses Bravo",
+      "photo": "/assets/img/alumni-ramses-bravo.jpg"
+    }
+  ],
   "faq": [
     {
       "question": "Is it really free?",
@@ -225,48 +267,6 @@
     {
       "question": "Is this medical advice?",
       "answer": "No. The series is educational, so always talk with your doctor before changing your diet, exercise or treatment."
-    }
-  ],
-  "alumni": [
-    {
-      "name": "Alan Goldhamer, DC",
-      "photo": "/assets/img/alumni-alan-goldhamer.jpg"
-    },
-    {
-      "name": "Ayesha Sherzai, MD",
-      "photo": "/assets/img/ayesha-sherzai.jpg"
-    },
-    {
-      "name": "Caryn Dugan",
-      "photo": "/assets/img/caryn-dugan.jpg"
-    },
-    {
-      "name": "Columbus Batiste, MD",
-      "photo": "/assets/img/alumni-columbus-batiste.jpg"
-    },
-    {
-      "name": "Doug Lisle, PhD",
-      "photo": "/assets/img/alumni-doug-lisle.jpg"
-    },
-    {
-      "name": "Hans Diehl, DrHSc, MPH, FACN",
-      "photo": "/assets/img/alumni-hans-diehl.jpg"
-    },
-    {
-      "name": "James Loomis Jr., MD, MBA, FACLM",
-      "photo": "/assets/img/alumni-james-loomis.jpg"
-    },
-    {
-      "name": "Matt Lederman, MD",
-      "photo": "/assets/img/alumni-matt-lederman.jpg"
-    },
-    {
-      "name": "Nathan Gershfeld, DC",
-      "photo": "/assets/img/alumni-nathan-gershfeld.jpg"
-    },
-    {
-      "name": "Chef Ramses Bravo",
-      "photo": "/assets/img/alumni-ramses-bravo.jpg"
     }
   ],
   "email": {
