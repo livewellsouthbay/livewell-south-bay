@@ -176,7 +176,7 @@ Missing photos are tracked in the to-do doc: Dr. Sadeghi and the Tadlocks.
 
 ## What the form editor covers
 
-Top of page, sign-up section text, speaker and chef names, talk titles, bios and photos, books, section headings, benefits, our story, parking, accessibility, questions, alumni, the confirmation email wording, the contact email, the donation link and the website address.
+Fields follow the page from top to bottom: top of page, speaker and chef names, talk titles, bios and photos, books, section headings, sign-up section text, benefits, our story, parking, accessibility, alumni, questions, the confirmation email wording, the contact email, the donation link and the website address.
 
 - To highlight text as a placeholder, wrap it in [square brackets]. For a link, type [words](https://address).
 - If a save breaks the build, the live site keeps the last good version.

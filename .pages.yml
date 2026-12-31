@@ -44,25 +44,6 @@ content:
       label: Button text
       type: string
       required: true
-  - name: register
-    label: Sign-up section
-    type: object
-    fields:
-    - name: heading
-      label: Heading
-      type: string
-      required: true
-    - name: free
-      label: Large line
-      type: string
-      required: true
-    - name: intro
-      label: Intro
-      type: text
-    - name: list
-      label: Bullet points
-      type: string
-      list: true
   - name: evenings
     label: Speakers, chefs and books
     type: object
@@ -71,10 +52,10 @@ content:
       label: February 21
       type: object
       fields:
-      - name: talk
-        label: Talk title
-        type: string
-        required: true
+      - name: photo
+        label: Speaker photo
+        type: image
+        description: Square-ish, face centered
       - name: name
         label: Speaker name with credentials
         type: string
@@ -84,31 +65,20 @@ content:
         type: string
         description: Used on the sign-up checkboxes and confirmation email
         required: true
-      - name: photo
-        label: Speaker photo
-        type: image
-        description: Square-ish, face centered
+      - name: talk
+        label: Talk title
+        type: string
+        required: true
       - name: bio
         label: Speaker bio
-        type: text
-      - name: guests
-        label: Other people on stage
-        type: string
-        list: true
-      - name: scheduleLine
-        label: Schedule description
-        type: string
-      - name: scheduleTag
-        label: Schedule label
-        type: string
-        description: 'Example: Book signing'
-      - name: searchSummary
-        label: Summary shown on Google
         type: text
       - name: chef
         label: Cooking demo
         type: object
         fields:
+        - name: photo
+          label: Chef photo
+          type: image
         - name: name
           label: Chef name
           type: string
@@ -117,39 +87,55 @@ content:
           label: Chef short name
           type: string
           required: true
+          description: Shown beside the speaker, under Live cooking demo with
         - name: dish
           label: Demo title
           type: string
-        - name: photo
-          label: Chef photo
-          type: image
         - name: bio
           label: Chef bio
           type: text
+      - name: scheduleLine
+        label: Schedule description
+        type: string
+      - name: scheduleTag
+        label: Schedule label
+        type: string
+        description: 'Example: Book signing'
       - name: book
         label: Book
         type: object
         fields:
+        - name: cover
+          label: Cover image
+          type: image
         - name: title
           label: Book title
           type: string
         - name: author
           label: Author
           type: string
-        - name: cover
-          label: Cover image
-          type: image
         - name: link
           label: Where to buy (full web address)
           type: string
+      - name: guests
+        label: Other people on stage
+        type: string
+        list: true
+        description: Only used for Google, not shown on the page
+      - name: searchSummary
+        label: Summary shown on Google
+        type: text
     - name: feb28
       label: February 28 (headliner)
       type: object
       fields:
-      - name: talk
-        label: Talk title
+      - name: photo
+        label: Speaker photo
+        type: image
+        description: Square-ish, face centered
+      - name: kicker
+        label: Small line above the name
         type: string
-        required: true
       - name: name
         label: Speaker name with credentials
         type: string
@@ -159,37 +145,23 @@ content:
         type: string
         description: Used on the sign-up checkboxes and confirmation email
         required: true
-      - name: photo
-        label: Speaker photo
-        type: image
-        description: Square-ish, face centered
-      - name: bio
-        label: Speaker bio
-        type: text
-      - name: kicker
-        label: Small line above the name
-        type: string
       - name: credentials
         label: Line under the name
         type: string
-      - name: guests
-        label: Other people on stage
+      - name: talk
+        label: Talk title
         type: string
-        list: true
-      - name: scheduleLine
-        label: Schedule description
-        type: string
-      - name: scheduleTag
-        label: Schedule label
-        type: string
-        description: 'Example: Book signing'
-      - name: searchSummary
-        label: Summary shown on Google
+        required: true
+      - name: bio
+        label: Speaker bio
         type: text
       - name: chef
         label: Cooking demo
         type: object
         fields:
+        - name: photo
+          label: Chef photo
+          type: image
         - name: name
           label: Chef name
           type: string
@@ -198,39 +170,52 @@ content:
           label: Chef short name
           type: string
           required: true
+          description: Shown beside the speaker, under Live cooking demo with
         - name: dish
           label: Demo title
           type: string
-        - name: photo
-          label: Chef photo
-          type: image
         - name: bio
           label: Chef bio
           type: text
+      - name: scheduleLine
+        label: Schedule description
+        type: string
+      - name: scheduleTag
+        label: Schedule label
+        type: string
+        description: 'Example: Book signing'
       - name: book
         label: Book
         type: object
         fields:
+        - name: cover
+          label: Cover image
+          type: image
         - name: title
           label: Book title
           type: string
         - name: author
           label: Author
           type: string
-        - name: cover
-          label: Cover image
-          type: image
         - name: link
           label: Where to buy (full web address)
           type: string
+      - name: guests
+        label: Other people on stage
+        type: string
+        list: true
+        description: Only used for Google, not shown on the page
+      - name: searchSummary
+        label: Summary shown on Google
+        type: text
     - name: mar07
       label: March 7
       type: object
       fields:
-      - name: talk
-        label: Talk title
-        type: string
-        required: true
+      - name: photo
+        label: Speaker photo
+        type: image
+        description: Square-ish, face centered
       - name: name
         label: Speaker name with credentials
         type: string
@@ -240,31 +225,20 @@ content:
         type: string
         description: Used on the sign-up checkboxes and confirmation email
         required: true
-      - name: photo
-        label: Speaker photo
-        type: image
-        description: Square-ish, face centered
+      - name: talk
+        label: Talk title
+        type: string
+        required: true
       - name: bio
         label: Speaker bio
-        type: text
-      - name: guests
-        label: Other people on stage
-        type: string
-        list: true
-      - name: scheduleLine
-        label: Schedule description
-        type: string
-      - name: scheduleTag
-        label: Schedule label
-        type: string
-        description: 'Example: Book signing'
-      - name: searchSummary
-        label: Summary shown on Google
         type: text
       - name: chef
         label: Cooking demo
         type: object
         fields:
+        - name: photo
+          label: Chef photo
+          type: image
         - name: name
           label: Chef name
           type: string
@@ -273,39 +247,52 @@ content:
           label: Chef short name
           type: string
           required: true
+          description: Shown beside the speaker, under Live cooking demo with
         - name: dish
           label: Demo title
           type: string
-        - name: photo
-          label: Chef photo
-          type: image
         - name: bio
           label: Chef bio
           type: text
+      - name: scheduleLine
+        label: Schedule description
+        type: string
+      - name: scheduleTag
+        label: Schedule label
+        type: string
+        description: 'Example: Book signing'
       - name: book
         label: Book
         type: object
         fields:
+        - name: cover
+          label: Cover image
+          type: image
         - name: title
           label: Book title
           type: string
         - name: author
           label: Author
           type: string
-        - name: cover
-          label: Cover image
-          type: image
         - name: link
           label: Where to buy (full web address)
           type: string
+      - name: guests
+        label: Other people on stage
+        type: string
+        list: true
+        description: Only used for Google, not shown on the page
+      - name: searchSummary
+        label: Summary shown on Google
+        type: text
     - name: mar14
       label: March 14
       type: object
       fields:
-      - name: talk
-        label: Talk title
-        type: string
-        required: true
+      - name: photo
+        label: Speaker photo
+        type: image
+        description: Square-ish, face centered
       - name: name
         label: Speaker name with credentials
         type: string
@@ -315,31 +302,20 @@ content:
         type: string
         description: Used on the sign-up checkboxes and confirmation email
         required: true
-      - name: photo
-        label: Speaker photo
-        type: image
-        description: Square-ish, face centered
+      - name: talk
+        label: Talk title
+        type: string
+        required: true
       - name: bio
         label: Speaker bio
-        type: text
-      - name: guests
-        label: Other people on stage
-        type: string
-        list: true
-      - name: scheduleLine
-        label: Schedule description
-        type: string
-      - name: scheduleTag
-        label: Schedule label
-        type: string
-        description: 'Example: Book signing'
-      - name: searchSummary
-        label: Summary shown on Google
         type: text
       - name: chef
         label: Cooking demo
         type: object
         fields:
+        - name: photo
+          label: Chef photo
+          type: image
         - name: name
           label: Chef name
           type: string
@@ -348,31 +324,44 @@ content:
           label: Chef short name
           type: string
           required: true
+          description: Shown beside the speaker, under Live cooking demo with
         - name: dish
           label: Demo title
           type: string
-        - name: photo
-          label: Chef photo
-          type: image
         - name: bio
           label: Chef bio
           type: text
+      - name: scheduleLine
+        label: Schedule description
+        type: string
+      - name: scheduleTag
+        label: Schedule label
+        type: string
+        description: 'Example: Book signing'
       - name: book
         label: Book
         type: object
         fields:
+        - name: cover
+          label: Cover image
+          type: image
         - name: title
           label: Book title
           type: string
         - name: author
           label: Author
           type: string
-        - name: cover
-          label: Cover image
-          type: image
         - name: link
           label: Where to buy (full web address)
           type: string
+      - name: guests
+        label: Other people on stage
+        type: string
+        list: true
+        description: Only used for Google, not shown on the page
+      - name: searchSummary
+        label: Summary shown on Google
+        type: text
   - name: sections
     label: Section headings
     type: object
@@ -430,6 +419,25 @@ content:
       - name: intro
         label: Intro line
         type: text
+  - name: register
+    label: Sign-up section
+    type: object
+    fields:
+    - name: heading
+      label: Heading
+      type: string
+      required: true
+    - name: free
+      label: Large line
+      type: string
+      required: true
+    - name: intro
+      label: Intro
+      type: text
+    - name: list
+      label: Bullet points
+      type: string
+      list: true
   - name: benefits
     label: Can food help you feel better?
     type: object
@@ -460,6 +468,9 @@ content:
     label: Our story
     type: object
     fields:
+    - name: photo
+      label: Photo
+      type: image
     - name: heading
       label: Heading
       type: string
@@ -467,9 +478,6 @@ content:
       label: Paragraphs
       type: text
       list: true
-    - name: photo
-      label: Photo
-      type: image
   - name: location
     label: Location
     type: object
@@ -480,6 +488,21 @@ content:
     - name: accessibility
       label: Accessibility
       type: string
+    - name: photo
+      label: Photo
+      type: image
+  - name: alumni
+    label: Alumni speakers
+    type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{name}'
+    fields:
+    - name: name
+      label: Name
+      type: string
+      required: true
     - name: photo
       label: Photo
       type: image
@@ -499,21 +522,6 @@ content:
       label: Answer
       type: text
       required: true
-  - name: alumni
-    label: Alumni speakers
-    type: object
-    list:
-      collapsible:
-        collapsed: true
-        summary: '{name}'
-    fields:
-    - name: name
-      label: Name
-      type: string
-      required: true
-    - name: photo
-      label: Photo
-      type: image
   - name: email
     label: Confirmation email
     type: object
