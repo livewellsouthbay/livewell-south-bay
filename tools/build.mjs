@@ -40,13 +40,16 @@ const leaf = (p, alt, style) => p ? `<div class="leaf">${photo(p, alt, style)}</
 const POSITION = { feb28: "object-position:50% 30%", mar14: "object-position:50% 20%" };
 
 const featuredPhoto = leaf(ev.feb28.photo, ev.feb28.shortName, POSITION.feb28);
+// The evening's chef, shown the same way with every speaker
+const withChef = id => `<div class="with-chef">${ev[id].chef.photo ? photo(ev[id].chef.photo, "") : ""}<p>Live cooking demo with <b>${esc(ev[id].chef.shortName)}</b></p></div>`;
+const featuredChef = withChef("feb28");
 const doctorCards = ["feb21", "mar07", "mar14"].map(id => `        <article class="doc">
           ${leaf(ev[id].photo, ev[id].shortName, POSITION[id])}
           <p class="when">Sunday, ${DATES[id].long}</p>
           <h3>${esc(ev[id].name)}</h3>
           <p class="talk">${esc(ev[id].talk)}</p>
           <p>${rich(ev[id].bio)}</p>
-          <p class="with">Cooking demo with ${esc(ev[id].chef.shortName)}</p>
+          ${withChef(id)}
         </article>`).join("\n");
 const chefCards = IDS.map(id => { const c = ev[id].chef; return `        <article class="chef">
           <div class="ring">${c.photo ? photo(c.photo, c.shortName, id === "feb28" ? "object-position:50% 20%" : "") : ""}</div>
@@ -66,6 +69,7 @@ const faq = data.faq.map(f => `      <details><summary>${esc(f.question)}</summa
 // Top headline: keeps "Plant-Based" and the last two words from breaking apart
 const words = rich(data.top.headline).replace(/Plant-Based/g, "Plant&#8209;Based").split(" ");
 const headline = words.length > 2 && !data.top.headline.includes("[") ? `${words.slice(0, -2).join(" ")} <span class="nowrap">${words.slice(-2).join(" ")}</span>` : words.join(" ");
+const featuredLine = rich(data.top.featured).replace(/\b(Feb|Mar)\. (?=\d)/g, "$1.&nbsp;"); // keeps dates on one line
 const registerList = data.register.list.map(x => `          <li>${rich(x)}</li>`).join("\n");
 
 // ---- Google event data ----
@@ -99,7 +103,7 @@ const json = v => JSON.stringify(v, null, 2).replace(/</g, "\\u003c");
 
 const donationUrl = /^https?:\/\//i.test(String(data.settings.donationUrl).trim()) ? data.settings.donationUrl.trim() : "";
 const blocks = {
-  schema: json(schema), headline, registerList, featuredPhoto, doctorCards, chefCards, schedule, books, benefitList, story, alumni, faq,
+  schema: json(schema), headline, featuredLine, registerList, featuredPhoto, featuredChef, doctorCards, chefCards, schedule, books, benefitList, story, alumni, faq,
   // "Change your nights" appears once MANAGE_SECRET is set in Vercel (see README)
   manageHidden: process.env.MANAGE_SECRET ? "" : " hidden",
   donateHidden: donationUrl ? "" : " hidden",

@@ -23,6 +23,10 @@ content:
       label: Main headline
       type: string
       required: true
+    - name: featured
+      label: Line under the headline (featured names)
+      type: string
+      required: true
     - name: when
       label: Bold line (days and time)
       type: string

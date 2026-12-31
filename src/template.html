@@ -88,12 +88,13 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .hero .wrap{display:block}
 .hero h1{font-size:clamp(2.15rem,5.6vw,4.85rem);line-height:1.02;letter-spacing:-.03em;margin-bottom:30px}
 .nowrap{white-space:nowrap}
+.hero .names{text-wrap:balance;font-family:"Montserrat",Arial,sans-serif;font-weight:600;font-size:clamp(1.1rem,2.1vw,1.5rem);line-height:1.35;color:#5F8468;margin:-12px 0 26px}
 .hero-info{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px;padding:20px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .facts{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:baseline}
 .facts p{margin:0;color:var(--gray);font-size:1.08rem}
 .facts p strong{font-size:1.2rem}
 .facts strong{font-family:"Montserrat",Arial,sans-serif;color:var(--forest);font-weight:700}
-@media (max-width:700px){.facts{flex-direction:column}.hero{padding-top:24px}.hero h1{margin-bottom:20px}}
+@media (max-width:700px){.facts{flex-direction:column}.hero{padding-top:24px}.hero h1{margin-bottom:20px}.hero .names{margin:-8px 0 18px}}
 /* Learn */
 .learn{background:var(--surface);padding:72px 0}
 .learn .wrap{display:grid;grid-template-columns:1fr 1.2fr;gap:56px;align-items:center}
@@ -129,9 +130,11 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .featured h2{font-size:clamp(2rem,4.4vw,3.1rem);margin-bottom:.2em}
 .featured .creds{color:var(--gray);margin-bottom:22px;font-weight:500}
 .featured .talk{font-family:"Montserrat",Arial,sans-serif;font-size:1.45rem;font-weight:700;color:var(--webster);margin-bottom:16px}
-.demo-line{display:flex;align-items:center;gap:12px;margin:22px 0 26px;padding:12px 16px 12px 12px;background:var(--surface);border-radius:999px;width:fit-content;max-width:100%}
-.demo-line img{width:44px;height:44px;border-radius:50%;object-fit:cover}
-.demo-line span{font-size:.95rem}
+.with-chef{display:flex;align-items:center;gap:18px}
+.with-chef img{width:104px;height:104px;border-radius:50%;object-fit:cover;flex:none;border:4px solid var(--bg);box-shadow:0 0 0 2px var(--leaf)}
+.with-chef p{margin:0;font-size:.98rem;line-height:1.4;color:var(--gray)}
+.with-chef b{display:block;font-family:"Montserrat",Arial,sans-serif;font-weight:700;font-size:1.15rem;color:var(--forest)}
+.featured .with-chef{margin:22px 0 26px}
 @media (max-width:860px){.featured .wrap{grid-template-columns:1fr;gap:32px}.greger-art{max-width:380px}.featured{padding-top:40px}}
 
 /* Doctors */
@@ -142,7 +145,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .doc h3{margin-bottom:.15em}
 .doc .talk{font-weight:600;color:var(--forest);margin-bottom:12px}
 .doc p{font-size:.98rem}
-.doc .with{color:var(--gray);font-size:.95rem}
+.doc{display:flex;flex-direction:column}
+.doc .with-chef{margin-top:auto;padding-top:8px}
 @media (max-width:900px){.doc-grid{grid-template-columns:1fr 1fr}}
 @media (max-width:600px){.doc-grid{grid-template-columns:1fr}.doc .leaf{width:60%}}
 
@@ -310,6 +314,7 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:6px}
     <div class="wrap">
       <div class="hero-text">
       <h1 id="hero-h">{{{headline}}}</h1>
+      <p class="names">{{{featuredLine}}}</p>
       <div class="hero-info">
         <div class="facts">
           <p><strong>{{top.when}}</strong></p>
@@ -336,7 +341,7 @@ footer ul{list-style:none;padding:0;margin:0;display:grid;gap:6px}
         <p class="talk">{{evenings.feb28.talk}}</p>
         <p class="when">Sunday, February 28</p>
         <p>{{evenings.feb28.bio}}</p>
-        <div class="demo-line"><img src="{{img:evenings.feb28.chef.photo}}" alt=""><span>Followed by a live cooking demo with {{evenings.feb28.chef.shortName}}</span></div>
+        {{{featuredChef}}}
         <a class="btn btn-primary" href="#register">Reserve your seat for Feb. 28</a>
       </div>
     </div>
