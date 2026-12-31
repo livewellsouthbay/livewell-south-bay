@@ -72,7 +72,7 @@ Live Well South Bay is a free plant-based lifestyle speaker series (formerly the
    - Logo (large)
    - Menu: Speakers, Chefs, Schedule, Location, Alumni, FAQ
    - Orange "Register free" button
-2. Title "A Plant-Based Lifestyle Speaker Series," with dates, location and a "Save your free seat" button. There's no photo here, so Dr. Greger is at least partly visible on the first screen on desktop and mobile.
+2. Title "A Plant-Based Lifestyle Speaker Series," with dates, location and a "Save your free seat" button. Under the title, a banner of separate portraits in date order: each evening's speaker, plus Chef AJ. Don't blend them into one group photo.
 3. Featured box, styled like the flyer: Dr. Greger (Feb. 28), with his book cover as a small inset, and Chef AJ (Feb. 21) beside him (below him on phones). They stand out by coming first, with an outline and orange dates. All speaker photos are the same size, so no one feels like an afterthought.
 4. Our expert speakers (each in a card with a reserve button): Brenda Davis, Angie Sadeghi, Brooke Goldner.
 5. Chefs: four round photos.

@@ -40,6 +40,14 @@ const leaf = (p, alt, style) => p ? `<div class="leaf">${photo(p, alt, style)}</
 const POSITION = { feb28: "object-position:50% 30%", mar14: "object-position:50% 20%" };
 
 const featuredPhoto = leaf(ev.feb28.photo, ev.feb28.shortName, POSITION.feb28);
+// Hero banner, in date order: each evening's speaker, plus Chef AJ beside the Feb. 21 speaker, which puts Dr. Greger in the center.
+// Names and photos come from the editor, so the Mar. 14 panel updates itself.
+const panel = (p, name, line, style = "") => `        <li>${photo(p, "", style)}<div><b>${esc(name)}</b><span>${line}</span></div></li>`;
+const shortDate = id => DATES[id].short.replace(" ", ". ");
+const lineup = IDS.flatMap(id => [
+  panel(ev[id].photo, ev[id].shortName, shortDate(id), POSITION[id]),
+  ...(id === "feb21" ? [panel(ev[id].chef.photo, ev[id].chef.shortName, `${shortDate(id)}, live demo`)] : [])
+]).join("\n");
 const featuredChefPhoto = leaf(ev.feb21.chef.photo, ev.feb21.chef.shortName);
 const doctorCards = ["feb21", "mar07", "mar14"].map(id => `        <article class="doc">
           ${leaf(ev[id].photo, ev[id].shortName, POSITION[id])}
@@ -101,7 +109,7 @@ const json = v => JSON.stringify(v, null, 2).replace(/</g, "\\u003c");
 
 const donationUrl = /^https?:\/\//i.test(String(data.settings.donationUrl).trim()) ? data.settings.donationUrl.trim() : "";
 const blocks = {
-  schema: json(schema), headline, registerList, featuredPhoto, featuredChefPhoto, doctorCards, chefCards, schedule, books, benefitList, story, alumni, faq,
+  schema: json(schema), headline, registerList, featuredPhoto, featuredChefPhoto, lineup, doctorCards, chefCards, schedule, books, benefitList, story, alumni, faq,
   // "Change your nights" appears once MANAGE_SECRET is set in Vercel (see README)
   manageHidden: process.env.MANAGE_SECRET ? "" : " hidden",
   donateHidden: donationUrl ? "" : " hidden",
